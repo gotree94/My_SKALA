@@ -1,19 +1,18 @@
-# Progress Tracker
+# 진행 현황
 
-## Current Status
-- **Phase**: Foundation setup
-- **Completed**: 0 / 133
-- **In Progress**: None
-- **Next Up**: AX-001
+## 현재 상태
+- **단계**: 기반 구축
+- **완료**: 0 / 133
+- **진행 중**: 없음
+- **다음 후보**: AX-001 (단지 배치계획과 AI 배치안 생성)
 
-## How to use
-1. Pick the next backlog item from `project-list.md`.
-2. Create/open its folder under `projects/`.
-3. Copy `TEMPLATE.md` into the project folder as `README.md` and fill it in.
-4. Update status in `project-list.csv` / `project-list.md` (`backlog` -> `in_progress` -> `done`).
-5. Log decisions and outcomes here.
+## 작업 규칙
+1. `project-list.md`에서 다음 프로젝트를 선택합니다.
+2. `projects/` 아래 프로젝트 폴더를 만들고 `TEMPLATE.md`를 기반으로 `README.md`를 작성합니다.
+3. 상태를 `in_progress`로 변경합니다.
+4. 구현/검증 후 상태를 `done`으로 변경하고 아래 로그에 기록합니다.
 
-## Log
-| Date | Project | Action | Notes |
+## 로그
+| 날짜 | 프로젝트 | 작업 | 비고 |
 |---|---|---|---|
-| 2026-12-31 | Foundation | Created workspace | Initial directory, master list, template |
+| 2026-12-31 | 기반 구축 | 작업공간/마스터 목록 생성 | `D:\github\My_SKALA\SKALA-AX-Projects` 기준으로 한글 문서/목록 복구 |

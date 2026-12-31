@@ -1,44 +1,44 @@
-# {PROJECT_ID} - {PROJECT_TITLE}
+# {프로젝트ID} - {프로젝트명}
 
-## 1. Overview
-- **Category**: 
-- **Status**: backlog | in_progress | done
-- **Goal**: 
-- **Target users / context**: 
+## 1. 개요
+- **카테고리**: 
+- **상태**: backlog | in_progress | blocked | done
+- **목표**: 
+- **대상 사용자/현장**: 
 
-## 2. Problem & Use Case
-- Problem statement:
-- Real-world scenario:
-- Success criteria:
+## 2. 문제 정의 및 활용 시나리오
+- 문제 정의:
+- 실제 활용 시나리오:
+- 성공 기준:
 
-## 3. Scope
-### In scope
+## 3. 범위
+### 포함 범위
 - 
 
-### Out of scope
+### 제외 범위
 - 
 
-## 4. Proposed Approach
-- Data / inputs:
-- AI method (model/rules/LLM/etc.):
-- System components:
-- Workflow:
+## 4. 제안 접근 방식
+- 데이터/입력:
+- AI 방식(모델/규칙/LLM 등):
+- 시스템 구성:
+- 작업 흐름:
 
-## 5. Deliverables
-- [ ] Design/spec document
-- [ ] Prototype / implementation
-- [ ] Demo scenario
-- [ ] Test / validation notes
+## 5. 산출물
+- [ ] 기획/설계 문서
+- [ ] 프로토타입/구현
+- [ ] 데모 시나리오
+- [ ] 테스트/검증 기록
 
-## 6. Implementation Plan
+## 6. 구현 계획
 1. 
 2. 
 3. 
 
-## 7. Validation
-- Test cases:
-- Metrics:
-- Risks / limitations:
+## 7. 검증
+- 테스트 케이스:
+- 평가 지표:
+- 리스크/한계:
 
-## 8. Notes
+## 8. 메모
 - 
