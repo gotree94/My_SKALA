@@ -133,7 +133,7 @@
 
 | 항목 | 본 자료의 기본 설정 | 조정 옵션 / 참고 |
 |---|---|---|
-| LLM API 제공사 | OpenAI API<br>(`OPENAI_API_KEY`, `gpt-4o-mini` 등 저비용 모델 위주) | 국내 기업용(LLM 서비스 약관), <br>Anthropic, Google Gemini, 로컬 Ollama 병행 가능. Ollama 대안 코드를 교재에 병기 |
+| LLM API 제공사 | OpenAI API<br>(`OPENAI_API_KEY`, `gpt-4o-mini` 등 <br>저비용 모델 위주) | 국내 기업용(LLM 서비스 약관), <br>Anthropic, Google Gemini, 로컬 Ollama 병행 가능. <br>Ollama 대안 코드를 교재에 병기 |
 | GPU 자원 | 개인 PC GPU 무관 <br>+ Google Colab T4 GPU 활용 | 학원 내 GPU 서버 또는 클라우드 GPU 대여 시 <br>14주차 LoRA 실습 노트북만 환경 경로 수정 |
 | 클라우드 플랫폼 | AWS<br>(EC2, S3, ECR, IAM, Budgets) 기준 | Naver Cloud Platform(NCP), GCP, Azure로 변경 가능. <br>개념(IAM·VPC·보안그룹·오브젝트 스토리지)은 동일 |
 | RDBMS | PostgreSQL 16 <br>(+ pgvector) | MySQL 8 전환 가능하나, <br>pgvector로 Vector DB까지 통합하기 위해 PostgreSQL 권장 |
