@@ -1,0 +1,289 @@
+{
+  "project": {
+    "site": {
+      "name": "샘플 주거·근린 복합 단지",
+      "width": 60.0,
+      "height": 45.0,
+      "setback": {
+        "north": 5.0,
+        "south": 6.0,
+        "east": 4.0,
+        "west": 4.0
+      },
+      "max_coverage": 0.55,
+      "max_far": 2.0,
+      "max_height": 18.0,
+      "entrance": {
+        "x": 30.0,
+        "y": 0.0,
+        "side": "south"
+      }
+    },
+    "buildings": [
+      {
+        "id": "A",
+        "name": "A동 주거동",
+        "footprint_w": 18.0,
+        "footprint_d": 12.0,
+        "floors": 5,
+        "required": true
+      },
+      {
+        "id": "B",
+        "name": "B동 주거동",
+        "footprint_w": 16.0,
+        "footprint_d": 12.0,
+        "floors": 5,
+        "required": true
+      },
+      {
+        "id": "C",
+        "name": "C동 근린생활시설",
+        "footprint_w": 14.0,
+        "footprint_d": 10.0,
+        "floors": 2,
+        "required": true
+      },
+      {
+        "id": "D",
+        "name": "D동 커뮤니티",
+        "footprint_w": 10.0,
+        "footprint_d": 8.0,
+        "floors": 2,
+        "required": true
+      }
+    ],
+    "parking": {
+      "required_spaces": 24,
+      "space_area": 25.0,
+      "stall_w": 2.5,
+      "stall_d": 5.0
+    },
+    "constraints": {
+      "min_building_gap": 6.0,
+      "road_width": 6.0
+    }
+  },
+  "candidates": [
+    {
+      "id": "AN-01",
+      "strategy": "south_aligned",
+      "title_ko": "안 01 · 남향·일조 우선 배치",
+      "description_ko": "남향·일조 우선 배치 기반 후보로, 건물 4개와 주차 24면을 배치했습니다. 건폐율 23.3%(허용 55.0%), 용적률 0.92(허용 2.00), 최소 건물 간격 6.0m입니다. 모든 입력 제약을 충족하는 실행 가능한 배치안입니다.",
+      "placements": [
+        {
+          "building_id": "C",
+          "name": "C동 근린생활시설",
+          "x": 8.0,
+          "y": 26.0,
+          "w": 10.0,
+          "d": 14.0,
+          "floors": 2,
+          "rotation": 90
+        },
+        {
+          "building_id": "B",
+          "name": "B동 주거동",
+          "x": 26.0,
+          "y": 24.0,
+          "w": 12.0,
+          "d": 16.0,
+          "floors": 5,
+          "rotation": 90
+        },
+        {
+          "building_id": "A",
+          "name": "A동 주거동",
+          "x": 44.0,
+          "y": 22.0,
+          "w": 12.0,
+          "d": 18.0,
+          "floors": 5,
+          "rotation": 90
+        },
+        {
+          "building_id": "D",
+          "name": "D동 커뮤니티",
+          "x": 10.0,
+          "y": 10.0,
+          "w": 8.0,
+          "d": 10.0,
+          "floors": 2,
+          "rotation": 90
+        }
+      ],
+      "parking_blocks": [
+        {
+          "x": 20.0,
+          "y": 0.0,
+          "w": 30.0,
+          "d": 20.0,
+          "spaces": 24
+        }
+      ],
+      "metrics": {
+        "coverage": 0.2325925925925926,
+        "far": 0.9185185185185185,
+        "total_floor_area": 2480.0,
+        "building_footprint_area": 628.0,
+        "parking_provided": 24,
+        "parking_required": 24,
+        "parking_ok": true,
+        "setback_ok": true,
+        "min_gap_ok": true,
+        "actual_min_gap": 6.0,
+        "overlap_free": true,
+        "constraints_satisfied": true,
+        "violations": [],
+        "score": 100
+      }
+    },
+    {
+      "id": "AN-02",
+      "strategy": "courtyard",
+      "title_ko": "안 02 · 중앙 마당형 배치",
+      "description_ko": "중앙 마당형 배치 기반 후보로, 건물 4개와 주차 24면을 배치했습니다. 건폐율 23.3%(허용 55.0%), 용적률 0.92(허용 2.00), 최소 건물 간격 6.0m입니다. 모든 입력 제약을 충족하는 실행 가능한 배치안입니다.",
+      "placements": [
+        {
+          "building_id": "A",
+          "name": "A동 주거동",
+          "x": 28.0,
+          "y": 22.0,
+          "w": 12.0,
+          "d": 18.0,
+          "floors": 5,
+          "rotation": 90
+        },
+        {
+          "building_id": "B",
+          "name": "B동 주거동",
+          "x": 10.0,
+          "y": 22.0,
+          "w": 12.0,
+          "d": 16.0,
+          "floors": 5,
+          "rotation": 90
+        },
+        {
+          "building_id": "C",
+          "name": "C동 근린생활시설",
+          "x": 46.0,
+          "y": 22.0,
+          "w": 10.0,
+          "d": 14.0,
+          "floors": 2,
+          "rotation": 90
+        },
+        {
+          "building_id": "D",
+          "name": "D동 커뮤니티",
+          "x": 34.0,
+          "y": 8.0,
+          "w": 10.0,
+          "d": 8.0,
+          "floors": 2,
+          "rotation": 0
+        }
+      ],
+      "parking_blocks": [
+        {
+          "x": 2.0,
+          "y": 0.0,
+          "w": 30.0,
+          "d": 20.0,
+          "spaces": 24
+        }
+      ],
+      "metrics": {
+        "coverage": 0.2325925925925926,
+        "far": 0.9185185185185185,
+        "total_floor_area": 2480.0,
+        "building_footprint_area": 628.0,
+        "parking_provided": 24,
+        "parking_required": 24,
+        "parking_ok": true,
+        "setback_ok": true,
+        "min_gap_ok": true,
+        "actual_min_gap": 6.0,
+        "overlap_free": true,
+        "constraints_satisfied": true,
+        "violations": [],
+        "score": 100
+      }
+    },
+    {
+      "id": "AN-03",
+      "strategy": "perimeter",
+      "title_ko": "안 03 · 외곽 라인 배치",
+      "description_ko": "외곽 라인 배치 기반 후보로, 건물 4개와 주차 25면을 배치했습니다. 건폐율 23.3%(허용 55.0%), 용적률 0.92(허용 2.00), 최소 건물 간격 8.0m입니다. 모든 입력 제약을 충족하는 실행 가능한 배치안입니다.",
+      "placements": [
+        {
+          "building_id": "A",
+          "name": "A동 주거동",
+          "x": 10.0,
+          "y": 6.0,
+          "w": 18.0,
+          "d": 12.0,
+          "floors": 5,
+          "rotation": 0
+        },
+        {
+          "building_id": "B",
+          "name": "B동 주거동",
+          "x": 12.0,
+          "y": 28.0,
+          "w": 16.0,
+          "d": 12.0,
+          "floors": 5,
+          "rotation": 0
+        },
+        {
+          "building_id": "C",
+          "name": "C동 근린생활시설",
+          "x": 46.0,
+          "y": 8.0,
+          "w": 10.0,
+          "d": 14.0,
+          "floors": 2,
+          "rotation": 90
+        },
+        {
+          "building_id": "D",
+          "name": "D동 커뮤니티",
+          "x": 48.0,
+          "y": 30.0,
+          "w": 8.0,
+          "d": 10.0,
+          "floors": 2,
+          "rotation": 90
+        }
+      ],
+      "parking_blocks": [
+        {
+          "x": 30.0,
+          "y": 0.0,
+          "w": 14.0,
+          "d": 45.0,
+          "spaces": 25
+        }
+      ],
+      "metrics": {
+        "coverage": 0.2325925925925926,
+        "far": 0.9185185185185185,
+        "total_floor_area": 2480.0,
+        "building_footprint_area": 628.0,
+        "parking_provided": 25,
+        "parking_required": 24,
+        "parking_ok": true,
+        "setback_ok": true,
+        "min_gap_ok": true,
+        "actual_min_gap": 8.0,
+        "overlap_free": true,
+        "constraints_satisfied": true,
+        "violations": [],
+        "score": 100
+      }
+    }
+  ],
+  "recommended_id": "AN-01"
+}

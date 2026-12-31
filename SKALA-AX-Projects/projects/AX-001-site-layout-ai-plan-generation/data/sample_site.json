@@ -1,0 +1,28 @@
+{
+  "site": {
+    "name": "샘플 주거·근린 복합 단지",
+    "width": 60.0,
+    "height": 45.0,
+    "setback": {"north": 5.0, "south": 6.0, "east": 4.0, "west": 4.0},
+    "max_coverage": 0.55,
+    "max_far": 2.0,
+    "max_height": 18.0,
+    "entrance": {"x": 30.0, "y": 0.0, "side": "south"}
+  },
+  "buildings": [
+    {"id": "A", "name": "A동 주거동", "footprint_w": 18.0, "footprint_d": 12.0, "floors": 5, "required": true},
+    {"id": "B", "name": "B동 주거동", "footprint_w": 16.0, "footprint_d": 12.0, "floors": 5, "required": true},
+    {"id": "C", "name": "C동 근린생활시설", "footprint_w": 14.0, "footprint_d": 10.0, "floors": 2, "required": true},
+    {"id": "D", "name": "D동 커뮤니티", "footprint_w": 10.0, "footprint_d": 8.0, "floors": 2, "required": true}
+  ],
+  "parking": {
+    "required_spaces": 24,
+    "space_area": 25.0,
+    "stall_w": 2.5,
+    "stall_d": 5.0
+  },
+  "constraints": {
+    "min_building_gap": 6.0,
+    "road_width": 6.0
+  }
+}

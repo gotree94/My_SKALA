@@ -25,7 +25,7 @@ SKALA AX(AI 전환) 아이디어를 하나씩 구현하기 위한 마스터 목�
 
 | ID | 프로젝트명 | 카테고리 | 상태 | 폴더명 |
 |---|---|---|---|---|
-| AX-001 | 단지 배치계획과 AI 배치안 생성 | 건축/건설 | backlog | `AX-001-site-layout-ai-plan-generation` |
+| AX-001 | 단지 배치계획과 AI 배치안 생성 | 건축/건설 | in_progress | `AX-001-site-layout-ai-plan-generation` |
 | AX-002 | 건축 3D 모델 재질, 조명과 AI 렌더링 | 건축/건설 | backlog | `AX-002-building-3d-material-lighting-ai-rendering` |
 | AX-003 | AI 사례 비교를 활용한 건축설계 대지와 법규 분석 | 건축/건설 | backlog | `AX-003-site-and-regulation-analysis-with-ai-cases` |
 | AX-004 | AI 도면 검토 활용 건축 설계도서 작성 | 건축/건설 | backlog | `AX-004-ai-drawing-review-for-design-documents` |
