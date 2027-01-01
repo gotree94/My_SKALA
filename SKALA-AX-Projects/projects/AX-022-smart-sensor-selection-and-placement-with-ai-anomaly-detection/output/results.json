@@ -1,0 +1,141 @@
+{
+  "site": "펌프실 A",
+  "budget": 120.0,
+  "total_spent": 90.0,
+  "budget_remaining": 30.0,
+  "zones": [
+    {
+      "zone": "펌프-1 구역",
+      "area_m2": 20.0,
+      "criticality": "high",
+      "targets": [
+        "진동",
+        "과열",
+        "누설"
+      ],
+      "picks": [
+        {
+          "sensor": "음향센서",
+          "qty": 1,
+          "unit_cost": 12,
+          "cost": 12,
+          "detects": [
+            "누설",
+            "이상음",
+            "베어링"
+          ],
+          "mount": "주변 공간",
+          "reason": "목표 누설 감지"
+        },
+        {
+          "sensor": "온도센서",
+          "qty": 2,
+          "unit_cost": 5,
+          "cost": 10,
+          "detects": [
+            "과열",
+            "온도"
+          ],
+          "mount": "표면/근접",
+          "reason": "목표 과열 감지"
+        },
+        {
+          "sensor": "진동센서",
+          "qty": 1,
+          "unit_cost": 15,
+          "cost": 15,
+          "detects": [
+            "진동",
+            "베어링",
+            "불균형"
+          ],
+          "mount": "설비 표면",
+          "reason": "목표 진동 감지"
+        }
+      ],
+      "spent": 37.0,
+      "coverage_pct": 100,
+      "blind_spots": []
+    },
+    {
+      "zone": "전기반",
+      "area_m2": 12.0,
+      "criticality": "mid",
+      "targets": [
+        "과열",
+        "전류이상"
+      ],
+      "picks": [
+        {
+          "sensor": "전류센서",
+          "qty": 1,
+          "unit_cost": 8,
+          "cost": 8,
+          "detects": [
+            "과부하",
+            "전류이상",
+            "모터이상"
+          ],
+          "mount": "전원 라인",
+          "reason": "목표 전류이상 감지"
+        },
+        {
+          "sensor": "온도센서",
+          "qty": 1,
+          "unit_cost": 5,
+          "cost": 5,
+          "detects": [
+            "과열",
+            "온도"
+          ],
+          "mount": "표면/근접",
+          "reason": "목표 과열 감지"
+        }
+      ],
+      "spent": 13.0,
+      "coverage_pct": 100,
+      "blind_spots": []
+    },
+    {
+      "zone": "배관 라인",
+      "area_m2": 30.0,
+      "criticality": "mid",
+      "targets": [
+        "누설",
+        "압력",
+        "가스누설"
+      ],
+      "picks": [
+        {
+          "sensor": "압력센서",
+          "qty": 2,
+          "unit_cost": 10,
+          "cost": 20,
+          "detects": [
+            "압력",
+            "누설",
+            "막힘"
+          ],
+          "mount": "배관/라인",
+          "reason": "목표 누설, 압력 감지"
+        },
+        {
+          "sensor": "가스센서",
+          "qty": 1,
+          "unit_cost": 20,
+          "cost": 20,
+          "detects": [
+            "가스누설",
+            "유해가스"
+          ],
+          "mount": "주변 공간",
+          "reason": "목표 가스누설 감지"
+        }
+      ],
+      "spent": 40.0,
+      "coverage_pct": 100,
+      "blind_spots": []
+    }
+  ],
+  "summary_ko": "구역 3개, 총 90.0만원 사용(예산 120.0만원), 미감지 목표 0건."
+}

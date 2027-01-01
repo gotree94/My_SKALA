@@ -1,0 +1,252 @@
+{
+  "project": "픽앤플레이스 Z축 리프트",
+  "requirements": {
+    "motion": "linear",
+    "load": "mid",
+    "precision": "high",
+    "speed": "mid",
+    "cost": "mid",
+    "stroke_mm": 200,
+    "speed_mm_s": 250,
+    "accel_mm_s2": 1000,
+    "load_kg": 15
+  },
+  "recommendations": [
+    {
+      "name": "리니어 액추에이터(전동)",
+      "motion": "linear",
+      "load": "mid",
+      "precision": "mid",
+      "speed": "mid",
+      "cost": "mid",
+      "notes": "일체형 구성, 유지보수 용이",
+      "score": 78.8,
+      "reasons": [
+        "동작 방식 적합",
+        "하중 1.0",
+        "정밀도 0.5",
+        "속도 1.0",
+        "비용 1.0"
+      ],
+      "rank": 1
+    },
+    {
+      "name": "서보모터+볼스크류",
+      "motion": "linear",
+      "load": "high",
+      "precision": "high",
+      "speed": "mid",
+      "cost": "high",
+      "notes": "고정밀 위치제어, 강성 우수",
+      "score": 72.5,
+      "reasons": [
+        "동작 방식 적합",
+        "하중 0.5",
+        "정밀도 1.0",
+        "속도 1.0",
+        "비용 0.5"
+      ],
+      "rank": 2
+    },
+    {
+      "name": "스테퍼모터+리드스크류",
+      "motion": "linear",
+      "load": "mid",
+      "precision": "mid",
+      "speed": "low",
+      "cost": "low",
+      "notes": "저비용/간단 제어, 탈조 주의",
+      "score": 66.2,
+      "reasons": [
+        "동작 방식 적합",
+        "하중 1.0",
+        "정밀도 0.5",
+        "속도 0.5",
+        "비용 0.5"
+      ],
+      "rank": 3
+    }
+  ],
+  "all": [
+    {
+      "name": "리니어 액추에이터(전동)",
+      "motion": "linear",
+      "load": "mid",
+      "precision": "mid",
+      "speed": "mid",
+      "cost": "mid",
+      "notes": "일체형 구성, 유지보수 용이",
+      "score": 78.8,
+      "reasons": [
+        "동작 방식 적합",
+        "하중 1.0",
+        "정밀도 0.5",
+        "속도 1.0",
+        "비용 1.0"
+      ],
+      "rank": 1
+    },
+    {
+      "name": "서보모터+볼스크류",
+      "motion": "linear",
+      "load": "high",
+      "precision": "high",
+      "speed": "mid",
+      "cost": "high",
+      "notes": "고정밀 위치제어, 강성 우수",
+      "score": 72.5,
+      "reasons": [
+        "동작 방식 적합",
+        "하중 0.5",
+        "정밀도 1.0",
+        "속도 1.0",
+        "비용 0.5"
+      ],
+      "rank": 2
+    },
+    {
+      "name": "스테퍼모터+리드스크류",
+      "motion": "linear",
+      "load": "mid",
+      "precision": "mid",
+      "speed": "low",
+      "cost": "low",
+      "notes": "저비용/간단 제어, 탈조 주의",
+      "score": 66.2,
+      "reasons": [
+        "동작 방식 적합",
+        "하중 1.0",
+        "정밀도 0.5",
+        "속도 0.5",
+        "비용 0.5"
+      ],
+      "rank": 3
+    },
+    {
+      "name": "공압 실린더",
+      "motion": "linear",
+      "load": "mid",
+      "precision": "low",
+      "speed": "high",
+      "cost": "low",
+      "notes": "고속/단순 왕복, 위치정밀도 낮음",
+      "score": 61.2,
+      "reasons": [
+        "동작 방식 적합",
+        "하중 1.0",
+        "정밀도 0.1",
+        "속도 0.5",
+        "비용 0.5"
+      ],
+      "rank": 4
+    },
+    {
+      "name": "서보모터+감속기(회전)",
+      "motion": "rotary",
+      "load": "high",
+      "precision": "high",
+      "speed": "mid",
+      "cost": "high",
+      "notes": "회전 토크 제어, 감속비 선정 필요",
+      "score": 37.5,
+      "reasons": [
+        "동작 방식 불일치",
+        "하중 0.5",
+        "정밀도 1.0",
+        "속도 1.0",
+        "비용 0.5"
+      ],
+      "rank": 5
+    },
+    {
+      "name": "BLDC 직접구동",
+      "motion": "rotary",
+      "load": "mid",
+      "precision": "mid",
+      "speed": "high",
+      "cost": "mid",
+      "notes": "고속 회전, 저유지보수",
+      "score": 37.5,
+      "reasons": [
+        "동작 방식 불일치",
+        "하중 1.0",
+        "정밀도 0.5",
+        "속도 0.5",
+        "비용 1.0"
+      ],
+      "rank": 6
+    }
+  ],
+  "profile": {
+    "stroke_mm": 200.0,
+    "vmax_mm_s": 250.0,
+    "accel_mm_s2": 1000.0,
+    "t_acc_s": 0.25,
+    "t_const_s": 0.55,
+    "total_time_s": 1.05,
+    "samples": [
+      {
+        "t_s": 0.0,
+        "pos_mm": 0.0,
+        "vel_mm_s": 0.0
+      },
+      {
+        "t_s": 0.105,
+        "pos_mm": 5.513,
+        "vel_mm_s": 105.0
+      },
+      {
+        "t_s": 0.21,
+        "pos_mm": 22.05,
+        "vel_mm_s": 210.0
+      },
+      {
+        "t_s": 0.315,
+        "pos_mm": 47.5,
+        "vel_mm_s": 250.0
+      },
+      {
+        "t_s": 0.42,
+        "pos_mm": 73.75,
+        "vel_mm_s": 250.0
+      },
+      {
+        "t_s": 0.525,
+        "pos_mm": 100.0,
+        "vel_mm_s": 250.0
+      },
+      {
+        "t_s": 0.63,
+        "pos_mm": 126.25,
+        "vel_mm_s": 250.0
+      },
+      {
+        "t_s": 0.735,
+        "pos_mm": 152.5,
+        "vel_mm_s": 250.0
+      },
+      {
+        "t_s": 0.84,
+        "pos_mm": 177.95,
+        "vel_mm_s": 210.0
+      },
+      {
+        "t_s": 0.945,
+        "pos_mm": 194.488,
+        "vel_mm_s": 105.0
+      },
+      {
+        "t_s": 1.05,
+        "pos_mm": 200.0,
+        "vel_mm_s": 0.0
+      }
+    ]
+  },
+  "sizing": {
+    "load_kg": 15.0,
+    "required_force_n": 220.7,
+    "safety_factor": 1.5,
+    "note": "상세 선정은 감속비/볼스크류 리드/관성비를 추가 검토 필요"
+  },
+  "summary_ko": "추천 액추에이터: 리니어 액추에이터(전동) (78.8점). 이동 200.0mm, 총 1.05s 사다리꼴 프로파일 생성. 필요 추력(안전계수1.5) 220.7N."
+}

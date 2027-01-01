@@ -1,0 +1,16 @@
+{
+  "equipment": "CNC-03",
+  "period": "2026-12-20 1교대",
+  "planned_min": 480,
+  "planned_stop_min": 40,
+  "ideal_cycle_sec": 45,
+  "total_count": 500,
+  "good_count": 470,
+  "losses": [
+    {"type": "고장정지", "minutes": 35},
+    {"type": "셋업/조정", "minutes": 25},
+    {"type": "소정지/공전", "minutes": 15},
+    {"type": "속도저하", "minutes": 20},
+    {"type": "초기불량", "minutes": 0}
+  ]
+}

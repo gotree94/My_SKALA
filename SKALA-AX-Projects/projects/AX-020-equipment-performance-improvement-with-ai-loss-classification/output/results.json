@@ -1,0 +1,66 @@
+{
+  "equipment": "CNC-03",
+  "period": "2026-12-20 1교대",
+  "planned_min": 480.0,
+  "run_time_min": 440.0,
+  "operating_time_min": 380.0,
+  "net_operating_time_min": 345.0,
+  "total_count": 500,
+  "good_count": 470,
+  "defect_count": 30,
+  "availability_pct": 86.36,
+  "performance_pct": 98.68,
+  "quality_pct": 94.0,
+  "oee_pct": 80.11,
+  "losses": [
+    {
+      "type": "고장정지",
+      "category": "가동손실",
+      "minutes": 35.0,
+      "action": "예방보전/부품 교체 주기 최적화, 고장 이력 기반 점검"
+    },
+    {
+      "type": "셋업/조정",
+      "category": "가동손실",
+      "minutes": 25.0,
+      "action": "SMED/작업표준화, 셋업 체크리스트 적용"
+    },
+    {
+      "type": "불량품 손실(환산)",
+      "category": "품질손실",
+      "minutes": 22.5,
+      "action": "불량 원인분석/검사 강화"
+    },
+    {
+      "type": "속도저하",
+      "category": "성능손실",
+      "minutes": 20.0,
+      "action": "기준 속도 재설정, 마모 부품 점검/파라미터 튜닝"
+    },
+    {
+      "type": "소정지/공전",
+      "category": "성능손실",
+      "minutes": 15.0,
+      "action": "센서/가이드 정렬 점검, 막힘 원인 제거"
+    },
+    {
+      "type": "초기불량",
+      "category": "품질손실",
+      "minutes": 0.0,
+      "action": "초품검사 강화, 조건 표준화"
+    },
+    {
+      "type": "공정불량",
+      "category": "품질손실",
+      "minutes": 0.0,
+      "action": "원인공정 품질관리, 검사/피드백 루프 강화"
+    }
+  ],
+  "top_loss": {
+    "type": "고장정지",
+    "category": "가동손실",
+    "minutes": 35.0,
+    "action": "예방보전/부품 교체 주기 최적화, 고장 이력 기반 점검"
+  },
+  "summary_ko": "OEE 80.11% (A 86.4% / P 98.7% / Q 94.0%). 최대 손실: 고장정지."
+}
