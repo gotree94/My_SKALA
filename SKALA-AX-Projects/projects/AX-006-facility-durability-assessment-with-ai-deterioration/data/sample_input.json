@@ -1,0 +1,10 @@
+{
+  "facility_name": "○○ 지하차도",
+  "inspection_date": "2027-01-01",
+  "components": [
+    {"id":"C1","name":"상부 슬래브","type":"슬래브","env":"제설염","age_years":28,"design_life":50,"cover_mm":35,"carbonation_mm":12,"chloride_pct":0.25,"crack_width_mm":0.25,"spall_pct":4.0,"rebar_corrosion_pct":8.0},
+    {"id":"C2","name":"측벽","type":"벽체","env":"지하","age_years":28,"design_life":50,"cover_mm":40,"carbonation_mm":10,"chloride_pct":0.10,"crack_width_mm":0.15,"spall_pct":1.0,"rebar_corrosion_pct":3.0},
+    {"id":"C3","name":"바닥판","type":"슬래브","env":"제설염","age_years":28,"design_life":50,"cover_mm":30,"carbonation_mm":18,"chloride_pct":0.45,"crack_width_mm":0.45,"spall_pct":12.0,"rebar_corrosion_pct":18.0},
+    {"id":"C4","name":"교각 A","type":"기둥","env":"해안","age_years":20,"design_life":50,"cover_mm":50,"carbonation_mm":8,"chloride_pct":0.18,"crack_width_mm":0.10,"spall_pct":0.0,"rebar_corrosion_pct":2.0}
+  ]
+}

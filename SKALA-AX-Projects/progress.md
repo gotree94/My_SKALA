@@ -1,19 +1,24 @@
-# Progress Tracker
+# 진행 현황
 
-## Current Status
-- **Phase**: Foundation setup
-- **Completed**: 0 / 133
-- **In Progress**: None
-- **Next Up**: AX-001
+## 현재 상태
+- **단계**: 프로젝트 구현
+- **완료**: 0 / 133
+- **진행 중**: AX-001~AX-006 — 프로토타입 구현 및 검증 완료
+- **다음 후보**: AX-007 (AI 균열 탐지로 시설물 외관조사 및 안전점검)
 
-## How to use
-1. Pick the next backlog item from `project-list.md`.
-2. Create/open its folder under `projects/`.
-3. Copy `TEMPLATE.md` into the project folder as `README.md` and fill it in.
-4. Update status in `project-list.csv` / `project-list.md` (`backlog` -> `in_progress` -> `done`).
-5. Log decisions and outcomes here.
+## 작업 규칙
+1. `project-list.md`에서 다음 프로젝트를 선택합니다.
+2. `projects/` 아래 프로젝트 폴더를 만들고 `TEMPLATE.md`를 기반으로 `README.md`를 작성합니다.
+3. 상태를 `in_progress`로 변경합니다.
+4. 구현/검증 후 상태를 `done`으로 변경하고 아래 로그에 기록합니다.
 
-## Log
-| Date | Project | Action | Notes |
+## 로그
+| 날짜 | 프로젝트 | 작업 | 비고 |
 |---|---|---|---|
-| 2026-12-31 | Foundation | Created workspace | Initial directory, master list, template |
+| 2026-12-31 | 기반 구축 | 작업공간/마스터 목록 생성 | `D:\github\My_SKALA\SKALA-AX-Projects` 기준으로 한글 문서/목록 복구 |
+| 2027-01-01 | AX-001 | 프로토타입 구현 | 입력 스키마/생성기/지표/리포트 완성, `python run.py` 성공, unittest 16개 통과 |
+| 2027-01-01 | AX-002 | 프로토타입 구현 | 3D 씬/재질·조명 추천/소프트웨어 렌더러/리포트 완성, `python run.py` 성공, unittest 11개 통과 |
+| 2027-01-01 | AX-003 | 프로토타입 구현 | 대지·법규 체크/유사 사례 비교 엔진, `python run.py` 성공, unittest 4개 통과 |
+| 2027-01-01 | AX-004 | 프로토타입 구현 | 도면/도서 누락·불일치 검토 엔진, `python run.py` 성공, unittest 1개 통과 |
+| 2027-01-01 | AX-005 | 프로토타입 구현 | 존 기반 평면 배치/동선 지표 생성, `python run.py` 성공, unittest 1개 통과 |
+| 2027-01-01 | AX-006 | 프로토타입 구현 | 열화지수/잔여수명/등급·우선순위 산정, `python run.py` 성공, unittest 1개 통과 |

@@ -1,0 +1,75 @@
+{
+  "project_name": "소규모 업무시설 설계도서 세트",
+  "score": 9,
+  "summary_ko": "총 9건 이슈(High 4 / Medium 4 / Low 1)가 발견되었습니다.",
+  "issues": [
+    {
+      "severity": "medium",
+      "code": "NO-NORTH",
+      "location": "A-101",
+      "message": "1층 평면도 방위표 누락",
+      "suggestion": "방위표 추가"
+    },
+    {
+      "severity": "medium",
+      "code": "NO-DIM",
+      "location": "A-201",
+      "message": "입면도 치수 표기 누락",
+      "suggestion": "주요 치수/레벨 표기"
+    },
+    {
+      "severity": "medium",
+      "code": "NO-NORTH",
+      "location": "A-201",
+      "message": "입면도 방위표 누락",
+      "suggestion": "방위표 추가"
+    },
+    {
+      "severity": "high",
+      "code": "NO-TITLE",
+      "location": "E-001",
+      "message": "전기계통도 표제란 누락",
+      "suggestion": "표제란(도면명/축척/개정) 추가"
+    },
+    {
+      "severity": "medium",
+      "code": "NO-DIM",
+      "location": "E-001",
+      "message": "전기계통도 치수 표기 누락",
+      "suggestion": "주요 치수/레벨 표기"
+    },
+    {
+      "severity": "low",
+      "code": "NO-SCALE",
+      "location": "E-001",
+      "message": "전기계통도 축척 미기재",
+      "suggestion": "축척 명시"
+    },
+    {
+      "severity": "high",
+      "code": "MISS-DISC",
+      "location": "기계",
+      "message": "필수 분야 도면 누락: 기계",
+      "suggestion": "기계 도면 세트 추가"
+    },
+    {
+      "severity": "high",
+      "code": "MISS-SPEC",
+      "location": "DOC-02",
+      "message": "필수 설계도서 누락: 마감표",
+      "suggestion": "실별 마감 재료/코드 기재"
+    },
+    {
+      "severity": "high",
+      "code": "MISS-SPEC",
+      "location": "DOC-03",
+      "message": "필수 설계도서 누락: 창호일람표",
+      "suggestion": "창호 규격/유형/수량 기재"
+    }
+  ],
+  "stats": {
+    "drawings": 5,
+    "specs": 4,
+    "issues": 9
+  }
+}

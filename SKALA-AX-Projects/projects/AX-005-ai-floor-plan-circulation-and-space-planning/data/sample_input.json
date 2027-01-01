@@ -1,0 +1,11 @@
+{
+  "floor": {"name":"1층 업무/커뮤니티", "width": 24.0, "depth": 16.0, "corridor_width": 2.0},
+  "rooms": [
+    {"id":"R1","name":"로비","area":24.0,"zone":"public","adjacency":["R2","R3"]},
+    {"id":"R2","name":"회의실","area":18.0,"zone":"public","adjacency":["R1"]},
+    {"id":"R3","name":"사무실","area":36.0,"zone":"private","adjacency":["R1","R4"]},
+    {"id":"R4","name":"집중업무실","area":16.0,"zone":"private","adjacency":["R3"]},
+    {"id":"R5","name":"탕비/휴게","area":12.0,"zone":"service","adjacency":["R3"]},
+    {"id":"R6","name":"창고","area":8.0,"zone":"service","adjacency":["R5"]}
+  ]
+}
