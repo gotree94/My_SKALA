@@ -1,0 +1,27 @@
+{
+  "site": {"name": "샘플 주거·근린 복합 단지", "width": 60.0, "height": 45.0},
+  "materials": [
+    {"id": "concrete", "name": "노출 콘크리트", "color": [176, 178, 174], "roughness": 0.85, "metallic": 0.0, "opacity": 1.0, "category": "wall"},
+    {"id": "wood", "name": "온성 목재 패널", "color": [184, 132, 84], "roughness": 0.72, "metallic": 0.0, "opacity": 1.0, "category": "wall"},
+    {"id": "brick", "name": "테라코타 벽돌", "color": [176, 104, 78], "roughness": 0.8, "metallic": 0.0, "opacity": 1.0, "category": "wall"},
+    {"id": "glass", "name": "로이 유리 커튼월", "color": [112, 152, 178], "roughness": 0.12, "metallic": 0.35, "opacity": 0.85, "category": "glass"},
+    {"id": "metal", "name": "다크 알루미늄", "color": [78, 86, 96], "roughness": 0.28, "metallic": 0.8, "opacity": 1.0, "category": "accent"}
+  ],
+  "lighting": [
+    {"id": "day_clear", "name": "맑은 주간 자연광", "sun_azimuth": 150.0, "sun_elevation": 58.0, "sun_color": [255, 250, 238], "ambient": 0.38, "interior_glow": 0.1, "sky_color": [166, 204, 236]},
+    {"id": "golden", "name": "따뜻한 석양", "sun_azimuth": 255.0, "sun_elevation": 18.0, "sun_color": [255, 190, 128], "ambient": 0.24, "interior_glow": 0.45, "sky_color": [224, 168, 138]},
+    {"id": "night", "name": "도시 야경", "sun_azimuth": 320.0, "sun_elevation": -10.0, "sun_color": [130, 152, 210], "ambient": 0.12, "interior_glow": 0.95, "sky_color": [34, 44, 72]},
+    {"id": "cool_office", "name": "절제된 오피스 주광", "sun_azimuth": 120.0, "sun_elevation": 68.0, "sun_color": [236, 244, 255], "ambient": 0.42, "interior_glow": 0.05, "sky_color": [186, 212, 236]}
+  ],
+  "masses": [
+    {"id": "A", "name": "A동 주거동", "x": 6.0, "y": 24.0, "w": 18.0, "d": 12.0, "h": 15.0, "material_id": "concrete", "window_ratio": 0.4},
+    {"id": "B", "name": "B동 주거동", "x": 32.0, "y": 24.0, "w": 16.0, "d": 12.0, "h": 15.0, "material_id": "concrete", "window_ratio": 0.4},
+    {"id": "C", "name": "C동 근린생활시설", "x": 6.0, "y": 7.0, "w": 14.0, "d": 10.0, "h": 6.0, "material_id": "brick", "window_ratio": 0.5},
+    {"id": "D", "name": "D동 커뮤니티", "x": 30.0, "y": 7.0, "w": 10.0, "d": 8.0, "h": 6.0, "material_id": "wood", "window_ratio": 0.45}
+  ],
+  "moods": [
+    {"id": "warm_day", "name": "따뜻한 주간", "keywords": ["따뜻", "주간", "자연"], "preferred_materials": ["wood", "brick"], "preferred_lighting": "day_clear"},
+    {"id": "urban_night", "name": "도시 야경", "keywords": ["도시", "야경", "고급"], "preferred_materials": ["glass", "metal"], "preferred_lighting": "night"},
+    {"id": "minimal_office", "name": "절제된 오피스", "keywords": ["절제", "차가", "주간"], "preferred_materials": ["concrete", "glass"], "preferred_lighting": "cool_office"}
+  ]
+}
