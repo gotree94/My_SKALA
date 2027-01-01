@@ -1,0 +1,47 @@
+{
+  "facility": "○○ 공공시설",
+  "total": 5,
+  "by_category": {
+    "점검": 2,
+    "안전": 2,
+    "보수": 1
+  },
+  "records": [
+    {
+      "date": "2026-11-01",
+      "component": "슬래브",
+      "text": "정기 안전점검 실시, 균열폭 계측",
+      "category": "점검",
+      "confidence": 0.8
+    },
+    {
+      "date": "2026-11-15",
+      "component": "계단",
+      "text": "미끄럼 민원 접수되어 논슬립 교체",
+      "category": "안전",
+      "confidence": 0.6
+    },
+    {
+      "date": "2026-12-02",
+      "component": "외벽",
+      "text": "누수 부위 방수 보수 완료",
+      "category": "보수",
+      "confidence": 0.8
+    },
+    {
+      "date": "2026-12-20",
+      "component": "주차장",
+      "text": "차량 충돌로 난간 파손, 긴급 위험 조치",
+      "category": "안전",
+      "confidence": 0.6
+    },
+    {
+      "date": "2026-12-28",
+      "component": "옥상",
+      "text": "배수구 청소 및 상태 조사",
+      "category": "점검",
+      "confidence": 0.6
+    }
+  ],
+  "summary_ko": "총 5건 기록을 분류했습니다. 분포: {'점검': 2, '안전': 2, '보수': 1}"
+}

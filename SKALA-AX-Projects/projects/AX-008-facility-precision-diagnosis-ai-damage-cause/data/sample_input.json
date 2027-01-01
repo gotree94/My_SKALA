@@ -1,0 +1,8 @@
+{
+  "facility":"○○교량","inspection_date":"2027-01-01",
+  "findings":[
+    {"id":"F1","component":"바닥판","symptom":"망상균열/누수","pattern":"망상","crack_width_mm":0.2,"cover_mm":40,"carbonation_mm":10,"chloride_pct":0.05,"spall_pct":0,"corrosion":false,"leakage":true,"moisture_high":true,"env":"일반대기"},
+    {"id":"F2","component":"교각","symptom":"수직/사선균열 확대","pattern":"전단","crack_width_mm":0.6,"cover_mm":50,"carbonation_mm":15,"chloride_pct":0.12,"spall_pct":3,"corrosion":true,"leakage":false,"moisture_high":false,"env":"해안"},
+    {"id":"F3","component":"난간벽","symptom":"박락 및 백태","pattern":"수축","crack_width_mm":0.15,"cover_mm":25,"carbonation_mm":28,"chloride_pct":0.32,"spall_pct":8,"corrosion":true,"leakage":false,"moisture_high":true,"env":"제설염"}
+  ]
+}

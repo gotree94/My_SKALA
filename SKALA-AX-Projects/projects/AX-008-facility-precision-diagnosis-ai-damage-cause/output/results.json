@@ -1,0 +1,84 @@
+{
+  "facility": "○○교량",
+  "inspection_date": "2027-01-01",
+  "items": [
+    {
+      "id": "F1",
+      "component": "바닥판",
+      "symptom": "망상균열/누수",
+      "severity": "C",
+      "causes": [
+        {
+          "cause": "건조수축/온도",
+          "confidence": 0.6,
+          "action": "균열 주입/실링, 신축줄눈·양생 개선"
+        },
+        {
+          "cause": "누수/침투",
+          "confidence": 0.6,
+          "action": "누수원 차단, 방수층 보수, 배수 개선"
+        }
+      ],
+      "primary_cause": "건조수축/온도"
+    },
+    {
+      "id": "F2",
+      "component": "교각",
+      "symptom": "수직/사선균열 확대",
+      "severity": "D",
+      "causes": [
+        {
+          "cause": "하중/구조균열",
+          "confidence": 0.85,
+          "action": "구조안전성 검토 후 보강(탄소섬유/강판/단면증대)"
+        },
+        {
+          "cause": "염해",
+          "confidence": 0.6,
+          "action": "염화물 제거/침투차단, 단면복구, 방식 처리"
+        },
+        {
+          "cause": "철근부식",
+          "confidence": 0.6,
+          "action": "녹 제거·방청·단면복구, 필요시 철근보강"
+        }
+      ],
+      "primary_cause": "하중/구조균열"
+    },
+    {
+      "id": "F3",
+      "component": "난간벽",
+      "symptom": "박락 및 백태",
+      "severity": "D",
+      "causes": [
+        {
+          "cause": "염해",
+          "confidence": 0.9,
+          "action": "염화물 제거/침투차단, 단면복구, 방식 처리"
+        },
+        {
+          "cause": "탄산화",
+          "confidence": 0.9,
+          "action": "재알칼리화/표면보호, 단면보수"
+        },
+        {
+          "cause": "철근부식",
+          "confidence": 0.6,
+          "action": "녹 제거·방청·단면복구, 필요시 철근보강"
+        },
+        {
+          "cause": "건조수축/온도",
+          "confidence": 0.6,
+          "action": "균열 주입/실링, 신축줄눈·양생 개선"
+        },
+        {
+          "cause": "누수/침투",
+          "confidence": 0.6,
+          "action": "누수원 차단, 방수층 보수, 배수 개선"
+        }
+      ],
+      "primary_cause": "염해"
+    }
+  ],
+  "summary_ko": "3건 진단 중 구조/부식 관련 고위험(D) 2건."
+}

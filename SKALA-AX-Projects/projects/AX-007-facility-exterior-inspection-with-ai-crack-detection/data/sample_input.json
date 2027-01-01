@@ -1,0 +1,7 @@
+{
+  "facility": "○○ 옹벽 외관점검",
+  "images": [
+    {"file": "sample_wall_1.png", "component": "옹벽-A구간", "generate_sample": true},
+    {"file": "sample_wall_2.png", "component": "옹벽-B구간", "generate_sample": true}
+  ]
+}
