@@ -1,0 +1,136 @@
+{
+  "factory": "○○ 제조라인",
+  "period": "2026-12",
+  "total": {
+    "count": 10,
+    "defects": 4,
+    "defect_rate_pct": 40.0
+  },
+  "by_machine": [
+    {
+      "dimension": "machine",
+      "value": "M2",
+      "count": 4,
+      "defects": 4,
+      "defect_rate_pct": 100.0
+    },
+    {
+      "dimension": "machine",
+      "value": "M1",
+      "count": 4,
+      "defects": 0,
+      "defect_rate_pct": 0.0
+    },
+    {
+      "dimension": "machine",
+      "value": "M3",
+      "count": 2,
+      "defects": 0,
+      "defect_rate_pct": 0.0
+    }
+  ],
+  "by_shift": [
+    {
+      "dimension": "shift",
+      "value": "B",
+      "count": 4,
+      "defects": 2,
+      "defect_rate_pct": 50.0
+    },
+    {
+      "dimension": "shift",
+      "value": "A",
+      "count": 6,
+      "defects": 2,
+      "defect_rate_pct": 33.33
+    }
+  ],
+  "by_product": [
+    {
+      "dimension": "product",
+      "value": "P-A",
+      "count": 5,
+      "defects": 2,
+      "defect_rate_pct": 40.0
+    },
+    {
+      "dimension": "product",
+      "value": "P-B",
+      "count": 5,
+      "defects": 2,
+      "defect_rate_pct": 40.0
+    }
+  ],
+  "by_defect_type": [
+    {
+      "dimension": "defect_type",
+      "value": "치수불량",
+      "count": 3,
+      "defects": 3,
+      "defect_rate_pct": 100.0
+    },
+    {
+      "dimension": "defect_type",
+      "value": "표면불량",
+      "count": 1,
+      "defects": 1,
+      "defect_rate_pct": 100.0
+    }
+  ],
+  "parameter_insights": [
+    {
+      "param": "speed",
+      "defect_avg": 137.25,
+      "ok_avg": 121.5,
+      "diff": 15.75,
+      "risk_direction": "높음",
+      "suggested_threshold": 129.375,
+      "defect_coverage_pct": 100.0
+    },
+    {
+      "param": "temperature",
+      "defect_avg": 97.0,
+      "ok_avg": 84.667,
+      "diff": 12.333,
+      "risk_direction": "높음",
+      "suggested_threshold": 90.833,
+      "defect_coverage_pct": 100.0
+    },
+    {
+      "param": "pressure",
+      "defect_avg": 5.95,
+      "ok_avg": 5.15,
+      "diff": 0.8,
+      "risk_direction": "높음",
+      "suggested_threshold": 5.55,
+      "defect_coverage_pct": 100.0
+    }
+  ],
+  "cause_candidates": [
+    {
+      "cause": "설비 M2 불량률 높음",
+      "evidence": "100.0% (4/4)",
+      "priority": "HIGH",
+      "action": "M2 설비 점검/정비 및 조건 재확인"
+    },
+    {
+      "cause": "B 근무조 불량 집중",
+      "evidence": "50.0%",
+      "priority": "MEDIUM",
+      "action": "작업표준/교육/인계 프로세스 점검"
+    },
+    {
+      "cause": "speed 높음 구간 위험",
+      "evidence": "불량평균 137.25 vs 정상 121.5, 커버리지 100.0%",
+      "priority": "HIGH",
+      "action": "speed 상한 129.375 기준 관리"
+    },
+    {
+      "cause": "temperature 높음 구간 위험",
+      "evidence": "불량평균 97.0 vs 정상 84.667, 커버리지 100.0%",
+      "priority": "HIGH",
+      "action": "temperature 상한 90.833 기준 관리"
+    }
+  ],
+  "summary_ko": "총 10건 중 불량 4건(40.0%). 주요 후보: 설비 M2 불량률 높음."
+}

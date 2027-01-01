@@ -1,0 +1,73 @@
+{
+  "line": "성형라인-1 반제품 검사",
+  "count": 4,
+  "counts": {
+    "합격": 1,
+    "재검": 1,
+    "불합격": 2
+  },
+  "results": [
+    {
+      "file": "ok_01.png",
+      "item": "샘플-정상1",
+      "expected": "합격",
+      "judgement": "합격",
+      "score": 100.0,
+      "area_ratio": 0.4762,
+      "dark_ratio": 0.0,
+      "edge_mean": 19.76,
+      "std": 9.15,
+      "reasons": [
+        "기준 충족"
+      ],
+      "overlay": "overlay_ok_01.png"
+    },
+    {
+      "file": "ng_scratch.png",
+      "item": "샘플-스크래치",
+      "expected": "불합격",
+      "judgement": "재검",
+      "score": 65.0,
+      "area_ratio": 0.4763,
+      "dark_ratio": 0.01716,
+      "edge_mean": 23.34,
+      "std": 26.17,
+      "reasons": [
+        "이물/스크래치 의심(저명도비 0.0172 > 0.01)"
+      ],
+      "overlay": "overlay_ng_scratch.png"
+    },
+    {
+      "file": "ng_spot.png",
+      "item": "샘플-이물얼룩",
+      "expected": "불합격",
+      "judgement": "불합격",
+      "score": 50.0,
+      "area_ratio": 0.4764,
+      "dark_ratio": 0.04224,
+      "edge_mean": 20.76,
+      "std": 40.36,
+      "reasons": [
+        "이물/스크래치 의심(저명도비 0.0422 > 0.01)",
+        "표면 불균일(표준편차 40.4 > 35)"
+      ],
+      "overlay": "overlay_ng_spot.png"
+    },
+    {
+      "file": "ng_underfill.png",
+      "item": "샘플-미충진",
+      "expected": "불합격",
+      "judgement": "불합격",
+      "score": 55.0,
+      "area_ratio": 0.0814,
+      "dark_ratio": 0.0,
+      "edge_mean": 16.57,
+      "std": 13.49,
+      "reasons": [
+        "충진/치수 부족(면적비 0.081 < 0.18)"
+      ],
+      "overlay": "overlay_ng_underfill.png"
+    }
+  ],
+  "summary_ko": "4개 반제품 검사: 합격 1건, 재검 1건, 불합격 2건."
+}

@@ -1,0 +1,283 @@
+{
+  "plant": "○○ 정수장",
+  "date": "2027-01-01",
+  "layout": {
+    "screen_title": "플랜트 통합 관제 HMI",
+    "sections": [
+      {
+        "section": "유입",
+        "widgets": [
+          {
+            "type": "KPI 카드",
+            "items": [
+              "유입유량"
+            ]
+          },
+          {
+            "type": "트렌드 차트",
+            "items": [
+              "유입유량"
+            ]
+          },
+          {
+            "type": "상태 표시등",
+            "items": [
+              "유입유량"
+            ]
+          }
+        ],
+        "alarm_panel": true
+      },
+      {
+        "section": "펌프",
+        "widgets": [
+          {
+            "type": "KPI 카드",
+            "items": [
+              "펌프토출압력"
+            ]
+          },
+          {
+            "type": "트렌드 차트",
+            "items": [
+              "펌프토출압력"
+            ]
+          },
+          {
+            "type": "상태 표시등",
+            "items": [
+              "펌프토출압력"
+            ]
+          }
+        ],
+        "alarm_panel": true
+      },
+      {
+        "section": "저수조",
+        "widgets": [
+          {
+            "type": "KPI 카드",
+            "items": [
+              "저수조수위"
+            ]
+          },
+          {
+            "type": "트렌드 차트",
+            "items": [
+              "저수조수위"
+            ]
+          },
+          {
+            "type": "상태 표시등",
+            "items": [
+              "저수조수위"
+            ]
+          }
+        ],
+        "alarm_panel": true
+      },
+      {
+        "section": "약품",
+        "widgets": [
+          {
+            "type": "KPI 카드",
+            "items": [
+              "잔류염소"
+            ]
+          },
+          {
+            "type": "트렌드 차트",
+            "items": [
+              "잔류염소"
+            ]
+          },
+          {
+            "type": "상태 표시등",
+            "items": [
+              "잔류염소"
+            ]
+          }
+        ],
+        "alarm_panel": true
+      }
+    ],
+    "global_widgets": [
+      {
+        "type": "알람 요약 배너",
+        "items": [
+          "HIGH/MEDIUM/LOW 카운트"
+        ]
+      },
+      {
+        "type": "이벤트 타임라인",
+        "items": [
+          "최근 이상징후"
+        ]
+      },
+      {
+        "type": "운전모드/통신상태",
+        "items": [
+          "SCADA 통신",
+          "제어모드"
+        ]
+      }
+    ]
+  },
+  "tag_results": [
+    {
+      "tag": "FT-101",
+      "name": "유입유량",
+      "group": "유입",
+      "unit": "m3/h",
+      "status": "정상",
+      "alerts": [],
+      "last": 122,
+      "min": 118,
+      "max": 130
+    },
+    {
+      "tag": "PT-201",
+      "name": "펌프토출압력",
+      "group": "펌프",
+      "unit": "bar",
+      "status": "위험",
+      "alerts": [
+        {
+          "ts": "10:10",
+          "type": "급변",
+          "detail": "delta=1.5999999999999996",
+          "severity": "MEDIUM"
+        },
+        {
+          "ts": "10:15",
+          "type": "상한초과",
+          "detail": "6.4 > 6.0",
+          "severity": "HIGH"
+        },
+        {
+          "ts": "10:20",
+          "type": "상한초과",
+          "detail": "6.5 > 6.0",
+          "severity": "HIGH"
+        }
+      ],
+      "last": 6.5,
+      "min": 4.1,
+      "max": 6.5
+    },
+    {
+      "tag": "LT-301",
+      "name": "저수조수위",
+      "group": "저수조",
+      "unit": "%",
+      "status": "주의",
+      "alerts": [
+        {
+          "ts": "10:20",
+          "type": "고착/정체",
+          "detail": "최근 4개 동일값 55",
+          "severity": "MEDIUM"
+        }
+      ],
+      "last": 55,
+      "min": 55,
+      "max": 55
+    },
+    {
+      "tag": "CL-401",
+      "name": "잔류염소",
+      "group": "약품",
+      "unit": "mg/L",
+      "status": "위험",
+      "alerts": [
+        {
+          "ts": "10:10",
+          "type": "하한미달",
+          "detail": "0.15 < 0.2",
+          "severity": "HIGH"
+        },
+        {
+          "ts": "10:10",
+          "type": "급변",
+          "detail": "delta=0.27",
+          "severity": "MEDIUM"
+        },
+        {
+          "ts": "10:15",
+          "type": "하한미달",
+          "detail": "0.18 < 0.2",
+          "severity": "HIGH"
+        }
+      ],
+      "last": 0.25,
+      "min": 0.15,
+      "max": 0.45
+    }
+  ],
+  "alarms": [
+    {
+      "tag": "CL-401",
+      "name": "잔류염소",
+      "group": "약품",
+      "ts": "10:10",
+      "type": "하한미달",
+      "detail": "0.15 < 0.2",
+      "severity": "HIGH"
+    },
+    {
+      "tag": "CL-401",
+      "name": "잔류염소",
+      "group": "약품",
+      "ts": "10:15",
+      "type": "하한미달",
+      "detail": "0.18 < 0.2",
+      "severity": "HIGH"
+    },
+    {
+      "tag": "PT-201",
+      "name": "펌프토출압력",
+      "group": "펌프",
+      "ts": "10:15",
+      "type": "상한초과",
+      "detail": "6.4 > 6.0",
+      "severity": "HIGH"
+    },
+    {
+      "tag": "PT-201",
+      "name": "펌프토출압력",
+      "group": "펌프",
+      "ts": "10:20",
+      "type": "상한초과",
+      "detail": "6.5 > 6.0",
+      "severity": "HIGH"
+    },
+    {
+      "tag": "CL-401",
+      "name": "잔류염소",
+      "group": "약품",
+      "ts": "10:10",
+      "type": "급변",
+      "detail": "delta=0.27",
+      "severity": "MEDIUM"
+    },
+    {
+      "tag": "LT-301",
+      "name": "저수조수위",
+      "group": "저수조",
+      "ts": "10:20",
+      "type": "고착/정체",
+      "detail": "최근 4개 동일값 55",
+      "severity": "MEDIUM"
+    },
+    {
+      "tag": "PT-201",
+      "name": "펌프토출압력",
+      "group": "펌프",
+      "ts": "10:10",
+      "type": "급변",
+      "detail": "delta=1.5999999999999996",
+      "severity": "MEDIUM"
+    }
+  ],
+  "summary_ko": "태그 4개 분석: 위험 2건, 주의 1건, 알람 7건. HMI 섹션 4개 제안."
+}

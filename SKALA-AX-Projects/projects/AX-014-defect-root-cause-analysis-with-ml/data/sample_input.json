@@ -1,0 +1,17 @@
+{
+  "factory": "○○ 제조라인",
+  "period": "2026-12",
+  "parameters": ["temperature", "pressure", "speed"],
+  "logs": [
+    {"ts": "2026-12-01 08:10", "machine": "M1", "shift": "A", "product": "P-A", "temperature": 82, "pressure": 5.1, "speed": 120, "result": "ok"},
+    {"ts": "2026-12-01 09:20", "machine": "M1", "shift": "A", "product": "P-A", "temperature": 85, "pressure": 5.2, "speed": 122, "result": "ok"},
+    {"ts": "2026-12-01 10:05", "machine": "M2", "shift": "A", "product": "P-A", "temperature": 96, "pressure": 5.8, "speed": 135, "result": "defect", "defect_type": "치수불량"},
+    {"ts": "2026-12-01 11:30", "machine": "M2", "shift": "B", "product": "P-B", "temperature": 98, "pressure": 6.0, "speed": 138, "result": "defect", "defect_type": "치수불량"},
+    {"ts": "2026-12-01 13:10", "machine": "M1", "shift": "B", "product": "P-B", "temperature": 83, "pressure": 5.0, "speed": 118, "result": "ok"},
+    {"ts": "2026-12-01 14:40", "machine": "M2", "shift": "B", "product": "P-A", "temperature": 99, "pressure": 6.1, "speed": 140, "result": "defect", "defect_type": "표면불량"},
+    {"ts": "2026-12-01 15:20", "machine": "M3", "shift": "A", "product": "P-B", "temperature": 84, "pressure": 5.1, "speed": 121, "result": "ok"},
+    {"ts": "2026-12-01 16:00", "machine": "M2", "shift": "A", "product": "P-B", "temperature": 95, "pressure": 5.9, "speed": 136, "result": "defect", "defect_type": "치수불량"},
+    {"ts": "2026-12-01 17:10", "machine": "M3", "shift": "B", "product": "P-A", "temperature": 86, "pressure": 5.2, "speed": 123, "result": "ok"},
+    {"ts": "2026-12-01 18:30", "machine": "M1", "shift": "A", "product": "P-B", "temperature": 88, "pressure": 5.3, "speed": 125, "result": "ok"}
+  ]
+}

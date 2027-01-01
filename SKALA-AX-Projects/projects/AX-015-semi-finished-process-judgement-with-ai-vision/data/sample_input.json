@@ -1,0 +1,9 @@
+{
+  "line": "성형라인-1 반제품 검사",
+  "items": [
+    {"file": "ok_01.png", "item": "샘플-정상1", "expected": "합격", "generate_sample": true, "sample_kind": "normal", "min_area_ratio": 0.18, "max_dark_ratio": 0.01, "max_std": 35, "max_edge_mean": 25},
+    {"file": "ng_scratch.png", "item": "샘플-스크래치", "expected": "불합격", "generate_sample": true, "sample_kind": "scratch", "min_area_ratio": 0.18, "max_dark_ratio": 0.01, "max_std": 35, "max_edge_mean": 25},
+    {"file": "ng_spot.png", "item": "샘플-이물얼룩", "expected": "불합격", "generate_sample": true, "sample_kind": "spot", "min_area_ratio": 0.18, "max_dark_ratio": 0.01, "max_std": 35, "max_edge_mean": 25},
+    {"file": "ng_underfill.png", "item": "샘플-미충진", "expected": "불합격", "generate_sample": true, "sample_kind": "underfill", "min_area_ratio": 0.18, "max_dark_ratio": 0.01, "max_std": 35, "max_edge_mean": 25}
+  ]
+}
