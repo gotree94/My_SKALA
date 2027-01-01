@@ -1,0 +1,314 @@
+{
+  "project": "○○ 물류센터 신축공사",
+  "date": "2027-01-01",
+  "task_count": 4,
+  "hazard_count": 17,
+  "high_risk_count": 6,
+  "medium_risk_count": 7,
+  "permits_required": [
+    "고소작업 계획",
+    "굴착작업 허가",
+    "밀폐공간 출입 허가",
+    "양중작업 계획",
+    "작업중지 권고",
+    "화기작업 허가"
+  ],
+  "tasks": [
+    {
+      "task_id": "T-01",
+      "task_name": "굴착 및 흙막이 설치",
+      "type": "excavation",
+      "max_risk_score": 15,
+      "overall_level": "고위험",
+      "hazard_count": 5,
+      "hazards": [
+        {
+          "hazard": "굴착면 붕괴/매몰",
+          "cause": "흙막이 미설치·지반 약화",
+          "likelihood": 3,
+          "severity": 5,
+          "risk_score": 15,
+          "risk_level": "고위험",
+          "action": "작업중지/즉시개선",
+          "controls": {
+            "engineering": "흙막이 지보공 설치, 경사굴착, 굴착면 감시",
+            "admin": "굴착계획서/지반상태 확인, 출입통제",
+            "ppe": "안전모, 안전화"
+          },
+          "permit": "굴착작업 허가"
+        },
+        {
+          "hazard": "장비 협착/충돌",
+          "cause": "굴착기 선회반경 내 작업자 접근",
+          "likelihood": 3,
+          "severity": 4,
+          "risk_score": 12,
+          "risk_level": "중위험",
+          "action": "개선 후 작업",
+          "controls": {
+            "engineering": "유도자 배치, 후방경보기/카메라",
+            "admin": "신호수 지정, 접근금지구역 설정",
+            "ppe": "안전모, 형광조끼"
+          },
+          "permit": "불필요"
+        },
+        {
+          "hazard": "차량 충돌",
+          "cause": "작업구역과 차량 동선 미분리",
+          "likelihood": 3,
+          "severity": 4,
+          "risk_score": 12,
+          "risk_level": "중위험",
+          "action": "개선 후 작업",
+          "controls": {
+            "engineering": "라바콘/가드레일 설치, 우회 동선",
+            "admin": "교통통제 계획, 신호수 배치",
+            "ppe": "형광조끼, 안전모"
+          },
+          "permit": "불필요"
+        },
+        {
+          "hazard": "다수 인원 작업 혼재",
+          "cause": "동시작업 간 간섭",
+          "likelihood": 3,
+          "severity": 3,
+          "risk_score": 9,
+          "risk_level": "중위험",
+          "action": "개선 후 작업",
+          "controls": {
+            "engineering": "작업구역 구획",
+            "admin": "작업조정자 지정, 동시작업 관리",
+            "ppe": "안전모, 조끼"
+          },
+          "permit": "불필요"
+        },
+        {
+          "hazard": "작업장 정리정돈 불량",
+          "cause": "자재/폐기물 방치",
+          "likelihood": 3,
+          "severity": 2,
+          "risk_score": 6,
+          "risk_level": "저위험",
+          "action": "관리감독",
+          "controls": {
+            "engineering": "통로 확보/자재 적치구역 지정",
+            "admin": "TBM 실시·정리정돈 점검",
+            "ppe": "안전화, 장갑"
+          },
+          "permit": "불필요"
+        }
+      ]
+    },
+    {
+      "task_id": "T-02",
+      "task_name": "외벽 거푸집 고소작업",
+      "type": "height_work",
+      "max_risk_score": 20,
+      "overall_level": "고위험",
+      "hazard_count": 5,
+      "hazards": [
+        {
+          "hazard": "추락",
+          "cause": "12.0m 고소작업 중 발판/안전난간 미확보",
+          "likelihood": 4,
+          "severity": 5,
+          "risk_score": 20,
+          "risk_level": "고위험",
+          "action": "작업중지/즉시개선",
+          "controls": {
+            "engineering": "작업발판/안전난간 설치, 추락방호망",
+            "admin": "안전대 걸이시설 확인, 작업계획서",
+            "ppe": "안전대(전신형), 안전모"
+          },
+          "permit": "고소작업 계획"
+        },
+        {
+          "hazard": "기상 악화에 따른 추락/전도",
+          "cause": "악천후(강풍 예보) 시 작업 강행",
+          "likelihood": 4,
+          "severity": 5,
+          "risk_score": 20,
+          "risk_level": "고위험",
+          "action": "작업중지/즉시개선",
+          "controls": {
+            "engineering": "풍속 기준 초과 시 작업중지, 장비 전도방지",
+            "admin": "작업중지 기준(풍속 10m/s 등) 운영",
+            "ppe": "안전대"
+          },
+          "permit": "작업중지 권고"
+        },
+        {
+          "hazard": "양중물 낙하/전도",
+          "cause": "과하중, 지반 침하, 신호 불량",
+          "likelihood": 3,
+          "severity": 5,
+          "risk_score": 15,
+          "risk_level": "고위험",
+          "action": "작업중지/즉시개선",
+          "controls": {
+            "engineering": "아웃트리거 설치, 정격하중 준수",
+            "admin": "양중계획/신호수 지정, 줄걸이 점검",
+            "ppe": "안전모, 장갑"
+          },
+          "permit": "양중작업 계획"
+        },
+        {
+          "hazard": "낙하물 맞음",
+          "cause": "상부 자재/공구 낙하",
+          "likelihood": 3,
+          "severity": 4,
+          "risk_score": 12,
+          "risk_level": "중위험",
+          "action": "개선 후 작업",
+          "controls": {
+            "engineering": "낙하물 방지망, 발끝막이판, 공구류 결속",
+            "admin": "하부 출입통제",
+            "ppe": "안전모"
+          },
+          "permit": "불필요"
+        },
+        {
+          "hazard": "작업장 정리정돈 불량",
+          "cause": "자재/폐기물 방치",
+          "likelihood": 3,
+          "severity": 2,
+          "risk_score": 6,
+          "risk_level": "저위험",
+          "action": "관리감독",
+          "controls": {
+            "engineering": "통로 확보/자재 적치구역 지정",
+            "admin": "TBM 실시·정리정돈 점검",
+            "ppe": "안전화, 장갑"
+          },
+          "permit": "불필요"
+        }
+      ]
+    },
+    {
+      "task_id": "T-03",
+      "task_name": "강재 용접/절단 작업",
+      "type": "hot_work",
+      "max_risk_score": 20,
+      "overall_level": "고위험",
+      "hazard_count": 4,
+      "hazards": [
+        {
+          "hazard": "화재/폭발",
+          "cause": "불티 비산, 인근 가연물",
+          "likelihood": 4,
+          "severity": 5,
+          "risk_score": 20,
+          "risk_level": "고위험",
+          "action": "작업중지/즉시개선",
+          "controls": {
+            "engineering": "불티 비산방지포, 소화기 비치, 가연물 제거/격리",
+            "admin": "화기작업허가, 화재감시자 배치(작업 후 30분)",
+            "ppe": "방염복, 보안면, 용접장갑"
+          },
+          "permit": "화기작업 허가"
+        },
+        {
+          "hazard": "유해가스/흄 흡입",
+          "cause": "용접흄 환기 부족",
+          "likelihood": 3,
+          "severity": 3,
+          "risk_score": 9,
+          "risk_level": "중위험",
+          "action": "개선 후 작업",
+          "controls": {
+            "engineering": "국소배기장치, 환기",
+            "admin": "MSDS 확인, 작업시간 관리",
+            "ppe": "호흡용 보호구"
+          },
+          "permit": "불필요"
+        },
+        {
+          "hazard": "감전",
+          "cause": "용접기 누전/손상 케이블",
+          "likelihood": 2,
+          "severity": 4,
+          "risk_score": 8,
+          "risk_level": "중위험",
+          "action": "개선 후 작업",
+          "controls": {
+            "engineering": "자동전격방지기, 접지, 누전차단기",
+            "admin": "장비 점검, 피복 손상 확인",
+            "ppe": "절연장갑"
+          },
+          "permit": "불필요"
+        },
+        {
+          "hazard": "작업장 정리정돈 불량",
+          "cause": "자재/폐기물 방치",
+          "likelihood": 3,
+          "severity": 2,
+          "risk_score": 6,
+          "risk_level": "저위험",
+          "action": "관리감독",
+          "controls": {
+            "engineering": "통로 확보/자재 적치구역 지정",
+            "admin": "TBM 실시·정리정돈 점검",
+            "ppe": "안전화, 장갑"
+          },
+          "permit": "불필요"
+        }
+      ]
+    },
+    {
+      "task_id": "T-04",
+      "task_name": "맨홀 내부 배관 보수",
+      "type": "confined_space",
+      "max_risk_score": 15,
+      "overall_level": "고위험",
+      "hazard_count": 3,
+      "hazards": [
+        {
+          "hazard": "산소결핍/유해가스 질식",
+          "cause": "밀폐공간 환기 부족, 가스 체류",
+          "likelihood": 3,
+          "severity": 5,
+          "risk_score": 15,
+          "risk_level": "고위험",
+          "action": "작업중지/즉시개선",
+          "controls": {
+            "engineering": "강제환기, 가스농도 연속측정, 구조용 삼각대",
+            "admin": "출입허가서, 감시인 배치, 비상연락체계",
+            "ppe": "송기마스크/공기호흡기, 안전대"
+          },
+          "permit": "밀폐공간 출입 허가"
+        },
+        {
+          "hazard": "질식 사고 시 구조 곤란",
+          "cause": "비상구조장비 미비",
+          "likelihood": 2,
+          "severity": 5,
+          "risk_score": 10,
+          "risk_level": "중위험",
+          "action": "개선 후 작업",
+          "controls": {
+            "engineering": "인양용 삼각대/윈치, 송기마스크 비치",
+            "admin": "구조훈련, 2인1조 작업",
+            "ppe": "안전대"
+          },
+          "permit": "불필요"
+        },
+        {
+          "hazard": "작업장 정리정돈 불량",
+          "cause": "자재/폐기물 방치",
+          "likelihood": 3,
+          "severity": 2,
+          "risk_score": 6,
+          "risk_level": "저위험",
+          "action": "관리감독",
+          "controls": {
+            "engineering": "통로 확보/자재 적치구역 지정",
+            "admin": "TBM 실시·정리정돈 점검",
+            "ppe": "안전화, 장갑"
+          },
+          "permit": "불필요"
+        }
+      ]
+    }
+  ],
+  "summary_ko": "○○ 물류센터 신축공사 위험성평가: 작업 4건, 유해위험요인 17건(고위험 6, 중위험 7). 필요 허가: 고소작업 계획, 굴착작업 허가, 밀폐공간 출입 허가, 양중작업 계획, 작업중지 권고, 화기작업 허가."
+}

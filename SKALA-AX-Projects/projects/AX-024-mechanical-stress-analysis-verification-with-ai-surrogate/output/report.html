@@ -1,0 +1,7 @@
+<!doctype html><html lang=ko><head><meta charset=utf-8><title>AX-024 응력해석 서러게이트 검증</title>
+<style>body{font-family:'Malgun Gothic',sans-serif;margin:24px}table{border-collapse:collapse;width:100%}th,td{border:1px solid #d9e2ec;padding:7px;font-size:12px}th{background:#f0f4f8}</style></head>
+<body><h1>AX-024 · AI 서러게이트 응력해석 검증</h1>
+<p>브라켓 암 외팔보 검증</p><p>3개 케이스 검증: PASS 3건, WARN 0건, CHECK 0건. (서러게이트 MAPE 응력 0.000%)</p>
+<p>모델: polynomial-linear-regression(ridge) (학습 300샘플, MAPE 응력 0.0% / 처짐 0.0%)</p>
+<table><thead><tr><th>케이스</th><th>재질</th><th>LxWxH</th><th>하중(N)</th><th>응력-해석</th><th>응력-예측</th><th>오차</th><th>처짐-해석</th><th>처짐-예측</th><th>오차</th><th>SF</th><th>판정</th></tr></thead><tbody><tr><td>CASE-A 기본</td><td>AL6061</td><td>120x30x10</td><td>200</td><td>48.0</td><td>48.0</td><td>0.0%</td><td>0.6678</td><td>0.6678</td><td>0.0%</td><td>5.0</td><td>PASS</td></tr><tr><td>CASE-B 고하중</td><td>STEEL</td><td>200x40x15</td><td>800</td><td>106.667</td><td>106.667</td><td>0.0%</td><td>0.903</td><td>0.903</td><td>0.0%</td><td>2.344</td><td>PASS</td></tr><tr><td>CASE-C 경량재</td><td>ABS</td><td>80x25x8</td><td>50</td><td>15.0</td><td>15.0</td><td>0.0%</td><td>3.4783</td><td>3.4783</td><td>0.0%</td><td>2.667</td><td>PASS</td></tr></tbody></table>
+</body></html>

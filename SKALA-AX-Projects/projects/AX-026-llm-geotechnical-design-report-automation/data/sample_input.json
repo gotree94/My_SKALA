@@ -1,0 +1,16 @@
+﻿{
+  "project": "○○ 물류센터 신축",
+  "location": "부산시 강서구",
+  "ground": {
+    "groundwater_m": 3.5,
+    "unit_weight_kn_m3": 18.0,
+    "layers": [
+      {"name": "매립토", "type": "sand fill", "top_m": 0.0, "bottom_m": 1.5, "spt_n": 8},
+      {"name": "실트질 모래", "type": "silty sand", "top_m": 1.5, "bottom_m": 4.0, "spt_n": 15},
+      {"name": "풍화토", "type": "weathered soil", "top_m": 4.0, "bottom_m": 8.0, "spt_n": 28}
+    ]
+  },
+  "foundation": {"type": "isolated_footing", "width_m": 2.0, "length_m": 2.0, "embedment_m": 1.5},
+  "loading": {"service_pressure_kpa": 180},
+  "criteria": {"min_fs": 3.0, "max_settlement_mm": 25.0}
+}

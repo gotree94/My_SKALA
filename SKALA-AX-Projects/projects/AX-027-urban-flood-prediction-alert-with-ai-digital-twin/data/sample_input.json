@@ -1,0 +1,11 @@
+﻿{
+  "city": "부산시 해운대구",
+  "scenario": "집중호우 100mm/hr 2시간",
+  "rainfall": {"intensity_mm_hr": 100, "duration_hr": 2},
+  "zones": [
+    {"name":"A 저지대 주거", "area_km2":1.2, "elevation_m":2.0, "impervious_ratio":0.75, "drain_capacity_mm_hr":35, "pump":true, "population":12000},
+    {"name":"B 상업지구", "area_km2":0.8, "elevation_m":5.0, "impervious_ratio":0.85, "drain_capacity_mm_hr":45, "pump":true, "population":18000},
+    {"name":"C 하천 인접", "area_km2":1.5, "elevation_m":1.5, "impervious_ratio":0.55, "drain_capacity_mm_hr":30, "pump":false, "population":6000},
+    {"name":"D 고지대", "area_km2":1.0, "elevation_m":18.0, "impervious_ratio":0.45, "drain_capacity_mm_hr":25, "pump":false, "population":9000}
+  ]
+}
