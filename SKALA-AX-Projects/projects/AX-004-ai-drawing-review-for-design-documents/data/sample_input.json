@@ -1,0 +1,17 @@
+{
+  "project_name": "소규모 업무시설 설계도서 세트",
+  "required_disciplines": ["건축", "구조", "기계", "전기"],
+  "drawings": [
+    {"id":"A-001","name":"배치도","discipline":"건축","scale":"1:200","revision":"B","has_titleblock":true,"has_north":true,"has_dimensions":true},
+    {"id":"A-101","name":"1층 평면도","discipline":"건축","scale":"1:100","revision":"B","has_titleblock":true,"has_north":false,"has_dimensions":true},
+    {"id":"A-201","name":"입면도","discipline":"건축","scale":"1:100","revision":"A","has_titleblock":true,"has_north":false,"has_dimensions":false},
+    {"id":"S-101","name":"구조 평면도","discipline":"구조","scale":"1:100","revision":"A","has_titleblock":true,"has_north":false,"has_dimensions":true},
+    {"id":"E-001","name":"전기계통도","discipline":"전기","scale":"N/A","revision":"A","has_titleblock":false,"has_north":false,"has_dimensions":false}
+  ],
+  "specs": [
+    {"id":"DOC-01","title":"설계개요서","required":true,"provided":true,"note":""},
+    {"id":"DOC-02","title":"마감표","required":true,"provided":false,"note":"실별 마감 재료/코드 기재"},
+    {"id":"DOC-03","title":"창호일람표","required":true,"provided":false,"note":"창호 규격/유형/수량 기재"},
+    {"id":"DOC-04","title":"에너지절약계획서","required":true,"provided":true,"note":""}
+  ]
+}

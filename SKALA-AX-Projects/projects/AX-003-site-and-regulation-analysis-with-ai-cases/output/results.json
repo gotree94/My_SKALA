@@ -1,0 +1,159 @@
+{
+  "input": {
+    "site": {
+      "name": "역삼동 업무복합 부지",
+      "address": "서울시 강남구 역삼동 000-0",
+      "zone": "일반상업지역",
+      "area_sqm": 1200.0,
+      "width": 30.0,
+      "depth": 40.0,
+      "road_width": 12.0,
+      "slope_pct": 3.0
+    },
+    "regulation": {
+      "zone": "일반상업지역",
+      "max_coverage": 0.6,
+      "max_far": 8.0,
+      "max_height": 60.0,
+      "front_setback": 2.0,
+      "side_setback": 1.0,
+      "rear_setback": 1.0,
+      "min_parking_per_100sqm": 1.0
+    },
+    "plan": {
+      "name": "업무·근린생활 복합안",
+      "building_area": 600.0,
+      "gross_floor_area": 7200.0,
+      "floors": 12,
+      "height": 48.0,
+      "parking_spaces": 75,
+      "front_setback": 3.0,
+      "side_setback": 1.5,
+      "rear_setback": 1.5
+    },
+    "cases": [
+      {
+        "id": "C1",
+        "name": "선릉 소규모 오피스",
+        "zone": "일반상업지역",
+        "area_sqm": 1100.0,
+        "coverage": 0.55,
+        "far": 6.5,
+        "parking_per_100sqm": 1.1,
+        "outcome": "준공/운영 안정",
+        "lesson": "전면 공개공지 확보로 보행 동선 개선"
+      },
+      {
+        "id": "C2",
+        "name": "역삼 근린복합",
+        "zone": "일반상업지역",
+        "area_sqm": 1500.0,
+        "coverage": 0.58,
+        "far": 7.2,
+        "parking_per_100sqm": 1.0,
+        "outcome": "준공/임대 양호",
+        "lesson": "주차 램프 분리로 차량 동선 혼잡 감소"
+      },
+      {
+        "id": "C3",
+        "name": "분당 업무시설",
+        "zone": "준주거지역",
+        "area_sqm": 1300.0,
+        "coverage": 0.5,
+        "far": 4.0,
+        "parking_per_100sqm": 1.2,
+        "outcome": "준공",
+        "lesson": "용적률 한계로 임대면적 확보 어려움"
+      }
+    ]
+  },
+  "result": {
+    "checks": [
+      {
+        "name": "건폐율",
+        "value": "50.00%",
+        "limit": "60.00%",
+        "status": "적합",
+        "message": "건폐율 50.00% ≤ 기준 60.00%"
+      },
+      {
+        "name": "용적률",
+        "value": "600.00%",
+        "limit": "800.00%",
+        "status": "적합",
+        "message": "용적률 600.00% ≤ 기준 800.00%"
+      },
+      {
+        "name": "최고높이",
+        "value": "48.00m",
+        "limit": "60.00m",
+        "status": "적합",
+        "message": "최고높이 48.00m ≤ 기준 60.00m"
+      },
+      {
+        "name": "전면 이격",
+        "value": "3.00m",
+        "limit": "2.00m",
+        "status": "적합",
+        "message": "전면 이격 3.00m ≥ 기준 2.00m"
+      },
+      {
+        "name": "측면 이격",
+        "value": "1.50m",
+        "limit": "1.00m",
+        "status": "적합",
+        "message": "측면 이격 1.50m ≥ 기준 1.00m"
+      },
+      {
+        "name": "후면 이격",
+        "value": "1.50m",
+        "limit": "1.00m",
+        "status": "적합",
+        "message": "후면 이격 1.50m ≥ 기준 1.00m"
+      },
+      {
+        "name": "주차 대수",
+        "value": "75.00대",
+        "limit": "72.00대",
+        "status": "적합",
+        "message": "주차 대수 75.00대 ≥ 기준 72.00대"
+      }
+    ],
+    "case_matches": [
+      {
+        "id": "C1",
+        "name": "선릉 소규모 오피스",
+        "zone": "일반상업지역",
+        "similarity": 90.8,
+        "outcome": "준공/운영 안정",
+        "lesson": "전면 공개공지 확보로 보행 동선 개선"
+      },
+      {
+        "id": "C2",
+        "name": "역삼 근린복합",
+        "zone": "일반상업지역",
+        "similarity": 78.5,
+        "outcome": "준공/임대 양호",
+        "lesson": "주차 램프 분리로 차량 동선 혼잡 감소"
+      },
+      {
+        "id": "C3",
+        "name": "분당 업무시설",
+        "zone": "준주거지역",
+        "similarity": 60.8,
+        "outcome": "준공",
+        "lesson": "용적률 한계로 임대면적 확보 어려움"
+      }
+    ],
+    "opportunities": [
+      "건폐율 여유가 있어 공개공지/조경 면적을 확보할 수 있습니다.",
+      "용적률 여유가 있어 향후 증축/용도 변경 검토 여지가 있습니다.",
+      "높이 제한 대비 여유가 있어 옥탑/설비 계획이 유리합니다."
+    ],
+    "risks": [
+      "중대한 법규 위반 사항은 확인되지 않았습니다(기본 검토 기준)."
+    ],
+    "summary_ko": "역삼동 업무복합 부지(일반상업지역) 대지에 대한 기본 법규 검토 결과 7/7 항목이 적합합니다. 유사 사례 3건을 비교했으며, 최상위 사례는 '선릉 소규모 오피스'입니다.",
+    "score": 100.0
+  }
+}
