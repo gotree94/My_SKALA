@@ -36,12 +36,12 @@ SKALA AX(AI 전환) 아이디어를 하나씩 구현하기 위한 마스터 목�
 | AX-009 | 시설물 유지관리 계획과 AI 우선순위 추천 | 시설물/유지관리 | in_progress | `AX-009-facility-maintenance-plan-ai-priority-recommendation` |
 | AX-010 | 유지관리 대장 정보 수집과 AI 기록 분류 | 시설물/유지관리 | in_progress | `AX-010-maintenance-ledger-data-collection-ai-record-classification` |
 | AX-011 | AI 객체 분류로 뽑는 BIM 물량 | 건축/건설 | in_progress | `AX-011-bim-quantity-takeoff-with-ai-object-classification` |
-| AX-012 | AI 형상안 참고 3D형상모델링 작업 | 기계/로보틱스 | in_progress | `AX-012-3d-shape-modeling-with-ai-shape-reference` |
-| AX-013 | SCADA 감시제어 화면 설계와 AI 이상징후 탐지 | 전기/에너지/제어 | backlog | `AX-013-scada-hmi-design-with-ai-anomaly-detection` |
-| AX-014 | 머신러닝 원인추정 활용 불량원인 분석 | 제조/공정 | backlog | `AX-014-defect-root-cause-analysis-with-ml` |
-| AX-015 | AI 영상검사로 반제품 공정합부 판정 | 제조/공정 | backlog | `AX-015-semi-finished-process-judgement-with-ai-vision` |
-| AX-016 | 로봇협업설계, 동작순서도와 AI 경로 생성 | 기계/로보틱스 | backlog | `AX-016-robot-collaboration-design-with-ai-path-generation` |
-| AX-017 | AI 조합 추천 활용 복합 메커니즘 구성 | 기계/로보틱스 | backlog | `AX-017-complex-mechanism-composition-with-ai-recommendation` |
+| AX-012 | IoT 계측 데이터 기반 시설물 상태 AI 모니터링 | 시설물/유지관리 | in_progress | `AX-012-iot-sensor-facility-condition-ai-monitoring` |
+| AX-013 | SCADA 관제 HMI 화면 설계와 AI 이상징후 탐지 | 플랜트/관제/운영 | in_progress | `AX-013-scada-hmi-design-with-ai-anomaly-detection` |
+| AX-014 | 임시로그 데이터를 활용한 불량원인 분석 | 제조/품질 | in_progress | `AX-014-defect-root-cause-analysis-with-ml` |
+| AX-015 | AI 비전검사로 반제품 공정 합부 판정 | 제조/품질 | in_progress | `AX-015-semi-finished-process-judgement-with-ai-vision` |
+| AX-016 | 로봇 협업 동선 설계와 AI 경로 생성 | 로봇/자동화 | in_progress | `AX-016-robot-collaboration-design-with-ai-path-generation` |
+| AX-017 | 복잡 메커니즘 구성과 AI 추천 | 로봇/자동화 | in_progress | `AX-017-complex-mechanism-composition-with-ai-recommendation` |
 | AX-018 | AI 병목 예측 활용 생산성데이터 분석 | 제조/공정 | backlog | `AX-018-productivity-data-analysis-with-ai-bottleneck-prediction` |
 | AX-019 | AI 고장 경보 활용 설비 센서와 운전정보 점검 | 하드웨어/임베디드 | backlog | `AX-019-equipment-sensor-operation-check-with-ai-fault-alert` |
 | AX-020 | 설비 성능저하 개선과 AI 손실 분류 | 제조/공정 | backlog | `AX-020-equipment-performance-improvement-with-ai-loss-classification` |
