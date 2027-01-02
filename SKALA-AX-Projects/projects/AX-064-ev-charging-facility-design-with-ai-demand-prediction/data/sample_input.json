@@ -1,0 +1,46 @@
+{
+  "system": "전기차 충전시설 설계",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "충전소-01",
+      "name": "충전소 #1",
+      "peak_kw": 440.0,
+      "queue_min": 26.4,
+      "transformer_load": 88.0,
+      "utilization": 88.0
+    },
+    {
+      "id": "충전소-02",
+      "name": "충전소 #2",
+      "peak_kw": 215.0,
+      "queue_min": 15.3,
+      "transformer_load": 35.0,
+      "utilization": 43.0
+    },
+    {
+      "id": "충전소-03",
+      "name": "충전소 #3",
+      "peak_kw": 255.0,
+      "queue_min": 10.5,
+      "transformer_load": 43.0,
+      "utilization": 51.0
+    },
+    {
+      "id": "충전소-04",
+      "name": "충전소 #4",
+      "peak_kw": 175.0,
+      "queue_min": 12.9,
+      "transformer_load": 51.0,
+      "utilization": 35.0
+    },
+    {
+      "id": "충전소-05",
+      "name": "충전소 #5",
+      "peak_kw": 215.0,
+      "queue_min": 15.3,
+      "transformer_load": 35.0,
+      "utilization": 43.0
+    }
+  ]
+}

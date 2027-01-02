@@ -1,0 +1,46 @@
+{
+  "system": "전기차 충전장치 시공",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "충전기-01",
+      "name": "충전기 #1",
+      "load_pct": 88.0,
+      "install_delay": 26.4,
+      "cable_drop": 8.8,
+      "fault_cnt": 17.6
+    },
+    {
+      "id": "충전기-02",
+      "name": "충전기 #2",
+      "load_pct": 43.0,
+      "install_delay": 15.3,
+      "cable_drop": 3.5,
+      "fault_cnt": 8.6
+    },
+    {
+      "id": "충전기-03",
+      "name": "충전기 #3",
+      "load_pct": 51.0,
+      "install_delay": 10.5,
+      "cable_drop": 4.3,
+      "fault_cnt": 10.2
+    },
+    {
+      "id": "충전기-04",
+      "name": "충전기 #4",
+      "load_pct": 35.0,
+      "install_delay": 12.9,
+      "cable_drop": 5.1,
+      "fault_cnt": 7.0
+    },
+    {
+      "id": "충전기-05",
+      "name": "충전기 #5",
+      "load_pct": 43.0,
+      "install_delay": 15.3,
+      "cable_drop": 3.5,
+      "fault_cnt": 8.6
+    }
+  ]
+}

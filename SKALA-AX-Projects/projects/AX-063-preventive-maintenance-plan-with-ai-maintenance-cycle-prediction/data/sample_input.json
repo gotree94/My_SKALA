@@ -1,0 +1,46 @@
+{
+  "system": "예방보전 계획 수립",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "설비-01",
+      "name": "설비 #1",
+      "failure_rate": 17.6,
+      "mttr_hr": 42.24,
+      "age_yr": 17.6,
+      "criticality": 8.8
+    },
+    {
+      "id": "설비-02",
+      "name": "설비 #2",
+      "failure_rate": 8.6,
+      "mttr_hr": 24.48,
+      "age_yr": 7.0,
+      "criticality": 4.3
+    },
+    {
+      "id": "설비-03",
+      "name": "설비 #3",
+      "failure_rate": 10.2,
+      "mttr_hr": 16.8,
+      "age_yr": 8.6,
+      "criticality": 5.1
+    },
+    {
+      "id": "설비-04",
+      "name": "설비 #4",
+      "failure_rate": 7.0,
+      "mttr_hr": 20.64,
+      "age_yr": 10.2,
+      "criticality": 3.5
+    },
+    {
+      "id": "설비-05",
+      "name": "설비 #5",
+      "failure_rate": 8.6,
+      "mttr_hr": 24.48,
+      "age_yr": 7.0,
+      "criticality": 4.3
+    }
+  ]
+}
