@@ -1,0 +1,17 @@
+<!doctype html><html lang=ko><head><meta charset=utf-8><title>디바이스 드라이버 구현 AI 규칙점검</title><style>body{font-family:'Malgun Gothic',sans-serif;margin:24px}table{border-collapse:collapse;width:100%;margin:8px 0 18px}th,td{border:1px solid #d9e2ec;padding:7px;font-size:13px;vertical-align:top}th{background:#f0f4f8}.FAIL,.고위험{color:#c62828;font-weight:700}.WARN,.주의{color:#ef6c00;font-weight:700}.PASS,.정상{color:#2e7d32;font-weight:700}</style></head><body>
+<h1>디바이스 드라이버 구현 AI 규칙점검</h1><p><b>대상:</b> 디바이스 드라이버 구현 / <b>종합:</b> <span class='FAIL'>FAIL</span></p><p>디바이스 드라이버 구현: 점검 5건, 미준수 2건, 발견 5건.</p>
+<h2>점검 결과</h2><table><thead><tr><th>ID</th><th>대상</th><th>미준수</th><th>판정</th><th>항목</th></tr></thead><tbody>
+<tr><td>드라이버-01</td><td>드라이버 #1</td><td>0</td><td>PASS</td><td>-</td></tr>
+<tr><td>드라이버-02</td><td>드라이버 #2</td><td>4</td><td>FAIL</td><td>프로브, 인터럽트, 오류경로, 언로드안전</td></tr>
+<tr><td>드라이버-03</td><td>드라이버 #3</td><td>1</td><td>FAIL</td><td>프로브</td></tr>
+<tr><td>드라이버-04</td><td>드라이버 #4</td><td>0</td><td>PASS</td><td>-</td></tr>
+<tr><td>드라이버-05</td><td>드라이버 #5</td><td>0</td><td>PASS</td><td>-</td></tr>
+</tbody></table>
+<h2>발견 및 조치 권고</h2><table><thead><tr><th>ID</th><th>대상</th><th>항목</th><th>실제값</th><th>조치</th></tr></thead><tbody>
+<tr><td>드라이버-02</td><td>드라이버 #2</td><td>프로브</td><td>N</td><td>디바이스 탐지/초기화 확인</td></tr>
+<tr><td>드라이버-02</td><td>드라이버 #2</td><td>인터럽트</td><td>N</td><td>IRQ 핸들러 등록</td></tr>
+<tr><td>드라이버-02</td><td>드라이버 #2</td><td>오류경로</td><td>N</td><td>실패 시 자원 해제 경로 구현</td></tr>
+<tr><td>드라이버-02</td><td>드라이버 #2</td><td>언로드안전</td><td>N</td><td>모듈 언로드 시 자원 정리</td></tr>
+<tr><td>드라이버-03</td><td>드라이버 #3</td><td>프로브</td><td>N</td><td>디바이스 탐지/초기화 확인</td></tr>
+</tbody></table>
+</body></html>

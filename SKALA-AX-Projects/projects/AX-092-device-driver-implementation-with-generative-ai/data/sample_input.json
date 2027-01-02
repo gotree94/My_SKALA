@@ -1,0 +1,45 @@
+{
+  "system": "디바이스 드라이버 구현",
+  "items": [
+    {
+      "id": "드라이버-01",
+      "name": "드라이버 #1",
+      "probe_ok": "Y",
+      "irq_handled": "Y",
+      "error_path": "Y",
+      "unload_safe": "Y"
+    },
+    {
+      "id": "드라이버-02",
+      "name": "드라이버 #2",
+      "probe_ok": "N",
+      "irq_handled": "N",
+      "error_path": "N",
+      "unload_safe": "N"
+    },
+    {
+      "id": "드라이버-03",
+      "name": "드라이버 #3",
+      "probe_ok": "N",
+      "irq_handled": "Y",
+      "error_path": "Y",
+      "unload_safe": "Y"
+    },
+    {
+      "id": "드라이버-04",
+      "name": "드라이버 #4",
+      "probe_ok": "Y",
+      "irq_handled": "Y",
+      "error_path": "Y",
+      "unload_safe": "Y"
+    },
+    {
+      "id": "드라이버-05",
+      "name": "드라이버 #5",
+      "probe_ok": "Y",
+      "irq_handled": "Y",
+      "error_path": "Y",
+      "unload_safe": "Y"
+    }
+  ]
+}

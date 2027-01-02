@@ -1,0 +1,311 @@
+{
+  "system": "데이터 전환 정합성 이상탐지",
+  "baseline_runs": 6,
+  "zscore_threshold": 2.5,
+  "entities": [
+    {
+      "id": "테이블-01",
+      "name": "테이블 #1",
+      "runs": [
+        {
+          "ts": "T00",
+          "count_diff": 14.0,
+          "sum_diff": 1700.4,
+          "null_cnt": 40.8,
+          "dup_cnt": 11.2
+        },
+        {
+          "ts": "T01",
+          "count_diff": 14.4,
+          "sum_diff": 1700.8,
+          "null_cnt": 40.0,
+          "dup_cnt": 11.6
+        },
+        {
+          "ts": "T02",
+          "count_diff": 14.8,
+          "sum_diff": 1700.0,
+          "null_cnt": 40.4,
+          "dup_cnt": 12.0
+        },
+        {
+          "ts": "T03",
+          "count_diff": 14.0,
+          "sum_diff": 1700.4,
+          "null_cnt": 40.8,
+          "dup_cnt": 11.2
+        },
+        {
+          "ts": "T04",
+          "count_diff": 14.4,
+          "sum_diff": 1700.8,
+          "null_cnt": 40.0,
+          "dup_cnt": 11.6
+        },
+        {
+          "ts": "T05",
+          "count_diff": 14.8,
+          "sum_diff": 1700.0,
+          "null_cnt": 40.4,
+          "dup_cnt": 12.0
+        },
+        {
+          "ts": "T06",
+          "count_diff": 14.0,
+          "sum_diff": 1700.4,
+          "null_cnt": 40.8,
+          "dup_cnt": 11.2
+        },
+        {
+          "ts": "T07",
+          "count_diff": 14.4,
+          "sum_diff": 1700.8,
+          "null_cnt": 40.0,
+          "dup_cnt": 11.6
+        },
+        {
+          "ts": "T08",
+          "count_diff": 14.8,
+          "sum_diff": 1700.0,
+          "null_cnt": 40.4,
+          "dup_cnt": 12.0
+        },
+        {
+          "ts": "T09",
+          "count_diff": 14.0,
+          "sum_diff": 1700.4,
+          "null_cnt": 40.8,
+          "dup_cnt": 11.2
+        }
+      ]
+    },
+    {
+      "id": "테이블-02",
+      "name": "테이블 #2",
+      "runs": [
+        {
+          "ts": "T00",
+          "count_diff": 17.4,
+          "sum_diff": 2000.8,
+          "null_cnt": 28.0,
+          "dup_cnt": 14.0
+        },
+        {
+          "ts": "T01",
+          "count_diff": 17.8,
+          "sum_diff": 2000.0,
+          "null_cnt": 28.4,
+          "dup_cnt": 14.4
+        },
+        {
+          "ts": "T02",
+          "count_diff": 17.0,
+          "sum_diff": 2000.4,
+          "null_cnt": 28.8,
+          "dup_cnt": 13.6
+        },
+        {
+          "ts": "T03",
+          "count_diff": 17.4,
+          "sum_diff": 2000.8,
+          "null_cnt": 28.0,
+          "dup_cnt": 14.0
+        },
+        {
+          "ts": "T04",
+          "count_diff": 17.8,
+          "sum_diff": 2000.0,
+          "null_cnt": 28.4,
+          "dup_cnt": 14.4
+        },
+        {
+          "ts": "T05",
+          "count_diff": 17.0,
+          "sum_diff": 2000.4,
+          "null_cnt": 28.8,
+          "dup_cnt": 13.6
+        },
+        {
+          "ts": "T06",
+          "count_diff": 17.4,
+          "sum_diff": 2000.8,
+          "null_cnt": 28.0,
+          "dup_cnt": 14.0
+        },
+        {
+          "ts": "T07",
+          "count_diff": 17.8,
+          "sum_diff": 2000.0,
+          "null_cnt": 28.4,
+          "dup_cnt": 14.4
+        },
+        {
+          "ts": "T08",
+          "count_diff": 17.0,
+          "sum_diff": 2000.4,
+          "null_cnt": 28.8,
+          "dup_cnt": 13.6
+        },
+        {
+          "ts": "T09",
+          "count_diff": 17.4,
+          "sum_diff": 2000.8,
+          "null_cnt": 28.0,
+          "dup_cnt": 14.0
+        }
+      ]
+    },
+    {
+      "id": "테이블-03",
+      "name": "테이블 #3",
+      "runs": [
+        {
+          "ts": "T00",
+          "count_diff": 20.8,
+          "sum_diff": 1400.0,
+          "null_cnt": 34.4,
+          "dup_cnt": 16.8
+        },
+        {
+          "ts": "T01",
+          "count_diff": 20.0,
+          "sum_diff": 1400.4,
+          "null_cnt": 34.8,
+          "dup_cnt": 16.0
+        },
+        {
+          "ts": "T02",
+          "count_diff": 20.4,
+          "sum_diff": 1400.8,
+          "null_cnt": 34.0,
+          "dup_cnt": 16.4
+        },
+        {
+          "ts": "T03",
+          "count_diff": 20.8,
+          "sum_diff": 1400.0,
+          "null_cnt": 34.4,
+          "dup_cnt": 16.8
+        },
+        {
+          "ts": "T04",
+          "count_diff": 20.0,
+          "sum_diff": 1400.4,
+          "null_cnt": 34.8,
+          "dup_cnt": 16.0
+        },
+        {
+          "ts": "T05",
+          "count_diff": 20.4,
+          "sum_diff": 1400.8,
+          "null_cnt": 34.0,
+          "dup_cnt": 16.4
+        },
+        {
+          "ts": "T06",
+          "count_diff": 20.8,
+          "sum_diff": 1400.0,
+          "null_cnt": 34.4,
+          "dup_cnt": 16.8
+        },
+        {
+          "ts": "T07",
+          "count_diff": 20.0,
+          "sum_diff": 1400.4,
+          "null_cnt": 34.8,
+          "dup_cnt": 16.0
+        },
+        {
+          "ts": "T08",
+          "count_diff": 92.0,
+          "sum_diff": 1400.8,
+          "null_cnt": 34.0,
+          "dup_cnt": 16.4
+        },
+        {
+          "ts": "T09",
+          "count_diff": 92.0,
+          "sum_diff": 1400.0,
+          "null_cnt": 34.4,
+          "dup_cnt": 16.8
+        }
+      ]
+    },
+    {
+      "id": "테이블-04",
+      "name": "테이블 #4",
+      "runs": [
+        {
+          "ts": "T00",
+          "count_diff": 14.0,
+          "sum_diff": 1700.4,
+          "null_cnt": 40.8,
+          "dup_cnt": 11.2
+        },
+        {
+          "ts": "T01",
+          "count_diff": 14.4,
+          "sum_diff": 1700.8,
+          "null_cnt": 40.0,
+          "dup_cnt": 11.6
+        },
+        {
+          "ts": "T02",
+          "count_diff": 14.8,
+          "sum_diff": 1700.0,
+          "null_cnt": 40.4,
+          "dup_cnt": 12.0
+        },
+        {
+          "ts": "T03",
+          "count_diff": 14.0,
+          "sum_diff": 1700.4,
+          "null_cnt": 40.8,
+          "dup_cnt": 11.2
+        },
+        {
+          "ts": "T04",
+          "count_diff": 14.4,
+          "sum_diff": 1700.8,
+          "null_cnt": 40.0,
+          "dup_cnt": 11.6
+        },
+        {
+          "ts": "T05",
+          "count_diff": 14.8,
+          "sum_diff": 1700.0,
+          "null_cnt": 40.4,
+          "dup_cnt": 12.0
+        },
+        {
+          "ts": "T06",
+          "count_diff": 14.0,
+          "sum_diff": 1700.4,
+          "null_cnt": 40.8,
+          "dup_cnt": 11.2
+        },
+        {
+          "ts": "T07",
+          "count_diff": 14.4,
+          "sum_diff": 1700.8,
+          "null_cnt": 40.0,
+          "dup_cnt": 11.6
+        },
+        {
+          "ts": "T08",
+          "count_diff": 14.8,
+          "sum_diff": 9200.0,
+          "null_cnt": 40.4,
+          "dup_cnt": 12.0
+        },
+        {
+          "ts": "T09",
+          "count_diff": 14.0,
+          "sum_diff": 9200.0,
+          "null_cnt": 40.8,
+          "dup_cnt": 11.2
+        }
+      ]
+    }
+  ]
+}

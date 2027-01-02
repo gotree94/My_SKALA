@@ -1,0 +1,45 @@
+{
+  "system": "데이터 변환 설계서 작성",
+  "items": [
+    {
+      "id": "매핑-01",
+      "name": "매핑 #1",
+      "source_defined": "Y",
+      "target_defined": "Y",
+      "transform_rule": "Y",
+      "recon_rule": "Y"
+    },
+    {
+      "id": "매핑-02",
+      "name": "매핑 #2",
+      "source_defined": "N",
+      "target_defined": "N",
+      "transform_rule": "N",
+      "recon_rule": "N"
+    },
+    {
+      "id": "매핑-03",
+      "name": "매핑 #3",
+      "source_defined": "N",
+      "target_defined": "Y",
+      "transform_rule": "Y",
+      "recon_rule": "Y"
+    },
+    {
+      "id": "매핑-04",
+      "name": "매핑 #4",
+      "source_defined": "Y",
+      "target_defined": "Y",
+      "transform_rule": "Y",
+      "recon_rule": "Y"
+    },
+    {
+      "id": "매핑-05",
+      "name": "매핑 #5",
+      "source_defined": "Y",
+      "target_defined": "Y",
+      "transform_rule": "Y",
+      "recon_rule": "Y"
+    }
+  ]
+}
