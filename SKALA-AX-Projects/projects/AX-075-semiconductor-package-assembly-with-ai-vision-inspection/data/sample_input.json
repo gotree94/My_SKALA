@@ -1,0 +1,311 @@
+{
+  "system": "반도체 패키지 조립 영상검사",
+  "baseline_runs": 6,
+  "zscore_threshold": 2.5,
+  "entities": [
+    {
+      "id": "로트-01",
+      "name": "로트 #1",
+      "runs": [
+        {
+          "ts": "T00",
+          "misalign_um": 7.0,
+          "void_pct": 2.1,
+          "scratch_cnt": 8.8,
+          "bond_fail": 4.2
+        },
+        {
+          "ts": "T01",
+          "misalign_um": 7.4,
+          "void_pct": 2.5,
+          "scratch_cnt": 8.0,
+          "bond_fail": 4.6
+        },
+        {
+          "ts": "T02",
+          "misalign_um": 7.8,
+          "void_pct": 1.7,
+          "scratch_cnt": 8.4,
+          "bond_fail": 5.0
+        },
+        {
+          "ts": "T03",
+          "misalign_um": 7.0,
+          "void_pct": 2.1,
+          "scratch_cnt": 8.8,
+          "bond_fail": 4.2
+        },
+        {
+          "ts": "T04",
+          "misalign_um": 7.4,
+          "void_pct": 2.5,
+          "scratch_cnt": 8.0,
+          "bond_fail": 4.6
+        },
+        {
+          "ts": "T05",
+          "misalign_um": 7.8,
+          "void_pct": 1.7,
+          "scratch_cnt": 8.4,
+          "bond_fail": 5.0
+        },
+        {
+          "ts": "T06",
+          "misalign_um": 7.0,
+          "void_pct": 2.1,
+          "scratch_cnt": 8.8,
+          "bond_fail": 4.2
+        },
+        {
+          "ts": "T07",
+          "misalign_um": 7.4,
+          "void_pct": 2.5,
+          "scratch_cnt": 8.0,
+          "bond_fail": 4.6
+        },
+        {
+          "ts": "T08",
+          "misalign_um": 7.8,
+          "void_pct": 1.7,
+          "scratch_cnt": 8.4,
+          "bond_fail": 5.0
+        },
+        {
+          "ts": "T09",
+          "misalign_um": 7.0,
+          "void_pct": 2.1,
+          "scratch_cnt": 8.8,
+          "bond_fail": 4.2
+        }
+      ]
+    },
+    {
+      "id": "로트-02",
+      "name": "로트 #2",
+      "runs": [
+        {
+          "ts": "T00",
+          "misalign_um": 8.9,
+          "void_pct": 2.8,
+          "scratch_cnt": 5.6,
+          "bond_fail": 5.5
+        },
+        {
+          "ts": "T01",
+          "misalign_um": 9.3,
+          "void_pct": 2.0,
+          "scratch_cnt": 6.0,
+          "bond_fail": 5.9
+        },
+        {
+          "ts": "T02",
+          "misalign_um": 8.5,
+          "void_pct": 2.4,
+          "scratch_cnt": 6.4,
+          "bond_fail": 5.1
+        },
+        {
+          "ts": "T03",
+          "misalign_um": 8.9,
+          "void_pct": 2.8,
+          "scratch_cnt": 5.6,
+          "bond_fail": 5.5
+        },
+        {
+          "ts": "T04",
+          "misalign_um": 9.3,
+          "void_pct": 2.0,
+          "scratch_cnt": 6.0,
+          "bond_fail": 5.9
+        },
+        {
+          "ts": "T05",
+          "misalign_um": 8.5,
+          "void_pct": 2.4,
+          "scratch_cnt": 6.4,
+          "bond_fail": 5.1
+        },
+        {
+          "ts": "T06",
+          "misalign_um": 8.9,
+          "void_pct": 2.8,
+          "scratch_cnt": 5.6,
+          "bond_fail": 5.5
+        },
+        {
+          "ts": "T07",
+          "misalign_um": 9.3,
+          "void_pct": 2.0,
+          "scratch_cnt": 6.0,
+          "bond_fail": 5.9
+        },
+        {
+          "ts": "T08",
+          "misalign_um": 8.5,
+          "void_pct": 2.4,
+          "scratch_cnt": 6.4,
+          "bond_fail": 5.1
+        },
+        {
+          "ts": "T09",
+          "misalign_um": 8.9,
+          "void_pct": 2.8,
+          "scratch_cnt": 5.6,
+          "bond_fail": 5.5
+        }
+      ]
+    },
+    {
+      "id": "로트-03",
+      "name": "로트 #3",
+      "runs": [
+        {
+          "ts": "T00",
+          "misalign_um": 10.8,
+          "void_pct": 1.4,
+          "scratch_cnt": 7.2,
+          "bond_fail": 6.8
+        },
+        {
+          "ts": "T01",
+          "misalign_um": 10.0,
+          "void_pct": 1.8,
+          "scratch_cnt": 7.6,
+          "bond_fail": 6.0
+        },
+        {
+          "ts": "T02",
+          "misalign_um": 10.4,
+          "void_pct": 2.2,
+          "scratch_cnt": 6.8,
+          "bond_fail": 6.4
+        },
+        {
+          "ts": "T03",
+          "misalign_um": 10.8,
+          "void_pct": 1.4,
+          "scratch_cnt": 7.2,
+          "bond_fail": 6.8
+        },
+        {
+          "ts": "T04",
+          "misalign_um": 10.0,
+          "void_pct": 1.8,
+          "scratch_cnt": 7.6,
+          "bond_fail": 6.0
+        },
+        {
+          "ts": "T05",
+          "misalign_um": 10.4,
+          "void_pct": 2.2,
+          "scratch_cnt": 6.8,
+          "bond_fail": 6.4
+        },
+        {
+          "ts": "T06",
+          "misalign_um": 10.8,
+          "void_pct": 1.4,
+          "scratch_cnt": 7.2,
+          "bond_fail": 6.8
+        },
+        {
+          "ts": "T07",
+          "misalign_um": 10.0,
+          "void_pct": 1.8,
+          "scratch_cnt": 7.6,
+          "bond_fail": 6.0
+        },
+        {
+          "ts": "T08",
+          "misalign_um": 46.0,
+          "void_pct": 2.2,
+          "scratch_cnt": 6.8,
+          "bond_fail": 6.4
+        },
+        {
+          "ts": "T09",
+          "misalign_um": 46.0,
+          "void_pct": 1.4,
+          "scratch_cnt": 7.2,
+          "bond_fail": 6.8
+        }
+      ]
+    },
+    {
+      "id": "로트-04",
+      "name": "로트 #4",
+      "runs": [
+        {
+          "ts": "T00",
+          "misalign_um": 7.0,
+          "void_pct": 2.1,
+          "scratch_cnt": 8.8,
+          "bond_fail": 4.2
+        },
+        {
+          "ts": "T01",
+          "misalign_um": 7.4,
+          "void_pct": 2.5,
+          "scratch_cnt": 8.0,
+          "bond_fail": 4.6
+        },
+        {
+          "ts": "T02",
+          "misalign_um": 7.8,
+          "void_pct": 1.7,
+          "scratch_cnt": 8.4,
+          "bond_fail": 5.0
+        },
+        {
+          "ts": "T03",
+          "misalign_um": 7.0,
+          "void_pct": 2.1,
+          "scratch_cnt": 8.8,
+          "bond_fail": 4.2
+        },
+        {
+          "ts": "T04",
+          "misalign_um": 7.4,
+          "void_pct": 2.5,
+          "scratch_cnt": 8.0,
+          "bond_fail": 4.6
+        },
+        {
+          "ts": "T05",
+          "misalign_um": 7.8,
+          "void_pct": 1.7,
+          "scratch_cnt": 8.4,
+          "bond_fail": 5.0
+        },
+        {
+          "ts": "T06",
+          "misalign_um": 7.0,
+          "void_pct": 2.1,
+          "scratch_cnt": 8.8,
+          "bond_fail": 4.2
+        },
+        {
+          "ts": "T07",
+          "misalign_um": 7.4,
+          "void_pct": 2.5,
+          "scratch_cnt": 8.0,
+          "bond_fail": 4.6
+        },
+        {
+          "ts": "T08",
+          "misalign_um": 7.8,
+          "void_pct": 9.2,
+          "scratch_cnt": 8.4,
+          "bond_fail": 5.0
+        },
+        {
+          "ts": "T09",
+          "misalign_um": 7.0,
+          "void_pct": 9.2,
+          "scratch_cnt": 8.8,
+          "bond_fail": 4.2
+        }
+      ]
+    }
+  ]
+}

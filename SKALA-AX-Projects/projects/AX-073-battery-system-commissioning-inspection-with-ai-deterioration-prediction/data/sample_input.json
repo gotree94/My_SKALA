@@ -1,0 +1,46 @@
+{
+  "system": "축전지 설비 시운전 열화예측",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "배터리-01",
+      "name": "배터리 #1",
+      "internal_mohm": 17.6,
+      "cap_loss_pct": 26.4,
+      "temp_spread": 8.8,
+      "self_discharge": 8.8
+    },
+    {
+      "id": "배터리-02",
+      "name": "배터리 #2",
+      "internal_mohm": 8.6,
+      "cap_loss_pct": 15.3,
+      "temp_spread": 3.5,
+      "self_discharge": 4.3
+    },
+    {
+      "id": "배터리-03",
+      "name": "배터리 #3",
+      "internal_mohm": 10.2,
+      "cap_loss_pct": 10.5,
+      "temp_spread": 4.3,
+      "self_discharge": 5.1
+    },
+    {
+      "id": "배터리-04",
+      "name": "배터리 #4",
+      "internal_mohm": 7.0,
+      "cap_loss_pct": 12.9,
+      "temp_spread": 5.1,
+      "self_discharge": 3.5
+    },
+    {
+      "id": "배터리-05",
+      "name": "배터리 #5",
+      "internal_mohm": 8.6,
+      "cap_loss_pct": 15.3,
+      "temp_spread": 3.5,
+      "self_discharge": 4.3
+    }
+  ]
+}
