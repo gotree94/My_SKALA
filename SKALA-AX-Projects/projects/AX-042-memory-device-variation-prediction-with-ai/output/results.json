@@ -1,0 +1,60 @@
+{
+  "lot": "LOT-2027-01-A",
+  "metric": "vth_mv",
+  "cell_count": 12,
+  "mean": 353.58,
+  "std": 36.91,
+  "cv_pct": 10.44,
+  "outlier_count": 2,
+  "yield_pct": 83.3,
+  "risk_level": "높음",
+  "outliers": [
+    {
+      "cell": "C07",
+      "region": "R2",
+      "value": 445.0,
+      "z": 2.48,
+      "reasons": [
+        "Z=+2.48",
+        "규격 초과"
+      ]
+    },
+    {
+      "cell": "C09",
+      "region": "R3",
+      "value": 265.0,
+      "z": -2.4,
+      "reasons": [
+        "Z=-2.40",
+        "규격 초과"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "region": "R1",
+      "count": 4,
+      "mean": 351.25,
+      "std": 2.59,
+      "out_of_spec": 0,
+      "yield_pct": 100.0
+    },
+    {
+      "region": "R2",
+      "count": 4,
+      "mean": 379.75,
+      "std": 37.7,
+      "out_of_spec": 1,
+      "yield_pct": 75.0
+    },
+    {
+      "region": "R3",
+      "count": 4,
+      "mean": 329.75,
+      "std": 37.43,
+      "out_of_spec": 1,
+      "yield_pct": 75.0
+    }
+  ],
+  "summary_ko": "LOT-2027-01-A 메모리 편차(vth_mv): 12셀 평균 353.58, 표준편차 36.91(CV 10.4%), 이상 2셀, 추정수율 83.3% / 리스크 높음."
+}

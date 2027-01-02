@@ -1,0 +1,7 @@
+﻿{
+  "project": "OO SoC 인터페이스 블록 검증",
+  "blocks": [
+    {"name":"uart_tx","protocol":"generic","data_width":8,"has_reset":true,"has_fifo":false},
+    {"name":"axi_dma","protocol":"axi","data_width":32,"has_reset":true,"has_fifo":true}
+  ]
+}

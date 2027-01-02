@@ -1,0 +1,8 @@
+﻿{
+  "project": "OO 제어보드 디지털로직",
+  "circuits": [
+    {"name":"cnt_8bit","kind":"counter","width":8,"max_count":9},
+    {"name":"adder8","kind":"adder","width":8},
+    {"name":"mux4","kind":"mux","width":8,"inputs":4}
+  ]
+}

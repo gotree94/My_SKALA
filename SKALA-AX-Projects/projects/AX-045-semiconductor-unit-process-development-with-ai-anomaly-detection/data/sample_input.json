@@ -1,0 +1,30 @@
+﻿{
+  "process": "OO 300mm 식각·증착 단위공정",
+  "z_threshold": 2.0,
+  "steps": [
+    {
+      "step": "ETCH-01",
+      "variables": ["rf_power_w", "pressure_mtorr", "gas_flow_sccm"],
+      "series": [
+        {"sample":"S1","rf_power_w":800,"pressure_mtorr":50,"gas_flow_sccm":100},
+        {"sample":"S2","rf_power_w":805,"pressure_mtorr":51,"gas_flow_sccm":99},
+        {"sample":"S3","rf_power_w":798,"pressure_mtorr":49,"gas_flow_sccm":101},
+        {"sample":"S4","rf_power_w":802,"pressure_mtorr":50,"gas_flow_sccm":100},
+        {"sample":"S5","rf_power_w":801,"pressure_mtorr":50,"gas_flow_sccm":100},
+        {"sample":"S6","rf_power_w":960,"pressure_mtorr":50,"gas_flow_sccm":100}
+      ]
+    },
+    {
+      "step": "CVD-02",
+      "variables": ["temp_c", "pressure_torr"],
+      "series": [
+        {"sample":"S1","temp_c":400,"pressure_torr":2.0},
+        {"sample":"S2","temp_c":401,"pressure_torr":2.1},
+        {"sample":"S3","temp_c":399,"pressure_torr":1.9},
+        {"sample":"S4","temp_c":400,"pressure_torr":2.0},
+        {"sample":"S5","temp_c":400,"pressure_torr":2.0},
+        {"sample":"S6","temp_c":400,"pressure_torr":2.0}
+      ]
+    }
+  ]
+}

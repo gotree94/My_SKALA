@@ -1,0 +1,57 @@
+{
+  "process": "OO 300mm 식각·증착 단위공정",
+  "z_threshold": 2.0,
+  "step_count": 2,
+  "anomaly_count": 1,
+  "steps": [
+    {
+      "step": "ETCH-01",
+      "sample_count": 6,
+      "anomaly_count": 1,
+      "baseline": {
+        "rf_power_w": {
+          "mean": 827.67,
+          "std": 59.22
+        },
+        "pressure_mtorr": {
+          "mean": 50.0,
+          "std": 0.58
+        },
+        "gas_flow_sccm": {
+          "mean": 100.0,
+          "std": 0.58
+        }
+      },
+      "suspect_variable": "rf_power_w",
+      "anomalies": [
+        {
+          "sample": "S6",
+          "variable": "rf_power_w",
+          "value": 960.0,
+          "z": 2.23,
+          "direction": "상향"
+        }
+      ],
+      "action": "rf_power_w 변수 드리프트 점검(설비 교정/가스유량·온도 확인)"
+    },
+    {
+      "step": "CVD-02",
+      "sample_count": 6,
+      "anomaly_count": 0,
+      "baseline": {
+        "temp_c": {
+          "mean": 400.0,
+          "std": 0.58
+        },
+        "pressure_torr": {
+          "mean": 2.0,
+          "std": 0.06
+        }
+      },
+      "suspect_variable": null,
+      "anomalies": [],
+      "action": "정상 - 추가 조치 불필요"
+    }
+  ],
+  "summary_ko": "OO 300mm 식각·증착 단위공정 공정 이상탐지(Z≥2.0): 2단계, 이상 1건. ETCH-01 의심=rf_power_w(1건)"
+}
