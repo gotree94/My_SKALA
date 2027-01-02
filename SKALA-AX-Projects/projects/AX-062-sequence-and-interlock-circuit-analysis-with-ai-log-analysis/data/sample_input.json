@@ -1,0 +1,17 @@
+﻿{
+  "system": "OO 포장라인 시퀀스 제어",
+  "expected_sequence": ["DOOR_CHECK", "VACUUM", "GAS_PURGE", "PROCESS", "VENT", "UNLOAD"],
+  "interlock_conditions": {
+    "door_closed": {"reason": "안전도어 미닫힘 인터록"},
+    "pressure_ok": {"reason": "챔버 압력 미안정 인터록"},
+    "gas_purge_done": {"reason": "가스 퍼지 미완료 인터록"}
+  },
+  "event_log": [
+    {"ts":"10:00:01","step":"DOOR_CHECK","status":"OK","conditions":{"door_closed":true}},
+    {"ts":"10:00:04","step":"VACUUM","status":"OK","conditions":{"pressure_ok":true}},
+    {"ts":"10:00:08","step":"PROCESS","status":"ABORT","conditions":{"gas_purge_done":false}},
+    {"ts":"10:00:09","step":"GAS_PURGE","status":"OK","conditions":{}},
+    {"ts":"10:00:15","step":"PROCESS","status":"OK","conditions":{"gas_purge_done":true}},
+    {"ts":"10:00:20","step":"VENT","status":"OK","conditions":{}}
+  ]
+}

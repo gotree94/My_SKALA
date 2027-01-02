@@ -1,0 +1,60 @@
+{
+  "project": "브라켓 암 외팔보 검증",
+  "model": {
+    "type": "polynomial-linear-regression(ridge)",
+    "train_samples": 300,
+    "train_mape_stress_pct": 0.0,
+    "train_mape_defl_pct": 0.0
+  },
+  "cases": [
+    {
+      "name": "CASE-A 기본",
+      "material": "AL6061",
+      "load_n": 200,
+      "LxWxH": "120x30x10",
+      "analytic_stress_mpa": 48.0,
+      "pred_stress_mpa": 48.0,
+      "stress_error_pct": 0.0,
+      "analytic_deflection_mm": 0.6678,
+      "pred_deflection_mm": 0.6678,
+      "deflection_error_pct": 0.0,
+      "safety_factor_pred": 5.0,
+      "pass_safety": true,
+      "pass_surrogate_accuracy": true,
+      "verdict": "PASS"
+    },
+    {
+      "name": "CASE-B 고하중",
+      "material": "STEEL",
+      "load_n": 800,
+      "LxWxH": "200x40x15",
+      "analytic_stress_mpa": 106.667,
+      "pred_stress_mpa": 106.667,
+      "stress_error_pct": 0.0,
+      "analytic_deflection_mm": 0.903,
+      "pred_deflection_mm": 0.903,
+      "deflection_error_pct": 0.0,
+      "safety_factor_pred": 2.344,
+      "pass_safety": true,
+      "pass_surrogate_accuracy": true,
+      "verdict": "PASS"
+    },
+    {
+      "name": "CASE-C 경량재",
+      "material": "ABS",
+      "load_n": 50,
+      "LxWxH": "80x25x8",
+      "analytic_stress_mpa": 15.0,
+      "pred_stress_mpa": 15.0,
+      "stress_error_pct": 0.0,
+      "analytic_deflection_mm": 3.4783,
+      "pred_deflection_mm": 3.4783,
+      "deflection_error_pct": 0.0,
+      "safety_factor_pred": 2.667,
+      "pass_safety": true,
+      "pass_surrogate_accuracy": true,
+      "verdict": "PASS"
+    }
+  ],
+  "summary_ko": "3개 케이스 검증: PASS 3건, WARN 0건, CHECK 0건. (서러게이트 MAPE 응력 0.000%)"
+}

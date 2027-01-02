@@ -1,0 +1,48 @@
+{
+  "gateway": "IIOT-GW-FAB3",
+  "node_count": 4,
+  "avg_rate_pct": 96.3,
+  "anomaly_count": 1,
+  "nodes": [
+    {
+      "node": "N-ETCH01",
+      "equipment": "ETCH-01",
+      "rate_pct": 99.8,
+      "avg_delay_ms": 80.0,
+      "bad_rate_pct": 0.2,
+      "status": "정상",
+      "reasons": []
+    },
+    {
+      "node": "N-CVD02",
+      "equipment": "CVD-02",
+      "rate_pct": 87.0,
+      "avg_delay_ms": 620.0,
+      "bad_rate_pct": 3.4,
+      "status": "주의",
+      "reasons": [
+        "수집률 87.0% < 95.0%",
+        "지연 620.0ms > 500.0ms"
+      ]
+    },
+    {
+      "node": "N-CMP01",
+      "equipment": "CMP-01",
+      "rate_pct": 99.5,
+      "avg_delay_ms": 95.0,
+      "bad_rate_pct": 0.5,
+      "status": "정상",
+      "reasons": []
+    },
+    {
+      "node": "N-LITHO03",
+      "equipment": "LITHO-03",
+      "rate_pct": 99.0,
+      "avg_delay_ms": 210.0,
+      "bad_rate_pct": 0.8,
+      "status": "정상",
+      "reasons": []
+    }
+  ],
+  "summary_ko": "IIOT-GW-FAB3 IIoT/OPC 수집: 4노드 평균수집률 96.3%, 이상 1건(N-CVD02)."
+}

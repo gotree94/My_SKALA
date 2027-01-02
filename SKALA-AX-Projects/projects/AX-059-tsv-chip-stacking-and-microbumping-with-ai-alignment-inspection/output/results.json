@@ -1,0 +1,63 @@
+{
+  "package": "OO 3D HBM 스택",
+  "bump_count": 6,
+  "pass_count": 3,
+  "yield_pct": 50.0,
+  "bumps": [
+    {
+      "bump": "B001",
+      "stack": "DIE-1",
+      "offset_um": 0.5,
+      "resistance_mohm": 18.0,
+      "defects": [],
+      "status": "합격"
+    },
+    {
+      "bump": "B002",
+      "stack": "DIE-1",
+      "offset_um": 1.2,
+      "resistance_mohm": 22.0,
+      "defects": [],
+      "status": "합격"
+    },
+    {
+      "bump": "B003",
+      "stack": "DIE-2",
+      "offset_um": 3.8,
+      "resistance_mohm": 25.0,
+      "defects": [
+        "정렬오차 3.8μm > 3.0μm"
+      ],
+      "status": "불합격"
+    },
+    {
+      "bump": "B004",
+      "stack": "DIE-2",
+      "offset_um": 0.8,
+      "resistance_mohm": 72.0,
+      "defects": [
+        "접촉저항 72.0mΩ > 50.0mΩ"
+      ],
+      "status": "불합격"
+    },
+    {
+      "bump": "B005",
+      "stack": "DIE-3",
+      "offset_um": 0.4,
+      "resistance_mohm": 20.0,
+      "defects": [
+        "개방(Open)"
+      ],
+      "status": "불합격"
+    },
+    {
+      "bump": "B006",
+      "stack": "DIE-3",
+      "offset_um": 0.6,
+      "resistance_mohm": 19.0,
+      "defects": [],
+      "status": "합격"
+    }
+  ],
+  "summary_ko": "OO 3D HBM 스택 TSV·마이크로범프 검사: 6범프 중 합격 3(수율 50.0%), 불량 3건."
+}

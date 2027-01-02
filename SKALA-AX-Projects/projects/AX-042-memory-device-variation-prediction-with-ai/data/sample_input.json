@@ -1,0 +1,15 @@
+﻿{
+  "lot": "LOT-2027-01-A",
+  "metric": "vth_mv",
+  "spec_low": 280,
+  "spec_high": 420,
+  "z_threshold": 2.0,
+  "cells": [
+    {"id":"C01","region":"R1","vth_mv":350},{"id":"C02","region":"R1","vth_mv":355},
+    {"id":"C03","region":"R1","vth_mv":348},{"id":"C04","region":"R1","vth_mv":352},
+    {"id":"C05","region":"R2","vth_mv":360},{"id":"C06","region":"R2","vth_mv":358},
+    {"id":"C07","region":"R2","vth_mv":445},{"id":"C08","region":"R2","vth_mv":356},
+    {"id":"C09","region":"R3","vth_mv":265},{"id":"C10","region":"R3","vth_mv":351},
+    {"id":"C11","region":"R3","vth_mv":354},{"id":"C12","region":"R3","vth_mv":349}
+  ]
+}

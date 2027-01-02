@@ -1,0 +1,8 @@
+<!doctype html><html lang=ko><head><meta charset=utf-8><title>AX-021 액추에이터/동작 설계</title>
+<style>body{font-family:'Malgun Gothic',sans-serif;margin:24px}table{border-collapse:collapse;width:100%;margin:8px 0}th,td{border:1px solid #d9e2ec;padding:7px}th{background:#f0f4f8}</style></head>
+<body><h1>AX-021 · 제어동작/액추에이터 설계</h1><p>픽앤플레이스 Z축 리프트</p><p>추천 액추에이터: 리니어 액추에이터(전동) (78.8점). 이동 200.0mm, 총 1.05s 사다리꼴 프로파일 생성. 필요 추력(안전계수1.5) 220.7N.</p>
+<h2>추천 액추에이터 TOP3</h2><table><thead><tr><th>순위</th><th>후보</th><th>점수</th><th>비고</th></tr></thead><tbody><tr><td>1</td><td>리니어 액추에이터(전동)</td><td>78.8</td><td>일체형 구성, 유지보수 용이</td></tr><tr><td>2</td><td>서보모터+볼스크류</td><td>72.5</td><td>고정밀 위치제어, 강성 우수</td></tr><tr><td>3</td><td>스테퍼모터+리드스크류</td><td>66.2</td><td>저비용/간단 제어, 탈조 주의</td></tr></tbody></table>
+<h2>사이징</h2><ul><li>하중: 15.0 kg</li><li>필요 추력(안전계수 1.5): 220.7 N</li><li>상세 선정은 감속비/볼스크류 리드/관성비를 추가 검토 필요</li></ul>
+<h2>사다리꼴 속도 프로파일</h2><p>총 시간 1.05s (가속 0.25s / 등속 0.55s)</p>
+<table><thead><tr><th>t(s)</th><th>위치(mm)</th><th>속도(mm/s)</th></tr></thead><tbody><tr><td>0.0</td><td>0.0</td><td>0.0</td></tr><tr><td>0.105</td><td>5.513</td><td>105.0</td></tr><tr><td>0.21</td><td>22.05</td><td>210.0</td></tr><tr><td>0.315</td><td>47.5</td><td>250.0</td></tr><tr><td>0.42</td><td>73.75</td><td>250.0</td></tr><tr><td>0.525</td><td>100.0</td><td>250.0</td></tr><tr><td>0.63</td><td>126.25</td><td>250.0</td></tr><tr><td>0.735</td><td>152.5</td><td>250.0</td></tr><tr><td>0.84</td><td>177.95</td><td>210.0</td></tr><tr><td>0.945</td><td>194.488</td><td>105.0</td></tr><tr><td>1.05</td><td>200.0</td><td>0.0</td></tr></tbody></table>
+</body></html>

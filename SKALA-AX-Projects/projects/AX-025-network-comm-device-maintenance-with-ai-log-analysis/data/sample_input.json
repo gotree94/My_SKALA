@@ -1,0 +1,17 @@
+﻿{
+  "site": "본사 코어망",
+  "period": "2027-01-01 00:00~06:00",
+  "logs": [
+    {"ts":"00:01:02","device":"EDGE-R1","severity":"WARN","message":"authentication failure for admin from 10.0.1.55"},
+    {"ts":"00:01:20","device":"EDGE-R1","severity":"WARN","message":"login failed user=admin src=10.0.1.55"},
+    {"ts":"00:01:45","device":"EDGE-R1","severity":"WARN","message":"invalid password for admin from 10.0.1.55"},
+    {"ts":"00:05:10","device":"CORE-SW1","severity":"ERR","message":"interface Gi1/0/1 link down"},
+    {"ts":"00:05:12","device":"CORE-SW1","severity":"INFO","message":"interface Gi1/0/1 link up"},
+    {"ts":"00:07:44","device":"CORE-SW1","severity":"ERR","message":"interface Gi1/0/1 link down"},
+    {"ts":"01:10:00","device":"BR-RT2","severity":"CRIT","message":"system reboot unexpected cold start"},
+    {"ts":"02:15:00","device":"BR-RT2","severity":"CRIT","message":"system reload due to watchdog"},
+    {"ts":"03:20:11","device":"BR-RT2","severity":"WARN","message":"temperature high sensor=cpu value=88C"},
+    {"ts":"04:00:00","device":"CORE-SW1","severity":"WARN","message":"cpu utilization high 95%"},
+    {"ts":"04:10:00","device":"CORE-SW1","severity":"WARN","message":"crc error observed on Gi1/0/2 packet drop"}
+  ]
+}

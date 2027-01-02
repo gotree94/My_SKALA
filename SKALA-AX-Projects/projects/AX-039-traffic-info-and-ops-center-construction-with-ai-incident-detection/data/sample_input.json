@@ -1,0 +1,10 @@
+﻿{
+  "center": "OO시 교통정보센터",
+  "timestamp": "2027-01-02 08:15",
+  "segments": [
+    {"id":"SG-01","road":"중앙대로-시청앞","avg_speed_kmh":58,"free_flow_kmh":80,"occupancy_pct":12,"stopped_vehicles":0,"volume_vph":900},
+    {"id":"SG-02","road":"해안도로-터널입구","avg_speed_kmh":14,"free_flow_kmh":80,"occupancy_pct":48,"stopped_vehicles":5,"volume_vph":1900},
+    {"id":"SG-03","road":"산업로-공단사거리","avg_speed_kmh":38,"free_flow_kmh":70,"occupancy_pct":30,"stopped_vehicles":1,"volume_vph":1400},
+    {"id":"SG-04","road":"외곽순환-북측","avg_speed_kmh":72,"free_flow_kmh":80,"occupancy_pct":8,"stopped_vehicles":0,"volume_vph":600}
+  ]
+}

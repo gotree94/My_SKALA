@@ -1,0 +1,35 @@
+{
+  "package": "OO Fan-Out Wafer Level Package (FOWLP)",
+  "case_count": 3,
+  "pass_count": 2,
+  "cases": [
+    {
+      "case": "BASE",
+      "delta_cte_ppm": 9.4,
+      "delta_t_c": 150.0,
+      "warpage_um": 2799.3,
+      "limit_um": 2000.0,
+      "status": "초과",
+      "note": "냉각구배 완화/CTE 매칭 수지 검토"
+    },
+    {
+      "case": "LOW_DT",
+      "delta_cte_ppm": 9.4,
+      "delta_t_c": 100.0,
+      "warpage_um": 1866.2,
+      "limit_um": 2000.0,
+      "status": "허용",
+      "note": "공정 조건 적정"
+    },
+    {
+      "case": "CTE_MATCH",
+      "delta_cte_ppm": 5.4,
+      "delta_t_c": 150.0,
+      "warpage_um": 1608.1,
+      "limit_um": 2000.0,
+      "status": "허용",
+      "note": "공정 조건 적정"
+    }
+  ],
+  "summary_ko": "OO Fan-Out Wafer Level Package (FOWLP) 팬아웃 휨예측: 3조건 중 허용 2개(최대 휨 2799.3μm)."
+}

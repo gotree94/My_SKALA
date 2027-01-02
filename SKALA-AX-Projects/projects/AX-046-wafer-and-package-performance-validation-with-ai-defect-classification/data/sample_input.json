@@ -1,0 +1,13 @@
+﻿{
+  "lot": "LOT-W2027-03",
+  "dies": [
+    {"die":"D01","wafer":"W01","open_net":0,"short_net":0,"leakage_ua":2,"leakage_limit_ua":10,"delay_ns":12,"delay_limit_ns":20,"func_pass":true},
+    {"die":"D02","wafer":"W01","open_net":1,"short_net":0,"leakage_ua":2,"delay_ns":12,"func_pass":false},
+    {"die":"D03","wafer":"W01","open_net":0,"short_net":1,"leakage_ua":3,"delay_ns":13,"func_pass":false},
+    {"die":"D04","wafer":"W01","open_net":0,"short_net":0,"leakage_ua":2,"delay_ns":12,"func_pass":true},
+    {"die":"D05","wafer":"W02","open_net":0,"short_net":0,"leakage_ua":18,"leakage_limit_ua":10,"delay_ns":12,"func_pass":false},
+    {"die":"D06","wafer":"W02","open_net":0,"short_net":0,"leakage_ua":25,"leakage_limit_ua":10,"delay_ns":12,"func_pass":false},
+    {"die":"D07","wafer":"W02","open_net":0,"short_net":0,"leakage_ua":3,"delay_ns":12,"func_pass":true},
+    {"die":"D08","wafer":"W02","open_net":0,"short_net":0,"leakage_ua":2,"delay_ns":12,"func_pass":true}
+  ]
+}

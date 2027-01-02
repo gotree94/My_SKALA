@@ -1,0 +1,8 @@
+﻿{
+  "package": "OO Fan-Out Wafer Level Package (FOWLP)",
+  "cases": [
+    {"case":"BASE","cte_mold_ppm":12,"cte_si_ppm":2.6,"delta_t_c":150,"t_mold_um":300,"t_si_um":100,"warpage_limit_um":2000},
+    {"case":"LOW_DT","cte_mold_ppm":12,"delta_t_c":100,"warpage_limit_um":2000},
+    {"case":"CTE_MATCH","cte_mold_ppm":8,"delta_t_c":150,"warpage_limit_um":2000}
+  ]
+}

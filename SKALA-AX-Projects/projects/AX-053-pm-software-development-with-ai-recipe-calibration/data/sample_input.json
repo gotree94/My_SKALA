@@ -1,0 +1,10 @@
+﻿{
+  "equipment": "CVD-02",
+  "pm_id": "PM-2027-0112",
+  "parameters": [
+    {"name":"RF 전력","unit":"W","target":800,"before_pm":802,"after_pm":808,"tol":5},
+    {"name":"챔버 압력","unit":"mTorr","target":50,"before_pm":50.2,"after_pm":52.5,"tol":1},
+    {"name":"가스 유량","unit":"sccm","target":100,"before_pm":100,"after_pm":99.5,"tol":2},
+    {"name":"히터 온도","unit":"°C","target":400,"before_pm":400,"after_pm":400.4,"tol":1}
+  ]
+}

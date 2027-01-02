@@ -1,0 +1,15 @@
+﻿{
+  "site": "OO 중공업 설비 정비",
+  "cases": [
+    {"id":"C-01","title":"고소작업 추락 사고","summary":"안전대 미착용으로 발판에서 추락","tags":["고소작업","추락","안전대","비계"],"severity":"심각","hazard":"추락","preventive_measures":["전신형 안전대 착용","작업발판·난간 설치","작업계획서 작성"]},
+    {"id":"C-02","title":"밀폐공간 질식 사고","summary":"환기 부족한 탱크 내부 진입 중 질식","tags":["밀폐공간","질식","가스","환기"],"severity":"심각","hazard":"질식","preventive_measures":["강제환기 및 가스측정","출입허가서","감시인 배치"]},
+    {"id":"C-03","title":"용접 화재 사고","summary":"불티가 가연물에 착화","tags":["용접","화기작업","화재","불티"],"severity":"높음","hazard":"화재","preventive_measures":["가연물 격리","불티방지포","화재감시자 배치"]},
+    {"id":"C-04","title":"전기 감전 사고","summary":"누전된 장비 접촉","tags":["전기","감전","누전","접지"],"severity":"높음","hazard":"감전","preventive_measures":["누전차단기 설치","접지 확인","절연장갑 착용"]},
+    {"id":"C-05","title":"자재 낙하 맞음","summary":"상부 적재 자재 낙하","tags":["낙하물","적재","정리정돈"],"severity":"보통","hazard":"낙하물","preventive_measures":["적재 고정","낙하물방지망","하부 출입통제"]}
+  ],
+  "tasks": [
+    {"id":"T-01","description":"비계 설치 후 외벽 고소작업 및 안전대 걸이","keywords":["고소작업","추락","비계"],"top_k":3},
+    {"id":"T-02","description":"탱크 내부 배관 청소 밀폐공간 진입","keywords":["밀폐공간","질식","환기"],"top_k":3},
+    {"id":"T-03","description":"창고 자재 정리정돈 및 통로 확보","keywords":["정리정돈","낙하물"],"top_k":3}
+  ]
+}

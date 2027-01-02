@@ -1,0 +1,10 @@
+{
+  "bridge":"○○대교","inspection_date":"2027-01-01",
+  "components":[
+    {"name":"P1 교각","type":"교각","sensor_anomaly":0.2,"visual_defect":0.3,"last_inspection_days":400,"traffic_importance":"상","condition":"보통"},
+    {"name":"P2 교각","type":"교각","sensor_anomaly":0.8,"visual_defect":0.6,"last_inspection_days":500,"traffic_importance":"상","condition":"불량"},
+    {"name":"G1 거더","type":"거더","sensor_anomaly":0.1,"visual_defect":0.1,"last_inspection_days":120,"traffic_importance":"상","condition":"양호"},
+    {"name":"S1 바닥판","type":"바닥판","sensor_anomaly":0.5,"visual_defect":0.4,"last_inspection_days":300,"traffic_importance":"중","condition":"보통"},
+    {"name":"EJ1 신축이음","type":"신축이음","sensor_anomaly":0.3,"visual_defect":0.2,"last_inspection_days":200,"traffic_importance":"중","condition":"보통"}
+  ]
+}

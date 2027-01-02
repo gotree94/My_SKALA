@@ -1,0 +1,10 @@
+﻿{
+  "site": "OO 화학공장 2공장 CCTV 점검",
+  "date": "2027-01-02",
+  "frames": [
+    {"id":"CAM-01","name":"정상 작업","persons":[{"x":120,"y":200,"helmet":true,"vest":true},{"x":220,"y":210,"helmet":true,"vest":true}]},
+    {"id":"CAM-02","name":"헬멧 미착용","persons":[{"x":150,"y":200,"helmet":false,"vest":true}]},
+    {"id":"CAM-03","name":"제한구역 침입 + 헬멧 미착용","persons":[{"x":470,"y":200,"helmet":false,"vest":true}]},
+    {"id":"CAM-04","name":"화재 징후","persons":[{"x":120,"y":200,"helmet":true,"vest":true}],"fire":true,"smoke":true}
+  ]
+}

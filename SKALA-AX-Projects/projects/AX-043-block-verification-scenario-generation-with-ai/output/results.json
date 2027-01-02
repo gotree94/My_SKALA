@@ -1,0 +1,141 @@
+{
+  "project": "OO SoC 인터페이스 블록 검증",
+  "block_count": 2,
+  "scenario_count": 15,
+  "blocks": [
+    {
+      "name": "uart_tx",
+      "protocol": "generic",
+      "scenario_count": 6,
+      "category_coverage": {
+        "정상": 2,
+        "경계": 2,
+        "리셋": 1,
+        "에러": 1
+      },
+      "scenarios": [
+        {
+          "id": "uart_tx-TC01",
+          "category": "정상",
+          "name": "기본 동작 전송",
+          "stimulus": "유효 데이터 1프레임 정상 인가",
+          "check": "출력 데이터/핸드셰이크 일치"
+        },
+        {
+          "id": "uart_tx-TC02",
+          "category": "정상",
+          "name": "연속 다중 전송",
+          "stimulus": "연속 8프레임 백투백 전송",
+          "check": "순서·데이터 무손실 확인"
+        },
+        {
+          "id": "uart_tx-TC03",
+          "category": "경계",
+          "name": "데이터 상한값",
+          "stimulus": "데이터 = 255 (2^8-1)",
+          "check": "오버플로/포화 처리 확인"
+        },
+        {
+          "id": "uart_tx-TC04",
+          "category": "경계",
+          "name": "데이터 하한값",
+          "stimulus": "데이터 = 0",
+          "check": "제로 처리 확인"
+        },
+        {
+          "id": "uart_tx-TC05",
+          "category": "리셋",
+          "name": "동작 중 비동기 리셋",
+          "stimulus": "전송 중 rst_n 하강",
+          "check": "출력/상태 초기화, X/Z 전파 없음"
+        },
+        {
+          "id": "uart_tx-TC09",
+          "category": "에러",
+          "name": "비정상 valid/ready 타이밍",
+          "stimulus": "valid without ready 유지",
+          "check": "데이터 홀드 및 타임아웃 없음"
+        }
+      ]
+    },
+    {
+      "name": "axi_dma",
+      "protocol": "axi",
+      "scenario_count": 9,
+      "category_coverage": {
+        "정상": 2,
+        "경계": 2,
+        "리셋": 1,
+        "백프레셔": 2,
+        "프로토콜": 1,
+        "에러": 1
+      },
+      "scenarios": [
+        {
+          "id": "axi_dma-TC01",
+          "category": "정상",
+          "name": "기본 동작 전송",
+          "stimulus": "유효 데이터 1프레임 정상 인가",
+          "check": "출력 데이터/핸드셰이크 일치"
+        },
+        {
+          "id": "axi_dma-TC02",
+          "category": "정상",
+          "name": "연속 다중 전송",
+          "stimulus": "연속 8프레임 백투백 전송",
+          "check": "순서·데이터 무손실 확인"
+        },
+        {
+          "id": "axi_dma-TC03",
+          "category": "경계",
+          "name": "데이터 상한값",
+          "stimulus": "데이터 = 4294967295 (2^32-1)",
+          "check": "오버플로/포화 처리 확인"
+        },
+        {
+          "id": "axi_dma-TC04",
+          "category": "경계",
+          "name": "데이터 하한값",
+          "stimulus": "데이터 = 0",
+          "check": "제로 처리 확인"
+        },
+        {
+          "id": "axi_dma-TC05",
+          "category": "리셋",
+          "name": "동작 중 비동기 리셋",
+          "stimulus": "전송 중 rst_n 하강",
+          "check": "출력/상태 초기화, X/Z 전파 없음"
+        },
+        {
+          "id": "axi_dma-TC06",
+          "category": "백프레셔",
+          "name": "FIFO Full 백프레셔",
+          "stimulus": "full 상태에서 추가 write 인가",
+          "check": "ready deassert, 데이터 손실 없음"
+        },
+        {
+          "id": "axi_dma-TC07",
+          "category": "백프레셔",
+          "name": "FIFO Empty read",
+          "stimulus": "empty 상태에서 read 인가",
+          "check": "valid deassert, 언더런 없음"
+        },
+        {
+          "id": "axi_dma-TC08",
+          "category": "프로토콜",
+          "name": "AXI out-of-order/urst 조합",
+          "stimulus": "MID 변경 및 버스트 길이 변경 전송",
+          "check": "프로토콜 규칙·응답 순서 준수"
+        },
+        {
+          "id": "axi_dma-TC09",
+          "category": "에러",
+          "name": "비정상 valid/ready 타이밍",
+          "stimulus": "valid without ready 유지",
+          "check": "데이터 홀드 및 타임아웃 없음"
+        }
+      ]
+    }
+  ],
+  "summary_ko": "OO SoC 인터페이스 블록 검증 검증 시나리오 생성: 2개 블록, 총 15개 시나리오(정상/경계/리셋/백프레셔/에러 포함)."
+}

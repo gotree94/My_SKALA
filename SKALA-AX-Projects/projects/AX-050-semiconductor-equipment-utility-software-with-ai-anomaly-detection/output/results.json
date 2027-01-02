@@ -1,0 +1,73 @@
+{
+  "fab": "OO FAB-3 유틸리티",
+  "utility_count": 5,
+  "anomaly_count": 2,
+  "utilities": [
+    {
+      "utility": "CHW-02",
+      "type": "냉각수",
+      "unit": "°C",
+      "value": 24.5,
+      "min": null,
+      "max": 22.0,
+      "dev_pct": 22.5,
+      "status": "긴급",
+      "severity": 2,
+      "reasons": [
+        "상한 초과(24.5 > 22.0)",
+        "공칭 대비 편차 22.5% > 10.0%"
+      ]
+    },
+    {
+      "utility": "VAC-01",
+      "type": "진공",
+      "unit": "Torr",
+      "value": 0.008,
+      "min": null,
+      "max": 0.01,
+      "dev_pct": 60.0,
+      "status": "주의",
+      "severity": 1,
+      "reasons": [
+        "공칭 대비 편차 60.0% > 10.0%"
+      ]
+    },
+    {
+      "utility": "CDA-01",
+      "type": "압축공기",
+      "unit": "bar",
+      "value": 6.1,
+      "min": 5.5,
+      "max": 7.0,
+      "dev_pct": 3.2,
+      "status": "정상",
+      "severity": 0,
+      "reasons": []
+    },
+    {
+      "utility": "N2-01",
+      "type": "질소가스",
+      "unit": "bar",
+      "value": 7.2,
+      "min": 6.0,
+      "max": 8.0,
+      "dev_pct": 2.9,
+      "status": "정상",
+      "severity": 0,
+      "reasons": []
+    },
+    {
+      "utility": "UPW-01",
+      "type": "초순수",
+      "unit": "MΩ·cm",
+      "value": 17.8,
+      "min": 17.0,
+      "max": null,
+      "dev_pct": 2.2,
+      "status": "정상",
+      "severity": 0,
+      "reasons": []
+    }
+  ],
+  "summary_ko": "OO FAB-3 유틸리티 유틸리티 이상탐지: 5개 중 이상 2건(최우선: CHW-02 긴급)."
+}

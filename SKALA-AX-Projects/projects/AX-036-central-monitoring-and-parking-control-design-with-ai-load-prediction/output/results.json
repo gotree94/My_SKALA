@@ -1,0 +1,130 @@
+{
+  "facility": "OO 복합쇼핑몰 중앙감시·주차관제",
+  "parking_capacity": 500.0,
+  "timeslot_count": 8,
+  "peak_time": "18:00",
+  "peak_occupancy": 473.3,
+  "peak_power_kw": 386.7,
+  "slots": [
+    {
+      "time": "08:00",
+      "occupancy": 120.0,
+      "predicted_occupancy": 120.0,
+      "occupancy_ratio": 0.24,
+      "power_kw": 210.0,
+      "predicted_power_kw": 210.0,
+      "congestion": "원활",
+      "monitors": 1,
+      "guides": 0,
+      "actions": [
+        "상시 중앙감시 유지"
+      ]
+    },
+    {
+      "time": "10:00",
+      "occupancy": 240.0,
+      "predicted_occupancy": 180.0,
+      "occupancy_ratio": 0.36,
+      "power_kw": 260.0,
+      "predicted_power_kw": 235.0,
+      "congestion": "원활",
+      "monitors": 1,
+      "guides": 0,
+      "actions": [
+        "상시 중앙감시 유지"
+      ]
+    },
+    {
+      "time": "12:00",
+      "occupancy": 420.0,
+      "predicted_occupancy": 260.0,
+      "occupancy_ratio": 0.52,
+      "power_kw": 340.0,
+      "predicted_power_kw": 270.0,
+      "congestion": "원활",
+      "monitors": 1,
+      "guides": 0,
+      "actions": [
+        "상시 중앙감시 유지"
+      ]
+    },
+    {
+      "time": "14:00",
+      "occupancy": 470.0,
+      "predicted_occupancy": 376.7,
+      "occupancy_ratio": 0.753,
+      "power_kw": 380.0,
+      "predicted_power_kw": 326.7,
+      "congestion": "주의",
+      "monitors": 1,
+      "guides": 1,
+      "actions": [
+        "주차 유도 및 빈자리 안내"
+      ]
+    },
+    {
+      "time": "16:00",
+      "occupancy": 460.0,
+      "predicted_occupancy": 450.0,
+      "occupancy_ratio": 0.9,
+      "power_kw": 370.0,
+      "predicted_power_kw": 363.3,
+      "congestion": "혼잡",
+      "monitors": 2,
+      "guides": 2,
+      "actions": [
+        "진입 유도요원 배치",
+        "만차 안내/대기차량 분산",
+        "주차유도등·전광판 갱신",
+        "설비 부하 피크 대응(냉방/충전 출력 조정)"
+      ]
+    },
+    {
+      "time": "18:00",
+      "occupancy": 490.0,
+      "predicted_occupancy": 473.3,
+      "occupancy_ratio": 0.947,
+      "power_kw": 410.0,
+      "predicted_power_kw": 386.7,
+      "congestion": "혼잡",
+      "monitors": 2,
+      "guides": 2,
+      "actions": [
+        "진입 유도요원 배치",
+        "만차 안내/대기차량 분산",
+        "주차유도등·전광판 갱신",
+        "설비 부하 피크 대응(냉방/충전 출력 조정)"
+      ]
+    },
+    {
+      "time": "20:00",
+      "occupancy": 310.0,
+      "predicted_occupancy": 420.0,
+      "occupancy_ratio": 0.84,
+      "power_kw": 300.0,
+      "predicted_power_kw": 360.0,
+      "congestion": "주의",
+      "monitors": 1,
+      "guides": 1,
+      "actions": [
+        "주차 유도 및 빈자리 안내",
+        "설비 부하 피크 대응(냉방/충전 출력 조정)"
+      ]
+    },
+    {
+      "time": "22:00",
+      "occupancy": 150.0,
+      "predicted_occupancy": 316.7,
+      "occupancy_ratio": 0.633,
+      "power_kw": 220.0,
+      "predicted_power_kw": 310.0,
+      "congestion": "원활",
+      "monitors": 1,
+      "guides": 0,
+      "actions": [
+        "상시 중앙감시 유지"
+      ]
+    }
+  ],
+  "summary_ko": "OO 복합쇼핑몰 중앙감시·주차관제 중앙감시·주차관제: 예측 피크 18:00(473.3/500.0, 혼잡), 전력 피크 386.7kW. 피크시 감시 2명/유도 2명 배치 권고."
+}

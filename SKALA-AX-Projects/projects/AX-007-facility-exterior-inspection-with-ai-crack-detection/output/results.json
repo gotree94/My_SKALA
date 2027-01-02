@@ -1,0 +1,29 @@
+{
+  "facility": "○○ 옹벽 외관점검",
+  "count": 2,
+  "results": [
+    {
+      "image": "sample_wall_1.png",
+      "component": "옹벽-A구간",
+      "crack_pixels": 868,
+      "crack_ratio_pct": 1.233,
+      "est_length_px": 868.0,
+      "est_max_width_px": 4.47,
+      "severity": "C(주의)",
+      "recommendation": "원인 조사 및 보수계획 수립(주입/표면보수)",
+      "overlay": "overlay_sample_wall_1.png"
+    },
+    {
+      "image": "sample_wall_2.png",
+      "component": "옹벽-B구간",
+      "crack_pixels": 868,
+      "crack_ratio_pct": 1.233,
+      "est_length_px": 868.0,
+      "est_max_width_px": 4.47,
+      "severity": "C(주의)",
+      "recommendation": "원인 조사 및 보수계획 수립(주입/표면보수)",
+      "overlay": "overlay_sample_wall_2.png"
+    }
+  ],
+  "summary_ko": "2개 이미지에서 균열 후보를 탐지했습니다. 주의/심각 등급은 ['옹벽-A구간', '옹벽-B구간'] 입니다."
+}

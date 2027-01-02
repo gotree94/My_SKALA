@@ -1,0 +1,94 @@
+{
+  "site": "OO 제조공장 사업장 안전점검",
+  "date": "2027-01-02",
+  "inspector": "안전관리자",
+  "area_count": 3,
+  "finding_count": 6,
+  "overall_rate": 78.4,
+  "areas": [
+    {
+      "area_id": "A-02",
+      "area": "고소작업 구역",
+      "checked_items": 8,
+      "score": 9,
+      "max_score": 17,
+      "compliance_rate": 52.9,
+      "grade": "불량",
+      "verdict": "시정 필요",
+      "findings": [
+        {
+          "key": "vest",
+          "label": "안전조끼/형광복 착용",
+          "weight": 2,
+          "result": "부적합",
+          "action": "형광 안전조끼 지급·착용 확인",
+          "deadline": "3일 이내"
+        },
+        {
+          "key": "guardrail",
+          "label": "안전난간/추락방호",
+          "weight": 3,
+          "result": "부적합",
+          "action": "난간·발끝막이판 설치, 추락방호망 보강",
+          "deadline": "즉시"
+        },
+        {
+          "key": "extinguisher",
+          "label": "소화기/화재설비 비치",
+          "weight": 2,
+          "result": "부적합",
+          "action": "소화기 점검·보충 및 유효기간 확인",
+          "deadline": "3일 이내"
+        },
+        {
+          "key": "ppe_gloves",
+          "label": "보호장갑/보호구 착용",
+          "weight": 1,
+          "result": "부적합",
+          "action": "작업별 보호구 착용 지도",
+          "deadline": "3일 이내"
+        }
+      ]
+    },
+    {
+      "area_id": "A-03",
+      "area": "창고/하역장",
+      "checked_items": 8,
+      "score": 14,
+      "max_score": 17,
+      "compliance_rate": 82.4,
+      "grade": "보통",
+      "verdict": "조건부 적합",
+      "findings": [
+        {
+          "key": "housekeeping",
+          "label": "정리정돈/통로 확보",
+          "weight": 2,
+          "result": "부적합",
+          "action": "자재 적치 정리 및 대피통로 확보",
+          "deadline": "3일 이내"
+        },
+        {
+          "key": "signage",
+          "label": "안전표지/경고 signage",
+          "weight": 1,
+          "result": "부적합",
+          "action": "안전표지 부착 및 노후 표지 교체",
+          "deadline": "3일 이내"
+        }
+      ]
+    },
+    {
+      "area_id": "A-01",
+      "area": "조립라인",
+      "checked_items": 8,
+      "score": 17,
+      "max_score": 17,
+      "compliance_rate": 100.0,
+      "grade": "우수",
+      "verdict": "적합",
+      "findings": []
+    }
+  ],
+  "summary_ko": "OO 제조공장 사업장 안전점검 안전점검: 3개 구역 적합률 78.4%, 부적합 6건. 최저 구역: 고소작업 구역(52.9%, 시정 필요)."
+}

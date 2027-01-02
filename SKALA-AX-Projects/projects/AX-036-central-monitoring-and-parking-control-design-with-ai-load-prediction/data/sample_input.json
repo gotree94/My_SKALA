@@ -1,0 +1,14 @@
+﻿{
+  "facility": "OO 복합쇼핑몰 중앙감시·주차관제",
+  "parking_capacity": 500,
+  "timeslots": [
+    {"time":"08:00","occupancy":120,"power_kw":210},
+    {"time":"10:00","occupancy":240,"power_kw":260},
+    {"time":"12:00","occupancy":420,"power_kw":340},
+    {"time":"14:00","occupancy":470,"power_kw":380},
+    {"time":"16:00","occupancy":460,"power_kw":370},
+    {"time":"18:00","occupancy":490,"power_kw":410},
+    {"time":"20:00","occupancy":310,"power_kw":300},
+    {"time":"22:00","occupancy":150,"power_kw":220}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "site": "펌프실 A",
+  "budget": 120,
+  "zones": [
+    {"name": "펌프-1 구역", "area_m2": 20, "criticality": "high", "targets": ["진동", "과열", "누설"]},
+    {"name": "전기반", "area_m2": 12, "criticality": "mid", "targets": ["과열", "전류이상"]},
+    {"name": "배관 라인", "area_m2": 30, "criticality": "mid", "targets": ["누설", "압력", "가스누설"]}
+  ]
+}

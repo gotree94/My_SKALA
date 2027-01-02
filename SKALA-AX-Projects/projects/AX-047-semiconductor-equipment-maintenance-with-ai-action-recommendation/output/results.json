@@ -1,0 +1,54 @@
+{
+  "fab": "OO FAB-3 식각/증착 라인",
+  "equipment_count": 3,
+  "high_risk_count": 2,
+  "items": [
+    {
+      "equipment": "ETCH-A",
+      "type": "Dry Etcher",
+      "vibration_mm_s": 1.8,
+      "bearing_temp_c": 55.0,
+      "alarms": 0,
+      "utilization_pct": 30.0,
+      "health_score": 100.0,
+      "risk_level": "낮음",
+      "flags": [],
+      "action": "정상 가동, 정기 점검 유지"
+    },
+    {
+      "equipment": "CVD-B",
+      "type": "LPCVD",
+      "vibration_mm_s": 3.6,
+      "bearing_temp_c": 74.0,
+      "alarms": 3,
+      "utilization_pct": 92.0,
+      "health_score": 53.0,
+      "risk_level": "높음",
+      "flags": [
+        "진동 상승",
+        "베어링 온도 상승",
+        "알람 증가",
+        "정기보전 근접"
+      ],
+      "action": "예방보전(PM) 조기 실시, 진동·베어링 정밀진단"
+    },
+    {
+      "equipment": "CMP-C",
+      "type": "CMP",
+      "vibration_mm_s": 5.8,
+      "bearing_temp_c": 86.0,
+      "alarms": 6,
+      "utilization_pct": 115.0,
+      "health_score": 0.0,
+      "risk_level": "긴급",
+      "flags": [
+        "진동 과다",
+        "베어링 온도 과다",
+        "알람 다발",
+        "정기보전 초과"
+      ],
+      "action": "즉시 가동중단 및 부품 교체 점검"
+    }
+  ],
+  "summary_ko": "OO FAB-3 식각/증착 라인 설비보전: 3대 중 고위험(높음/긴급) 2대. CVD-B=높음(53.0점); CMP-C=긴급(0.0점)"
+}

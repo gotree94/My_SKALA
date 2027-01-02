@@ -1,0 +1,153 @@
+{
+  "site": "본사 코어망",
+  "period": "2027-01-01 00:00~06:00",
+  "total_logs": 11,
+  "status": "CRITICAL",
+  "event_type_counts": {
+    "인증실패": 3,
+    "링크다운": 2,
+    "링크업": 1,
+    "재부팅": 2,
+    "과열": 1,
+    "CPU높음": 1,
+    "패킷드롭": 1
+  },
+  "category_counts": {
+    "보안": 3,
+    "링크": 3,
+    "시스템": 3,
+    "성능": 2
+  },
+  "findings": [
+    {
+      "device": "BR-RT2",
+      "issue": "반복 재부팅",
+      "severity": "CRITICAL",
+      "count": 2,
+      "action": "전원/팬/발열 점검, 크래시 덤프 분석"
+    },
+    {
+      "device": "EDGE-R1",
+      "issue": "반복 인증 실패",
+      "severity": "HIGH",
+      "count": 3,
+      "action": "계정 잠금/접속원 IP 확인, 비밀번호 정책·MFA 점검"
+    },
+    {
+      "device": "CORE-SW1",
+      "issue": "링크 플랩/불안정",
+      "severity": "HIGH",
+      "count": 2,
+      "action": "케이블/포트/SFP 점검, 상대 장비 상태 확인"
+    },
+    {
+      "device": "BR-RT2",
+      "issue": "과열 경고",
+      "severity": "HIGH",
+      "count": 1,
+      "action": "냉각/흡기 먼지/팬 상태 점검, 실내 온도 확인"
+    }
+  ],
+  "events": [
+    {
+      "ts": "00:01:02",
+      "device": "EDGE-R1",
+      "severity_source": "WARN",
+      "message": "authentication failure for admin from 10.0.1.55",
+      "category": "보안",
+      "event_type": "인증실패",
+      "severity": "HIGH"
+    },
+    {
+      "ts": "00:01:20",
+      "device": "EDGE-R1",
+      "severity_source": "WARN",
+      "message": "login failed user=admin src=10.0.1.55",
+      "category": "보안",
+      "event_type": "인증실패",
+      "severity": "HIGH"
+    },
+    {
+      "ts": "00:01:45",
+      "device": "EDGE-R1",
+      "severity_source": "WARN",
+      "message": "invalid password for admin from 10.0.1.55",
+      "category": "보안",
+      "event_type": "인증실패",
+      "severity": "HIGH"
+    },
+    {
+      "ts": "00:05:10",
+      "device": "CORE-SW1",
+      "severity_source": "ERR",
+      "message": "interface Gi1/0/1 link down",
+      "category": "링크",
+      "event_type": "링크다운",
+      "severity": "HIGH"
+    },
+    {
+      "ts": "00:05:12",
+      "device": "CORE-SW1",
+      "severity_source": "INFO",
+      "message": "interface Gi1/0/1 link up",
+      "category": "링크",
+      "event_type": "링크업",
+      "severity": "INFO"
+    },
+    {
+      "ts": "00:07:44",
+      "device": "CORE-SW1",
+      "severity_source": "ERR",
+      "message": "interface Gi1/0/1 link down",
+      "category": "링크",
+      "event_type": "링크다운",
+      "severity": "HIGH"
+    },
+    {
+      "ts": "01:10:00",
+      "device": "BR-RT2",
+      "severity_source": "CRIT",
+      "message": "system reboot unexpected cold start",
+      "category": "시스템",
+      "event_type": "재부팅",
+      "severity": "HIGH"
+    },
+    {
+      "ts": "02:15:00",
+      "device": "BR-RT2",
+      "severity_source": "CRIT",
+      "message": "system reload due to watchdog",
+      "category": "시스템",
+      "event_type": "재부팅",
+      "severity": "HIGH"
+    },
+    {
+      "ts": "03:20:11",
+      "device": "BR-RT2",
+      "severity_source": "WARN",
+      "message": "temperature high sensor=cpu value=88C",
+      "category": "시스템",
+      "event_type": "과열",
+      "severity": "HIGH"
+    },
+    {
+      "ts": "04:00:00",
+      "device": "CORE-SW1",
+      "severity_source": "WARN",
+      "message": "cpu utilization high 95%",
+      "category": "성능",
+      "event_type": "CPU높음",
+      "severity": "MEDIUM"
+    },
+    {
+      "ts": "04:10:00",
+      "device": "CORE-SW1",
+      "severity_source": "WARN",
+      "message": "crc error observed on Gi1/0/2 packet drop",
+      "category": "성능",
+      "event_type": "패킷드롭",
+      "severity": "MEDIUM"
+    }
+  ],
+  "summary_ko": "총 11건 로그 분석: 상태 CRITICAL, 주요 이슈 4건. 최우선: BR-RT2 - 반복 재부팅."
+}

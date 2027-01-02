@@ -1,0 +1,9 @@
+﻿{
+  "plant": "OO 정유공장 유틸리티 밸브 진단",
+  "valves": [
+    {"id":"V-01","tag":"XV-101","type":"글러브","command_pct":50,"actual_pct":50.2,"response_s":3.2,"torque_nm":45,"torque_max_nm":100,"cycles":20000,"hysteresis_pct":0.4,"seat_leak_pct":0},
+    {"id":"V-02","tag":"FV-204","type":"버터플라이","command_pct":70,"actual_pct":63,"response_s":9.5,"torque_nm":92,"torque_max_nm":100,"cycles":130000,"hysteresis_pct":4.2,"seat_leak_pct":2.5},
+    {"id":"V-03","tag":"PV-310","type":"볼","command_pct":30,"actual_pct":28.5,"response_s":5.8,"torque_nm":50,"torque_max_nm":100,"cycles":60000,"hysteresis_pct":1.2,"seat_leak_pct":0.5},
+    {"id":"V-04","tag":"HV-402","type":"게이트","command_pct":100,"actual_pct":100,"response_s":4.0,"torque_nm":60,"torque_max_nm":100,"cycles":40000,"hysteresis_pct":0.8,"seat_leak_pct":0}
+  ]
+}

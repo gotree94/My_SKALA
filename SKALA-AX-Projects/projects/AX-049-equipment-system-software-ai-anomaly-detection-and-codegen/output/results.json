@@ -1,0 +1,28 @@
+{
+  "equipment": "OO 식각장비 제어 SW",
+  "event_count": 6,
+  "anomaly_count": 2,
+  "anomalies": [
+    {
+      "timestamp": "08:00:06",
+      "step": "ETCH_START",
+      "code": "E_TIMEOUT",
+      "response_ms": 820.0,
+      "reasons": [
+        "에러코드 E_TIMEOUT",
+        "응답지연 820.0ms > 500.0ms"
+      ]
+    },
+    {
+      "timestamp": "08:00:12",
+      "step": "RF_ON",
+      "code": "E_INTERLOCK",
+      "response_ms": 210.0,
+      "reasons": [
+        "에러코드 E_INTERLOCK"
+      ]
+    }
+  ],
+  "handler_code": "from __future__ import annotations\n\nRETRY_LIMIT = 3\nWATCH_CODES = ['E_INTERLOCK', 'E_TIMEOUT']\n\ndef handle_event(event: dict) -> str:\n    code = event.get('code', 'OK')\n    rt = float(event.get('response_ms', 0))\n    if code in WATCH_CODES:\n        return 'RESET_AND_RETRY' if event.get('retry', 0) < RETRY_LIMIT else 'ALARM_AND_HALT'\n    if rt > 500:\n        return 'WARN_TIMEOUT'\n    return 'CONTINUE'\n",
+  "summary_ko": "OO 식각장비 제어 SW 제어SW 로그: 6건 중 이상 2건 탐지, 복구 핸들러 코드 생성 완료."
+}

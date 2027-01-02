@@ -1,0 +1,14 @@
+{
+  "project": "픽앤플레이스 Z축 리프트",
+  "requirements": {
+    "motion": "linear",
+    "load": "mid",
+    "precision": "high",
+    "speed": "mid",
+    "cost": "mid",
+    "stroke_mm": 200,
+    "speed_mm_s": 250,
+    "accel_mm_s2": 1000,
+    "load_kg": 15
+  }
+}

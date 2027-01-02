@@ -1,0 +1,146 @@
+{
+  "site": "OO 화학공장 2공장 CCTV 점검",
+  "date": "2027-01-02",
+  "frame_count": 4,
+  "alert_frame_count": 3,
+  "urgent_count": 2,
+  "frames": [
+    {
+      "id": "CAM-01",
+      "name": "정상 작업",
+      "image_raw": "CAM-01_raw.png",
+      "image_annotated": "CAM-01_annotated.png",
+      "person_count": 2,
+      "helmet_violations": 0,
+      "intrusion": false,
+      "smoke_detected": false,
+      "fire_detected": false,
+      "risk_level": "정상",
+      "alerts": [
+        "이상 없음"
+      ],
+      "persons": [
+        {
+          "bbox": [
+            112,
+            220,
+            174,
+            275
+          ],
+          "helmet": true,
+          "intrusion": false
+        },
+        {
+          "bbox": [
+            212,
+            230,
+            274,
+            285
+          ],
+          "helmet": true,
+          "intrusion": false
+        }
+      ],
+      "metrics": {
+        "fire_pixels": 48,
+        "smoke_pixels": 0
+      }
+    },
+    {
+      "id": "CAM-02",
+      "name": "헬멧 미착용",
+      "image_raw": "CAM-02_raw.png",
+      "image_annotated": "CAM-02_annotated.png",
+      "person_count": 1,
+      "helmet_violations": 1,
+      "intrusion": false,
+      "smoke_detected": false,
+      "fire_detected": false,
+      "risk_level": "경고",
+      "alerts": [
+        "PPE 위반: 헬멧 미착용 1명"
+      ],
+      "persons": [
+        {
+          "bbox": [
+            142,
+            220,
+            204,
+            275
+          ],
+          "helmet": false,
+          "intrusion": false
+        }
+      ],
+      "metrics": {
+        "fire_pixels": 48,
+        "smoke_pixels": 0
+      }
+    },
+    {
+      "id": "CAM-03",
+      "name": "제한구역 침입 + 헬멧 미착용",
+      "image_raw": "CAM-03_raw.png",
+      "image_annotated": "CAM-03_annotated.png",
+      "person_count": 1,
+      "helmet_violations": 1,
+      "intrusion": true,
+      "smoke_detected": false,
+      "fire_detected": false,
+      "risk_level": "긴급",
+      "alerts": [
+        "PPE 위반: 헬멧 미착용 1명",
+        "제한구역 침입 감지"
+      ],
+      "persons": [
+        {
+          "bbox": [
+            462,
+            220,
+            524,
+            275
+          ],
+          "helmet": false,
+          "intrusion": true
+        }
+      ],
+      "metrics": {
+        "fire_pixels": 48,
+        "smoke_pixels": 0
+      }
+    },
+    {
+      "id": "CAM-04",
+      "name": "화재 징후",
+      "image_raw": "CAM-04_raw.png",
+      "image_annotated": "CAM-04_annotated.png",
+      "person_count": 1,
+      "helmet_violations": 0,
+      "intrusion": false,
+      "smoke_detected": true,
+      "fire_detected": true,
+      "risk_level": "긴급",
+      "alerts": [
+        "화재 징후 감지(고온/화염 색상)",
+        "연기 징후 감지"
+      ],
+      "persons": [
+        {
+          "bbox": [
+            112,
+            220,
+            174,
+            275
+          ],
+          "helmet": true,
+          "intrusion": false
+        }
+      ],
+      "metrics": {
+        "fire_pixels": 2098,
+        "smoke_pixels": 4479
+      }
+    }
+  ],
+  "summary_ko": "OO 화학공장 2공장 CCTV 점검 점검: 프레임 4건 중 이상 3건(긴급 2건)."
+}

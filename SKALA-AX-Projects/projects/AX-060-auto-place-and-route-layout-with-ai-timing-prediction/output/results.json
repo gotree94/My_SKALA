@@ -1,0 +1,80 @@
+{
+  "block": "OO SoC ALU 데이터패스",
+  "clock_ns": 0.3,
+  "path_count": 3,
+  "violation_count": 2,
+  "critical_path": "P3",
+  "worst_slack_ns": -0.068,
+  "paths": [
+    {
+      "path": "P3",
+      "launch": "FF_E",
+      "capture": "FF_F",
+      "data_path_ns": 0.368,
+      "clock_ns": 0.3,
+      "slack_ns": -0.068,
+      "met": false,
+      "details": [
+        {
+          "cell": "MUX",
+          "len_um": 600.0,
+          "fanout": 8,
+          "delay_ns": 0.2778
+        }
+      ]
+    },
+    {
+      "path": "P2",
+      "launch": "FF_C",
+      "capture": "FF_D",
+      "data_path_ns": 0.327,
+      "clock_ns": 0.3,
+      "slack_ns": -0.027,
+      "met": false,
+      "details": [
+        {
+          "cell": "INV",
+          "len_um": 15.0,
+          "fanout": 1,
+          "delay_ns": 0.0602
+        },
+        {
+          "cell": "AOI",
+          "len_um": 20.0,
+          "fanout": 2,
+          "delay_ns": 0.0951
+        },
+        {
+          "cell": "BUF",
+          "len_um": 25.0,
+          "fanout": 4,
+          "delay_ns": 0.0821
+        }
+      ]
+    },
+    {
+      "path": "P1",
+      "launch": "FF_A",
+      "capture": "FF_B",
+      "data_path_ns": 0.288,
+      "clock_ns": 0.3,
+      "slack_ns": 0.012,
+      "met": true,
+      "details": [
+        {
+          "cell": "NAND2",
+          "len_um": 30.0,
+          "fanout": 2,
+          "delay_ns": 0.085
+        },
+        {
+          "cell": "NOR2",
+          "len_um": 45.0,
+          "fanout": 3,
+          "delay_ns": 0.1127
+        }
+      ]
+    }
+  ],
+  "summary_ko": "OO SoC ALU 데이터패스 타이밍예측(클럭 0.3ns): 3경로 중 위반 2건, 최악 슬랙 -0.068ns(경로 P3)."
+}

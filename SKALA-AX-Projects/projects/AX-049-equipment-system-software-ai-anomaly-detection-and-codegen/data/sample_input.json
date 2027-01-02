@@ -1,0 +1,12 @@
+﻿{
+  "equipment": "OO 식각장비 제어 SW",
+  "timeout_limit_ms": 500,
+  "events": [
+    {"ts":"08:00:01","step":"LOAD","code":"OK","response_ms":120},
+    {"ts":"08:00:03","step":"ALIGN","code":"OK","response_ms":150},
+    {"ts":"08:00:06","step":"ETCH_START","code":"E_TIMEOUT","response_ms":820},
+    {"ts":"08:00:09","step":"GAS_FLOW","code":"OK","response_ms":130},
+    {"ts":"08:00:12","step":"RF_ON","code":"E_INTERLOCK","response_ms":210},
+    {"ts":"08:00:15","step":"ETCH_END","code":"OK","response_ms":110}
+  ]
+}

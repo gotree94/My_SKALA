@@ -1,0 +1,92 @@
+{
+  "plant": "OO 정유공장 유틸리티 밸브 진단",
+  "count": 4,
+  "high_risk_count": 1,
+  "valves": [
+    {
+      "id": "V-02",
+      "tag": "FV-204",
+      "type": "버터플라이",
+      "command_pct": 70.0,
+      "actual_pct": 63.0,
+      "error_pct": -7.0,
+      "calib_offset_pct": 7.0,
+      "response_s": 9.5,
+      "torque_ratio": 0.92,
+      "risk_score": 100.0,
+      "risk_level": "고위험",
+      "reasons": [
+        "개도 오차 큼(-7.0%)",
+        "응답 지연(9.5s)",
+        "토크 상한 근접(92%)",
+        "히스테리시스/백래시(4.2%)",
+        "시트 누설(2.5%)",
+        "누적 사이클 과다(130000)"
+      ],
+      "actions": [
+        "정비/교체 계획 수립 및 공정 전환 대기",
+        "제로/스팬 교정(보정량 +7.00%)",
+        "스템/패킹 마모·스틱션 점검 및 윤활",
+        "시트/디스크 밀봉면 점검·교체"
+      ],
+      "rank": 1
+    },
+    {
+      "id": "V-03",
+      "tag": "PV-310",
+      "type": "볼",
+      "command_pct": 30.0,
+      "actual_pct": 28.5,
+      "error_pct": -1.5,
+      "calib_offset_pct": 1.5,
+      "response_s": 5.8,
+      "torque_ratio": 0.5,
+      "risk_score": 10.0,
+      "risk_level": "정상",
+      "reasons": [
+        "응답 다소 지연(5.8s)"
+      ],
+      "actions": [
+        "정상 운전"
+      ],
+      "rank": 2
+    },
+    {
+      "id": "V-01",
+      "tag": "XV-101",
+      "type": "글러브",
+      "command_pct": 50.0,
+      "actual_pct": 50.2,
+      "error_pct": 0.2,
+      "calib_offset_pct": -0.2,
+      "response_s": 3.2,
+      "torque_ratio": 0.45,
+      "risk_score": 0.0,
+      "risk_level": "정상",
+      "reasons": [],
+      "actions": [
+        "정상 운전"
+      ],
+      "rank": 3
+    },
+    {
+      "id": "V-04",
+      "tag": "HV-402",
+      "type": "게이트",
+      "command_pct": 100.0,
+      "actual_pct": 100.0,
+      "error_pct": 0.0,
+      "calib_offset_pct": -0.0,
+      "response_s": 4.0,
+      "torque_ratio": 0.6,
+      "risk_score": 0.0,
+      "risk_level": "정상",
+      "reasons": [],
+      "actions": [
+        "정상 운전"
+      ],
+      "rank": 4
+    }
+  ],
+  "summary_ko": "OO 정유공장 유틸리티 밸브 진단 밸브 캘리브레이션: 4대 중 고위험 1대. 최우선: FV-204(고위험, 100.0점, 오차 -7.0%, 보정 +7.0%)."
+}

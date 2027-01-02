@@ -1,0 +1,11 @@
+﻿{
+  "tool": "CTC-CLUSTER-01",
+  "strategy": "EDD",
+  "start_hour": 0,
+  "lots": [
+    {"id":"LOT-A","recipe":"ETCH-10","priority":3,"proc_hours":4,"due_hour":12},
+    {"id":"LOT-B","recipe":"DEP-20","priority":1,"proc_hours":3,"due_hour":6},
+    {"id":"LOT-C","recipe":"ETCH-10","priority":5,"proc_hours":5,"due_hour":20},
+    {"id":"LOT-D","recipe":"CLEAN","priority":2,"proc_hours":2,"due_hour":8}
+  ]
+}

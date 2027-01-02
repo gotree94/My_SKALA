@@ -1,0 +1,11 @@
+﻿{
+  "project": "OO 근린생활시설 신축",
+  "contingency_rate": 0.05,
+  "items": [
+    {"code":"C-01","name":"레미콘","spec":"25MPa","unit_basis":"volume","length_m":12,"width_m":8,"thickness_m":0.25,"count":3,"waste_rate":0.05,"unit_price_krw":78000},
+    {"code":"R-01","name":"철근","spec":"D16","unit_basis":"length","length_m":6,"count":800,"waste_rate":0.08,"unit_price_krw":9500},
+    {"code":"F-01","name":"거푸집 합판","spec":"18mm","unit_basis":"area","length_m":2.4,"width_m":1.2,"count":120,"waste_rate":0.1,"unit_price_krw":18000},
+    {"code":"W-01","name":"단열재","spec":"EPS 50mm","unit_basis":"area","length_m":12,"width_m":3,"count":2,"waste_rate":0.07,"unit_price_krw":12000},
+    {"code":"E-01","name":"전선관","spec":"PVC 20mm","unit_basis":"length","length_m":100,"count":15,"waste_rate":0.05,"unit_price_krw":2200}
+  ]
+}

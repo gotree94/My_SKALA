@@ -1,0 +1,11 @@
+{
+  "project": "고정밀 이송 축 설계",
+  "requirements": {
+    "motion": "linear",
+    "load": "high",
+    "precision": "high",
+    "speed": "mid",
+    "cost": "mid",
+    "space": "normal"
+  }
+}

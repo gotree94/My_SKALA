@@ -1,0 +1,18 @@
+<!doctype html><html lang=ko><head><meta charset=utf-8><title>AX-049 제어SW 이상탐지</title>
+<style>body{font-family:'Malgun Gothic',sans-serif;margin:24px}table{border-collapse:collapse;width:100%}th,td{border:1px solid #d9e2ec;padding:6px}th{background:#f0f4f8}pre{background:#f4f6f8;padding:12px}</style></head>
+<body><h1>AX-049 · 장비제어 SW 이상탐지·코드생성</h1><p>OO 식각장비 제어 SW 제어SW 로그: 6건 중 이상 2건 탐지, 복구 핸들러 코드 생성 완료.</p>
+<table><thead><tr><th>시각</th><th>단계</th><th>코드</th><th>응답</th><th>사유</th></tr></thead><tbody><tr><td>08:00:06</td><td>ETCH_START</td><td>E_TIMEOUT</td><td>820.0ms</td><td>에러코드 E_TIMEOUT, 응답지연 820.0ms > 500.0ms</td></tr><tr><td>08:00:12</td><td>RF_ON</td><td>E_INTERLOCK</td><td>210.0ms</td><td>에러코드 E_INTERLOCK</td></tr></tbody></table>
+<h2>생성된 복구 핸들러</h2><pre>from __future__ import annotations
+
+RETRY_LIMIT = 3
+WATCH_CODES = ['E_INTERLOCK', 'E_TIMEOUT']
+
+def handle_event(event: dict) -> str:
+    code = event.get('code', 'OK')
+    rt = float(event.get('response_ms', 0))
+    if code in WATCH_CODES:
+        return 'RESET_AND_RETRY' if event.get('retry', 0) < RETRY_LIMIT else 'ALARM_AND_HALT'
+    if rt > 500:
+        return 'WARN_TIMEOUT'
+    return 'CONTINUE'
+</pre></body></html>

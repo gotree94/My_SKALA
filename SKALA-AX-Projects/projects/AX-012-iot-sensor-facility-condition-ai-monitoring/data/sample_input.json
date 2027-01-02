@@ -1,0 +1,11 @@
+{
+  "facility":"○○교량","date":"2027-01-01",
+  "sensors":[
+    {"name":"P2 변위계","unit":"mm","warn":8,"limit":10,"max_delta":3,"trend_limit":0.5,
+     "readings":[{"ts":"00:00","value":2.1},{"ts":"01:00","value":2.4},{"ts":"02:00","value":2.8},{"ts":"03:00","value":3.5},{"ts":"04:00","value":4.2}]},
+    {"name":"G1 가속도","unit":"gal","warn":35,"limit":50,"max_delta":20,"trend_limit":2,
+     "readings":[{"ts":"00:00","value":5},{"ts":"01:00","value":6},{"ts":"02:00","value":45},{"ts":"03:00","value":7},{"ts":"04:00","value":6}]},
+    {"name":"S1 균열폭","unit":"mm","warn":0.3,"limit":0.5,"max_delta":0.1,"trend_limit":0.02,
+     "readings":[{"ts":"00:00","value":0.10},{"ts":"01:00","value":0.12},{"ts":"02:00","value":0.18},{"ts":"03:00","value":0.28},{"ts":"04:00","value":0.34}]}
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "line": "조립라인-A",
+  "takt_sec": 55.0,
+  "processes": [
+    {
+      "name": "용접",
+      "cycle_sec": 70,
+      "wait_sec": 40,
+      "downtime_min_per_shift": 25,
+      "wip": 30,
+      "utilization_vs_takt": 1.273,
+      "capacity_per_shift": 411,
+      "bottleneck_score": 73.8,
+      "reasons": [
+        "최대 사이클타임(병목 후보)",
+        "TAKT 초과(이론 용량 부족, util 1.27)",
+        "대기시간 큼",
+        "다운타임 큼",
+        "WIP 적체"
+      ],
+      "recommendation": "병렬설비/작업분할/자동화 검토",
+      "rank": 1
+    },
+    {
+      "name": "조립",
+      "cycle_sec": 52,
+      "wait_sec": 20,
+      "downtime_min_per_shift": 12,
+      "wip": 18,
+      "utilization_vs_takt": 0.945,
+      "capacity_per_shift": 553,
+      "bottleneck_score": 48.5,
+      "reasons": [
+        "안정"
+      ],
+      "recommendation": "표준작업/버퍼 조정",
+      "rank": 2
+    },
+    {
+      "name": "도장",
+      "cycle_sec": 50,
+      "wait_sec": 15,
+      "downtime_min_per_shift": 5,
+      "wip": 12,
+      "utilization_vs_takt": 0.909,
+      "capacity_per_shift": 576,
+      "bottleneck_score": 41.7,
+      "reasons": [
+        "안정"
+      ],
+      "recommendation": "표준작업/버퍼 조정",
+      "rank": 3
+    },
+    {
+      "name": "프레스",
+      "cycle_sec": 45,
+      "wait_sec": 10,
+      "downtime_min_per_shift": 10,
+      "wip": 8,
+      "utilization_vs_takt": 0.818,
+      "capacity_per_shift": 640,
+      "bottleneck_score": 37.5,
+      "reasons": [
+        "안정"
+      ],
+      "recommendation": "표준작업/버퍼 조정",
+      "rank": 4
+    },
+    {
+      "name": "검사",
+      "cycle_sec": 40,
+      "wait_sec": 5,
+      "downtime_min_per_shift": 8,
+      "wip": 6,
+      "utilization_vs_takt": 0.727,
+      "capacity_per_shift": 720,
+      "bottleneck_score": 31.6,
+      "reasons": [
+        "안정"
+      ],
+      "recommendation": "표준작업/버퍼 조정",
+      "rank": 5
+    }
+  ],
+  "bottleneck": "용접",
+  "summary_ko": "병목 공정은 '용접'(점수 73.8). 라인 TAKT 55.0s 대비 최대 사이클 70s."
+}

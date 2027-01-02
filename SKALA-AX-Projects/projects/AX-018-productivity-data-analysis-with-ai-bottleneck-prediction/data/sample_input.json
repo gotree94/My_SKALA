@@ -1,0 +1,11 @@
+{
+  "line": "조립라인-A",
+  "takt_sec": 55,
+  "processes": [
+    {"name": "프레스", "cycle_sec": 45, "wait_sec": 10, "downtime_min_per_shift": 10, "wip": 8},
+    {"name": "용접", "cycle_sec": 70, "wait_sec": 40, "downtime_min_per_shift": 25, "wip": 30},
+    {"name": "도장", "cycle_sec": 50, "wait_sec": 15, "downtime_min_per_shift": 5, "wip": 12},
+    {"name": "조립", "cycle_sec": 52, "wait_sec": 20, "downtime_min_per_shift": 12, "wip": 18},
+    {"name": "검사", "cycle_sec": 40, "wait_sec": 5, "downtime_min_per_shift": 8, "wip": 6}
+  ]
+}

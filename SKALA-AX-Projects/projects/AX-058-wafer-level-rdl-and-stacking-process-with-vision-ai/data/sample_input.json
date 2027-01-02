@@ -1,0 +1,13 @@
+﻿{
+  "lot": "LOT-RDL-2027-07",
+  "dx_limit_um": 2.0,
+  "dy_limit_um": 2.0,
+  "theta_limit_deg": 0.05,
+  "units": [
+    {"id":"U01","layer":"RDL1","dx_um":0.4,"dy_um":-0.3,"theta_deg":0.01,"bridge_count":0,"open_count":0,"void_count":0},
+    {"id":"U02","layer":"RDL1","dx_um":0.6,"dy_um":0.5,"theta_deg":0.02,"bridge_count":1,"open_count":0,"void_count":0},
+    {"id":"U03","layer":"STACK1","dx_um":3.2,"dy_um":-1.0,"theta_deg":0.03,"bridge_count":0,"open_count":0,"void_count":0},
+    {"id":"U04","layer":"STACK1","dx_um":0.3,"dy_um":0.2,"theta_deg":0.01,"bridge_count":0,"open_count":1,"void_count":1},
+    {"id":"U05","layer":"RDL2","dx_um":-0.5,"dy_um":0.4,"theta_deg":0.0,"bridge_count":0,"open_count":0,"void_count":0}
+  ]
+}

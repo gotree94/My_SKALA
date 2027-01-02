@@ -1,0 +1,164 @@
+{
+  "site": "OO 중공업 설비 정비",
+  "case_count": 5,
+  "task_count": 3,
+  "assessments": [
+    {
+      "task_id": "T-02",
+      "task": "탱크 내부 배관 청소 밀폐공간 진입",
+      "risk_level": "고위험",
+      "risk_score": 73.9,
+      "matched_cases": [
+        {
+          "case_id": "C-02",
+          "title": "밀폐공간 질식 사고",
+          "similarity": 0.731,
+          "severity": "심각",
+          "hazard": "질식",
+          "preventive_measures": [
+            "강제환기 및 가스측정",
+            "출입허가서",
+            "감시인 배치"
+          ]
+        },
+        {
+          "case_id": "C-01",
+          "title": "고소작업 추락 사고",
+          "similarity": 0,
+          "severity": "심각",
+          "hazard": "추락",
+          "preventive_measures": [
+            "전신형 안전대 착용",
+            "작업발판·난간 설치",
+            "작업계획서 작성"
+          ]
+        },
+        {
+          "case_id": "C-03",
+          "title": "용접 화재 사고",
+          "similarity": 0,
+          "severity": "높음",
+          "hazard": "화재",
+          "preventive_measures": [
+            "가연물 격리",
+            "불티방지포",
+            "화재감시자 배치"
+          ]
+        }
+      ],
+      "recommended_measures": [
+        "강제환기 및 가스측정",
+        "출입허가서",
+        "감시인 배치",
+        "전신형 안전대 착용",
+        "작업발판·난간 설치",
+        "작업계획서 작성"
+      ]
+    },
+    {
+      "task_id": "T-01",
+      "task": "비계 설치 후 외벽 고소작업 및 안전대 걸이",
+      "risk_level": "고위험",
+      "risk_score": 67.4,
+      "matched_cases": [
+        {
+          "case_id": "C-01",
+          "title": "고소작업 추락 사고",
+          "similarity": 0.623,
+          "severity": "심각",
+          "hazard": "추락",
+          "preventive_measures": [
+            "전신형 안전대 착용",
+            "작업발판·난간 설치",
+            "작업계획서 작성"
+          ]
+        },
+        {
+          "case_id": "C-02",
+          "title": "밀폐공간 질식 사고",
+          "similarity": 0,
+          "severity": "심각",
+          "hazard": "질식",
+          "preventive_measures": [
+            "강제환기 및 가스측정",
+            "출입허가서",
+            "감시인 배치"
+          ]
+        },
+        {
+          "case_id": "C-03",
+          "title": "용접 화재 사고",
+          "similarity": 0,
+          "severity": "높음",
+          "hazard": "화재",
+          "preventive_measures": [
+            "가연물 격리",
+            "불티방지포",
+            "화재감시자 배치"
+          ]
+        }
+      ],
+      "recommended_measures": [
+        "전신형 안전대 착용",
+        "작업발판·난간 설치",
+        "작업계획서 작성",
+        "강제환기 및 가스측정",
+        "출입허가서",
+        "감시인 배치"
+      ]
+    },
+    {
+      "task_id": "T-03",
+      "task": "창고 자재 정리정돈 및 통로 확보",
+      "risk_level": "중위험",
+      "risk_score": 54.9,
+      "matched_cases": [
+        {
+          "case_id": "C-05",
+          "title": "자재 낙하 맞음",
+          "similarity": 0.415,
+          "severity": "보통",
+          "hazard": "낙하물",
+          "preventive_measures": [
+            "적재 고정",
+            "낙하물방지망",
+            "하부 출입통제"
+          ]
+        },
+        {
+          "case_id": "C-01",
+          "title": "고소작업 추락 사고",
+          "similarity": 0,
+          "severity": "심각",
+          "hazard": "추락",
+          "preventive_measures": [
+            "전신형 안전대 착용",
+            "작업발판·난간 설치",
+            "작업계획서 작성"
+          ]
+        },
+        {
+          "case_id": "C-02",
+          "title": "밀폐공간 질식 사고",
+          "similarity": 0,
+          "severity": "심각",
+          "hazard": "질식",
+          "preventive_measures": [
+            "강제환기 및 가스측정",
+            "출입허가서",
+            "감시인 배치"
+          ]
+        }
+      ],
+      "recommended_measures": [
+        "적재 고정",
+        "낙하물방지망",
+        "하부 출입통제",
+        "전신형 안전대 착용",
+        "작업발판·난간 설치",
+        "작업계획서 작성"
+      ]
+    }
+  ],
+  "summary_ko": "OO 중공업 설비 정비 사례검색 위험성평가: 사례 5건, 작업 3건. 최고위험: 탱크 내부 배관 청소 밀폐공간 진입(고위험, 73.9점, 유사사례 C-02)."
+}

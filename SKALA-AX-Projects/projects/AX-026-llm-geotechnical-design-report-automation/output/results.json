@@ -1,0 +1,33 @@
+{
+  "project": "○○ 물류센터 신축",
+  "location": "부산시 강서구",
+  "foundation": {
+    "type": "isolated_footing",
+    "width_m": 2.0,
+    "length_m": 2.0,
+    "embedment_m": 1.5
+  },
+  "soil_type": "사질지반",
+  "n_design": 17.17,
+  "groundwater_m": 3.5,
+  "method": "Meyerhof(간이, 사질토)",
+  "qult_kpa": 561.5,
+  "qa_calc_kpa": 187.2,
+  "qa_bowles_kpa": 227.0,
+  "qa_recommend_kpa": 187.2,
+  "service_pressure_kpa": 180.0,
+  "predicted_settlement_mm": 12.63,
+  "settlement_limit_mm": 25.0,
+  "fs_required": 3.0,
+  "ok_bearing": true,
+  "ok_settlement": true,
+  "overall": "적정",
+  "actions": [
+    "지하수위 영향 있음: 굴착 중 배수/흙막이 및 양압력 검토"
+  ],
+  "phi_deg": 32.09,
+  "report": {
+    "title": "○○ 물류센터 신축 지반/기초 설계 예비 검토 보고서",
+    "narrative": "본 보고서는 ○○ 물류센터 신축 (부산시 강서구) 대상의 지반조건 및 기초 설계 적정성을 예비 검토한 결과이다.\n검토 대상 기초는 폭 2.0m, 길이 2.0m, 근입깊이 1.5m의 얕은기초이며, 작용 소요접지압은 180.0 kPa이다.\n\n2. 지반 조건\n- 대표 지반: 사질지반, 설계 N값(근입부~하부 영향구간 평균): 17.17\n- 지하수위: GL-3.5 m\n- 층 1: 매립토 (GL-0.0~1.5m, SPT-N=8)\n- 층 2: 실트질 모래 (GL-1.5~4.0m, SPT-N=15)\n- 층 3: 풍화토 (GL-4.0~8.0m, SPT-N=28)\n\n3. 검토 결과\n- 산정 방법: Meyerhof(간이, 사질토)\n- 추정 내부마찰각 φ = 32.09°\n- 극한지지력 qult = 561.5 kPa, 허용지지력(안전율 3.0) = 187.2 kPa\n- 경험식 허용지지력(Bowles) = 227.0 kPa\n- 권고 허용지지력 = 187.2 kPa (소요접지압 180.0 kPa → 만족)\n- 예측 침하량 = 12.63 mm (허용 25.0 mm → 만족)\n\n4. 종합 판정 및 권고\n- 종합 판정: 적정\n- 지하수위 영향 있음: 굴착 중 배수/흙막이 및 양압력 검토\n\n5. 한계\n- 본 결과는 예비 검토용 간이 계산이며, 상세 설계 시 지반조사 결과에 따른 정밀 지지력/침하 검토 및 구조기준을 확인해야 한다."
+  }
+}

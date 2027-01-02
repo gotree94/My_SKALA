@@ -1,0 +1,12 @@
+﻿{
+  "project": "OO 물류센터 신축공사",
+  "owner": "OO물류",
+  "contractor": "OO건설",
+  "period": "2027-01 ~ 2027-12",
+  "trades": ["excavation", "height", "hot_work", "lifting"],
+  "key_hazards": [
+    {"hazard": "굴착면 붕괴", "level": "높음", "measure": "흙막이 지보공 설치 및 일일 점검"},
+    {"hazard": "고소작업 추락", "level": "심각", "measure": "전신형 안전대 및 작업발판 설치"},
+    {"hazard": "용접 화재", "level": "높음", "measure": "화기작업허가 및 화재감시자 배치"}
+  ]
+}

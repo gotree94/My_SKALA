@@ -1,0 +1,100 @@
+{
+  "equipment": "포장라인-2 모터/펌프",
+  "inspection_date": "2027-01-01",
+  "sensors": [
+    {
+      "name": "모터온도",
+      "unit": "C",
+      "last": 58,
+      "min": 55,
+      "max": 58,
+      "avg": 56.167,
+      "std": 1.067,
+      "status": "정상",
+      "alerts": [
+        {
+          "type": "정상",
+          "severity": "정상",
+          "detail": "점검 범위 내"
+        }
+      ],
+      "action": "정기 점검 유지"
+    },
+    {
+      "name": "베어링진동",
+      "unit": "mm/s",
+      "last": 5.5,
+      "min": 1.1,
+      "max": 5.5,
+      "avg": 2.8,
+      "std": 1.798,
+      "status": "고장",
+      "alerts": [
+        {
+          "type": "상한이탈",
+          "severity": "경고",
+          "detail": "최대 5.5 > 상한 4.5"
+        },
+        {
+          "type": "노이즈/불안정",
+          "severity": "주의",
+          "detail": "표준편차 1.798 > 1.0"
+        },
+        {
+          "type": "급변",
+          "severity": "경고",
+          "detail": "변화량 1.4999999999999998 > 1.2"
+        },
+        {
+          "type": "드리프트",
+          "severity": "주의",
+          "detail": "기울기 0.880/step"
+        }
+      ],
+      "action": "즉시 센서 교체/격리 및 안전 인터락 확인"
+    },
+    {
+      "name": "압력센서",
+      "unit": "bar",
+      "last": 4.0,
+      "min": 4.0,
+      "max": 4.0,
+      "avg": 4.0,
+      "std": 0.0,
+      "status": "주의",
+      "alerts": [
+        {
+          "type": "고착",
+          "severity": "주의",
+          "detail": "최근 4개 동일값 4.0"
+        }
+      ],
+      "action": "추세 모니터링 및 현장 확인"
+    },
+    {
+      "name": "유량센서",
+      "unit": "L/min",
+      "last": 47,
+      "min": 45,
+      "max": 48,
+      "avg": 46.6,
+      "std": 1.02,
+      "status": "경고",
+      "alerts": [
+        {
+          "type": "단선/통신이상",
+          "severity": "경고",
+          "detail": "결측 1건"
+        }
+      ],
+      "action": "센서 점검/교정 및 배선 확인"
+    }
+  ],
+  "counts": {
+    "정상": 1,
+    "주의": 1,
+    "경고": 1,
+    "고장": 1
+  },
+  "summary_ko": "센서 4개 점검: 정상 1, 주의 1, 경고 1, 고장 1."
+}

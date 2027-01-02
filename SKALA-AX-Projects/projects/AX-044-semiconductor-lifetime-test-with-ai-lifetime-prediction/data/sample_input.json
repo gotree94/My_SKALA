@@ -1,0 +1,11 @@
+﻿{
+  "product": "OO 전원 IC (HTOL)",
+  "activation_energy_ev": 0.7,
+  "use_temp_c": 40,
+  "target_years": 10,
+  "stress_groups": [
+    {"lot":"HT-125","temp_c":125,"samples":77,"failure_hours":[520,610,680,740,810,900,1000]},
+    {"lot":"HT-150","temp_c":150,"samples":77,"failure_hours":[210,240,280,310,340,380,410]},
+    {"lot":"HT-175","temp_c":175,"samples":77,"failure_hours":[90,105,120,135,150,165,180]}
+  ]
+}

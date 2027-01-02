@@ -1,0 +1,77 @@
+{
+  "project": "OO 근린생활시설 신축",
+  "item_count": 5,
+  "items": [
+    {
+      "code": "C-01",
+      "name": "레미콘",
+      "spec": "25MPa",
+      "basis": "volume",
+      "net_qty": 72.0,
+      "waste_rate": 0.05,
+      "gross_qty": 75.6,
+      "unit": "m3",
+      "unit_price_krw": 78000.0,
+      "amount_krw": 5896800
+    },
+    {
+      "code": "R-01",
+      "name": "철근",
+      "spec": "D16",
+      "basis": "length",
+      "net_qty": 4800.0,
+      "waste_rate": 0.08,
+      "gross_qty": 5184.0,
+      "unit": "m",
+      "unit_price_krw": 9500.0,
+      "amount_krw": 49248000
+    },
+    {
+      "code": "F-01",
+      "name": "거푸집 합판",
+      "spec": "18mm",
+      "basis": "area",
+      "net_qty": 345.6,
+      "waste_rate": 0.1,
+      "gross_qty": 380.16,
+      "unit": "m2",
+      "unit_price_krw": 18000.0,
+      "amount_krw": 6842880
+    },
+    {
+      "code": "W-01",
+      "name": "단열재",
+      "spec": "EPS 50mm",
+      "basis": "area",
+      "net_qty": 72.0,
+      "waste_rate": 0.07,
+      "gross_qty": 77.04,
+      "unit": "m2",
+      "unit_price_krw": 12000.0,
+      "amount_krw": 924480
+    },
+    {
+      "code": "E-01",
+      "name": "전선관",
+      "spec": "PVC 20mm",
+      "basis": "length",
+      "net_qty": 1500.0,
+      "waste_rate": 0.05,
+      "gross_qty": 1575.0,
+      "unit": "m",
+      "unit_price_krw": 2200.0,
+      "amount_krw": 3465000
+    }
+  ],
+  "subtotal_krw": 66377160,
+  "vat_krw": 6637716,
+  "contingency_rate": 0.05,
+  "contingency_krw": 3318858,
+  "total_krw": 76333734,
+  "top_items": [
+    "철근",
+    "거푸집 합판",
+    "레미콘"
+  ],
+  "summary_ko": "OO 근린생활시설 신축 BOQ: 5개 항목, 소계 66,377,160원 / 부가세 6,637,716원 / 예비비 3,318,858원 / 총 76,333,734원. 최대 비중: 철근(49,248,000원)."
+}

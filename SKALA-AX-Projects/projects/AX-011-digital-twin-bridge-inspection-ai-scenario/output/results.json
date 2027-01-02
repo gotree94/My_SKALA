@@ -1,0 +1,106 @@
+{
+  "bridge": "○○대교",
+  "inspection_date": "2027-01-01",
+  "components": [
+    {
+      "name": "P2 교각",
+      "type": "교각",
+      "sensor_anomaly": 0.8,
+      "visual_defect": 0.6,
+      "last_inspection_days": 500,
+      "traffic_importance": "상",
+      "condition": "불량",
+      "risk_score": 84.0,
+      "priority": "긴급",
+      "access": "고소작업차/점검로",
+      "tools": [
+        "육안점검",
+        "사진기록",
+        "비파괴계측",
+        "센서 로그 확인"
+      ],
+      "duration_min": 70,
+      "action": "정밀안전진단 의뢰",
+      "order": 1
+    },
+    {
+      "name": "S1 바닥판",
+      "type": "바닥판",
+      "sensor_anomaly": 0.5,
+      "visual_defect": 0.4,
+      "last_inspection_days": 300,
+      "traffic_importance": "중",
+      "condition": "보통",
+      "risk_score": 54.4,
+      "priority": "우선",
+      "access": "하부 점검차",
+      "tools": [
+        "육안점검",
+        "사진기록",
+        "균열폭 측정"
+      ],
+      "duration_min": 60,
+      "action": "중점 점검",
+      "order": 2
+    },
+    {
+      "name": "P1 교각",
+      "type": "교각",
+      "sensor_anomaly": 0.2,
+      "visual_defect": 0.3,
+      "last_inspection_days": 400,
+      "traffic_importance": "상",
+      "condition": "보통",
+      "risk_score": 53.5,
+      "priority": "우선",
+      "access": "고소작업차/점검로",
+      "tools": [
+        "육안점검",
+        "사진기록"
+      ],
+      "duration_min": 50,
+      "action": "중점 점검",
+      "order": 3
+    },
+    {
+      "name": "EJ1 신축이음",
+      "type": "신축이음",
+      "sensor_anomaly": 0.3,
+      "visual_defect": 0.2,
+      "last_inspection_days": 200,
+      "traffic_importance": "중",
+      "condition": "보통",
+      "risk_score": 38.0,
+      "priority": "계획",
+      "access": "도보",
+      "tools": [
+        "육안점검",
+        "사진기록"
+      ],
+      "duration_min": 50,
+      "action": "정기 점검",
+      "order": 4
+    },
+    {
+      "name": "G1 거더",
+      "type": "거더",
+      "sensor_anomaly": 0.1,
+      "visual_defect": 0.1,
+      "last_inspection_days": 120,
+      "traffic_importance": "상",
+      "condition": "양호",
+      "risk_score": 27.1,
+      "priority": "계획",
+      "access": "교량점검차",
+      "tools": [
+        "육안점검",
+        "사진기록",
+        "균열폭 측정"
+      ],
+      "duration_min": 60,
+      "action": "정기 점검",
+      "order": 5
+    }
+  ],
+  "summary_ko": "총 5개 부재 중 긴급 1건, 우선 2건. 권장 점검 순서를 생성했습니다."
+}

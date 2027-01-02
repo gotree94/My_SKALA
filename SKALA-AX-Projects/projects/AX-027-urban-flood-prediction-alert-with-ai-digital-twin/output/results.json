@@ -1,0 +1,92 @@
+{
+  "city": "부산시 해운대구",
+  "scenario": "집중호우 100mm/hr 2시간",
+  "rainfall": {
+    "intensity_mm_hr": 100.0,
+    "duration_hr": 2.0,
+    "total_mm": 200.0
+  },
+  "zones": [
+    {
+      "zone": "C 하천 인접",
+      "elevation_m": 1.5,
+      "impervious_ratio": 0.55,
+      "drain_capacity_mm_hr": 30.0,
+      "pump": false,
+      "population": 6000,
+      "rain_mm": 200.0,
+      "runoff_mm": 84.0,
+      "drain_mm": 60.0,
+      "pond_mm": 10.5,
+      "flood_depth_cm": 1.48,
+      "flood_volume_m3": 15750.0,
+      "risk_level": "정상",
+      "alert": "없음",
+      "actions": [
+        "배수펌프 가동/우수관로 점검"
+      ],
+      "rank": 1
+    },
+    {
+      "zone": "A 저지대 주거",
+      "elevation_m": 2.0,
+      "impervious_ratio": 0.75,
+      "drain_capacity_mm_hr": 35.0,
+      "pump": true,
+      "population": 12000,
+      "rain_mm": 200.0,
+      "runoff_mm": 100.0,
+      "drain_mm": 87.5,
+      "pond_mm": 5.0,
+      "flood_depth_cm": 0.68,
+      "flood_volume_m3": 6000.0,
+      "risk_level": "정상",
+      "alert": "없음",
+      "actions": [
+        "배수펌프 가동/우수관로 점검"
+      ],
+      "rank": 2
+    },
+    {
+      "zone": "D 고지대",
+      "elevation_m": 18.0,
+      "impervious_ratio": 0.45,
+      "drain_capacity_mm_hr": 25.0,
+      "pump": false,
+      "population": 9000,
+      "rain_mm": 200.0,
+      "runoff_mm": 76.0,
+      "drain_mm": 50.0,
+      "pond_mm": 9.5,
+      "flood_depth_cm": 0.47,
+      "flood_volume_m3": 9500.0,
+      "risk_level": "정상",
+      "alert": "없음",
+      "actions": [
+        "배수펌프 가동/우수관로 점검"
+      ],
+      "rank": 3
+    },
+    {
+      "zone": "B 상업지구",
+      "elevation_m": 5.0,
+      "impervious_ratio": 0.85,
+      "drain_capacity_mm_hr": 45.0,
+      "pump": true,
+      "population": 18000,
+      "rain_mm": 200.0,
+      "runoff_mm": 108.0,
+      "drain_mm": 112.5,
+      "pond_mm": 0.0,
+      "flood_depth_cm": 0.0,
+      "flood_volume_m3": 0.0,
+      "risk_level": "정상",
+      "alert": "없음",
+      "actions": [
+        "상시 모니터링 유지"
+      ],
+      "rank": 4
+    }
+  ],
+  "summary_ko": "부산시 해운대구 집중호우 100mm/hr 2시간: 총강우 200.0mm, 경계 이상 구역 0/4개. 최우선 대응: C 하천 인접(정상, 1.48cm)."
+}

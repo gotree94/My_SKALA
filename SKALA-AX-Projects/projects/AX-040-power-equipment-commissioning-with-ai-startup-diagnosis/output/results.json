@@ -1,0 +1,90 @@
+{
+  "project": "OO 변전설비 신설 시운전",
+  "date": "2027-01-02",
+  "test_count": 6,
+  "pass_count": 5,
+  "fail_count": 1,
+  "near_limit_count": 1,
+  "verdict": "보완 후 재시험",
+  "checks": [
+    {
+      "id": "T-01",
+      "equipment": "TR-1 주변압기",
+      "item": "권선저항",
+      "unit": "mΩ",
+      "reference": 12.5,
+      "measured": 12.7,
+      "diff": 0.2,
+      "dev_pct": 1.6,
+      "tol_pct": 5.0,
+      "status": "합격",
+      "note": "정상"
+    },
+    {
+      "id": "T-02",
+      "equipment": "TR-1 주변압기",
+      "item": "절연저항",
+      "unit": "MΩ",
+      "reference": 1000.0,
+      "measured": 980.0,
+      "diff": -20.0,
+      "dev_pct": 2.0,
+      "tol_pct": 10.0,
+      "status": "합격",
+      "note": "정상"
+    },
+    {
+      "id": "T-03",
+      "equipment": "VCB-1 차단기",
+      "item": "개방시간",
+      "unit": "ms",
+      "reference": 40.0,
+      "measured": 42.0,
+      "diff": 2.0,
+      "dev_pct": 5.0,
+      "tol_pct": 5.0,
+      "status": "합격",
+      "note": "기준 근접 - 추세 모니터링 권고"
+    },
+    {
+      "id": "T-04",
+      "equipment": "VCB-1 차단기",
+      "item": "접촉저항",
+      "unit": "μΩ",
+      "reference": 50.0,
+      "measured": 72.0,
+      "diff": 22.0,
+      "dev_pct": 44.0,
+      "tol_pct": 10.0,
+      "status": "불합격",
+      "note": "기준 초과 - 재시험 및 원인 점검(접속/설정/계측기 교정)"
+    },
+    {
+      "id": "T-05",
+      "equipment": "OC-1 계전기",
+      "item": "동작전류",
+      "unit": "A",
+      "reference": 5.0,
+      "measured": 5.02,
+      "diff": 0.02,
+      "dev_pct": 0.4,
+      "tol_pct": 5.0,
+      "status": "합격",
+      "note": "정상"
+    },
+    {
+      "id": "T-06",
+      "equipment": "PT-1 계기용변압기",
+      "item": "변압비",
+      "unit": "-",
+      "reference": 100.0,
+      "measured": 100.3,
+      "diff": 0.3,
+      "dev_pct": 0.3,
+      "tol_pct": 1.0,
+      "status": "합격",
+      "note": "정상"
+    }
+  ],
+  "summary_ko": "OO 변전설비 신설 시운전 시운전: 6항목 중 합격 5, 불합격 1, 기준근접 1. 최종판정: 보완 후 재시험."
+}

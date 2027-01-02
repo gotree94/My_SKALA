@@ -1,0 +1,15 @@
+﻿{
+  "block": "OO SoC ALU 데이터패스",
+  "clock_period_ns": 0.3,
+  "paths": [
+    {"id":"P1","launch":"FF_A","capture":"FF_B","tclk_q_ns":0.05,"tsetup_ns":0.04,
+     "stages":[{"cell":"NAND2","wire_len_um":30,"fanout":2,"cell_delay_ns":0.08,"cell_cap_ff":2.0},
+               {"cell":"NOR2","wire_len_um":45,"fanout":3,"cell_delay_ns":0.10,"cell_cap_ff":2.5}]},
+    {"id":"P2","launch":"FF_C","capture":"FF_D","tclk_q_ns":0.05,"tsetup_ns":0.04,
+     "stages":[{"cell":"INV","wire_len_um":15,"fanout":1,"cell_delay_ns":0.06,"cell_cap_ff":1.5},
+               {"cell":"AOI","wire_len_um":20,"fanout":2,"cell_delay_ns":0.09,"cell_cap_ff":2.0},
+               {"cell":"BUF","wire_len_um":25,"fanout":4,"cell_delay_ns":0.07,"cell_cap_ff":2.0}]},
+    {"id":"P3","launch":"FF_E","capture":"FF_F","tclk_q_ns":0.05,"tsetup_ns":0.04,
+     "stages":[{"cell":"MUX","wire_len_um":600,"fanout":8,"cell_delay_ns":0.12,"cell_cap_ff":3.0}]}
+  ]
+}
