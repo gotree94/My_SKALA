@@ -1,0 +1,311 @@
+{
+  "system": "클라우드 보안 위협탐지",
+  "baseline_runs": 6,
+  "zscore_threshold": 2.5,
+  "entities": [
+    {
+      "id": "계정-01",
+      "name": "계정 #1",
+      "runs": [
+        {
+          "ts": "T00",
+          "failed_logins": 7.0,
+          "api_spike": 850.4,
+          "new_regions": 2.8,
+          "policy_denies": 14.0
+        },
+        {
+          "ts": "T01",
+          "failed_logins": 7.4,
+          "api_spike": 850.8,
+          "new_regions": 2.0,
+          "policy_denies": 14.4
+        },
+        {
+          "ts": "T02",
+          "failed_logins": 7.8,
+          "api_spike": 850.0,
+          "new_regions": 2.4,
+          "policy_denies": 14.8
+        },
+        {
+          "ts": "T03",
+          "failed_logins": 7.0,
+          "api_spike": 850.4,
+          "new_regions": 2.8,
+          "policy_denies": 14.0
+        },
+        {
+          "ts": "T04",
+          "failed_logins": 7.4,
+          "api_spike": 850.8,
+          "new_regions": 2.0,
+          "policy_denies": 14.4
+        },
+        {
+          "ts": "T05",
+          "failed_logins": 7.8,
+          "api_spike": 850.0,
+          "new_regions": 2.4,
+          "policy_denies": 14.8
+        },
+        {
+          "ts": "T06",
+          "failed_logins": 7.0,
+          "api_spike": 850.4,
+          "new_regions": 2.8,
+          "policy_denies": 14.0
+        },
+        {
+          "ts": "T07",
+          "failed_logins": 7.4,
+          "api_spike": 850.8,
+          "new_regions": 2.0,
+          "policy_denies": 14.4
+        },
+        {
+          "ts": "T08",
+          "failed_logins": 7.8,
+          "api_spike": 850.0,
+          "new_regions": 2.4,
+          "policy_denies": 14.8
+        },
+        {
+          "ts": "T09",
+          "failed_logins": 7.0,
+          "api_spike": 850.4,
+          "new_regions": 2.8,
+          "policy_denies": 14.0
+        }
+      ]
+    },
+    {
+      "id": "계정-02",
+      "name": "계정 #2",
+      "runs": [
+        {
+          "ts": "T00",
+          "failed_logins": 8.9,
+          "api_spike": 1000.8,
+          "new_regions": 1.4,
+          "policy_denies": 17.4
+        },
+        {
+          "ts": "T01",
+          "failed_logins": 9.3,
+          "api_spike": 1000.0,
+          "new_regions": 1.8,
+          "policy_denies": 17.8
+        },
+        {
+          "ts": "T02",
+          "failed_logins": 8.5,
+          "api_spike": 1000.4,
+          "new_regions": 2.2,
+          "policy_denies": 17.0
+        },
+        {
+          "ts": "T03",
+          "failed_logins": 8.9,
+          "api_spike": 1000.8,
+          "new_regions": 1.4,
+          "policy_denies": 17.4
+        },
+        {
+          "ts": "T04",
+          "failed_logins": 9.3,
+          "api_spike": 1000.0,
+          "new_regions": 1.8,
+          "policy_denies": 17.8
+        },
+        {
+          "ts": "T05",
+          "failed_logins": 8.5,
+          "api_spike": 1000.4,
+          "new_regions": 2.2,
+          "policy_denies": 17.0
+        },
+        {
+          "ts": "T06",
+          "failed_logins": 8.9,
+          "api_spike": 1000.8,
+          "new_regions": 1.4,
+          "policy_denies": 17.4
+        },
+        {
+          "ts": "T07",
+          "failed_logins": 9.3,
+          "api_spike": 1000.0,
+          "new_regions": 1.8,
+          "policy_denies": 17.8
+        },
+        {
+          "ts": "T08",
+          "failed_logins": 8.5,
+          "api_spike": 1000.4,
+          "new_regions": 2.2,
+          "policy_denies": 17.0
+        },
+        {
+          "ts": "T09",
+          "failed_logins": 8.9,
+          "api_spike": 1000.8,
+          "new_regions": 1.4,
+          "policy_denies": 17.4
+        }
+      ]
+    },
+    {
+      "id": "계정-03",
+      "name": "계정 #3",
+      "runs": [
+        {
+          "ts": "T00",
+          "failed_logins": 10.8,
+          "api_spike": 700.0,
+          "new_regions": 2.1,
+          "policy_denies": 20.8
+        },
+        {
+          "ts": "T01",
+          "failed_logins": 10.0,
+          "api_spike": 700.4,
+          "new_regions": 2.5,
+          "policy_denies": 20.0
+        },
+        {
+          "ts": "T02",
+          "failed_logins": 10.4,
+          "api_spike": 700.8,
+          "new_regions": 1.7,
+          "policy_denies": 20.4
+        },
+        {
+          "ts": "T03",
+          "failed_logins": 10.8,
+          "api_spike": 700.0,
+          "new_regions": 2.1,
+          "policy_denies": 20.8
+        },
+        {
+          "ts": "T04",
+          "failed_logins": 10.0,
+          "api_spike": 700.4,
+          "new_regions": 2.5,
+          "policy_denies": 20.0
+        },
+        {
+          "ts": "T05",
+          "failed_logins": 10.4,
+          "api_spike": 700.8,
+          "new_regions": 1.7,
+          "policy_denies": 20.4
+        },
+        {
+          "ts": "T06",
+          "failed_logins": 10.8,
+          "api_spike": 700.0,
+          "new_regions": 2.1,
+          "policy_denies": 20.8
+        },
+        {
+          "ts": "T07",
+          "failed_logins": 10.0,
+          "api_spike": 700.4,
+          "new_regions": 2.5,
+          "policy_denies": 20.0
+        },
+        {
+          "ts": "T08",
+          "failed_logins": 46.0,
+          "api_spike": 700.8,
+          "new_regions": 1.7,
+          "policy_denies": 20.4
+        },
+        {
+          "ts": "T09",
+          "failed_logins": 46.0,
+          "api_spike": 700.0,
+          "new_regions": 2.1,
+          "policy_denies": 20.8
+        }
+      ]
+    },
+    {
+      "id": "계정-04",
+      "name": "계정 #4",
+      "runs": [
+        {
+          "ts": "T00",
+          "failed_logins": 7.0,
+          "api_spike": 850.4,
+          "new_regions": 2.8,
+          "policy_denies": 14.0
+        },
+        {
+          "ts": "T01",
+          "failed_logins": 7.4,
+          "api_spike": 850.8,
+          "new_regions": 2.0,
+          "policy_denies": 14.4
+        },
+        {
+          "ts": "T02",
+          "failed_logins": 7.8,
+          "api_spike": 850.0,
+          "new_regions": 2.4,
+          "policy_denies": 14.8
+        },
+        {
+          "ts": "T03",
+          "failed_logins": 7.0,
+          "api_spike": 850.4,
+          "new_regions": 2.8,
+          "policy_denies": 14.0
+        },
+        {
+          "ts": "T04",
+          "failed_logins": 7.4,
+          "api_spike": 850.8,
+          "new_regions": 2.0,
+          "policy_denies": 14.4
+        },
+        {
+          "ts": "T05",
+          "failed_logins": 7.8,
+          "api_spike": 850.0,
+          "new_regions": 2.4,
+          "policy_denies": 14.8
+        },
+        {
+          "ts": "T06",
+          "failed_logins": 7.0,
+          "api_spike": 850.4,
+          "new_regions": 2.8,
+          "policy_denies": 14.0
+        },
+        {
+          "ts": "T07",
+          "failed_logins": 7.4,
+          "api_spike": 850.8,
+          "new_regions": 2.0,
+          "policy_denies": 14.4
+        },
+        {
+          "ts": "T08",
+          "failed_logins": 7.8,
+          "api_spike": 4600.0,
+          "new_regions": 2.4,
+          "policy_denies": 14.8
+        },
+        {
+          "ts": "T09",
+          "failed_logins": 7.0,
+          "api_spike": 4600.0,
+          "new_regions": 2.8,
+          "policy_denies": 14.0
+        }
+      ]
+    }
+  ]
+}
