@@ -37,41 +37,41 @@ SKALA AX(AI 전환) 아이디어를 하나씩 구현하기 위한 마스터 목�
 | AX-026 | LLM 기반 토목/지반 설계 보고서 자동화 | 건축/건설 | in_progress | `AX-026-llm-geotechnical-design-report-automation` |
 | AX-027 | AI 디지털트윈 기반 도시 침수 예측·경보 | 건축/건설 | in_progress | `AX-027-urban-flood-prediction-alert-with-ai-digital-twin` |
 | AX-028 | 생성형 AI 기반 건설공사 위험성평가 | 안전/건설 | in_progress | `AX-028-construction-risk-assessment-with-generative-ai` |
-| AX-029 | 건설 공정 일정 리스크 시뮬레이션 | 건축/건설 | backlog | `AX-029-process-safety-accident-prevention-with-ai-risk-prediction` |
-| AX-030 | 안전 문서 기반 위험성평가 자동화 | 안전/건설 | backlog | `AX-030-process-safety-inspection-with-ai-video-detection` |
-| AX-031 | AI 접근감지 연계 지게차와 보행자 교통안전관리 | 안전/건설안전 | backlog | `AX-031-forklift-pedestrian-traffic-safety-with-ai-proximity-detection` |
-| AX-032 | AI 영상탐지 참고 사업장 안전점검 실행 | 안전/건설안전 | backlog | `AX-032-workplace-safety-inspection-with-ai-video-detection` |
-| AX-033 | AI 사례검색 활용 산업안전 위험성평가 | 안전/건설안전 | backlog | `AX-033-industrial-safety-risk-assessment-with-ai-case-search` |
-| AX-034 | 생성형 AI 초안으로 안전계획 및 관리규정 수립 | 안전/건설안전 | backlog | `AX-034-safety-plan-and-rules-authoring-with-generative-ai` |
-| AX-035 | 생성형 AI 교재로 하는 산업안전교육 운영 | 안전/건설안전 | backlog | `AX-035-industrial-safety-training-with-generative-ai-materials` |
-| AX-036 | AI 부하 예측으로 중앙감시 및 주차관제설비 설계 | 전기/에너지/제어 | backlog | `AX-036-central-monitoring-and-parking-control-design-with-ai-load-prediction` |
-| AX-037 | AI 고장 예측 활용 밸브 구동장치 교정 및 정비 | 하드웨어/임베디드 | backlog | `AX-037-valve-actuator-calibration-with-ai-failure-prediction` |
-| AX-038 | 도면인식 AI로 공사자재 수량 산출 및 견적 | 건축/건설 | backlog | `AX-038-construction-material-quantity-and-estimation-with-drawing-ai` |
-| AX-039 | AI 돌발탐지 연계 교통정보 및 통합운영센터 시설 시공 | 건축/건설 | backlog | `AX-039-traffic-info-and-ops-center-construction-with-ai-incident-detection` |
-| AX-040 | AI 기동판별 참고 동력설비 시운전 | 전기/에너지/제어 | backlog | `AX-040-power-equipment-commissioning-with-ai-startup-diagnosis` |
-| AX-041 | 디지털 회로 HDL 설계와 LLM 코드생성 | 반도체 | backlog | `AX-041-digital-circuit-hdl-design-with-llm-code-generation` |
-| AX-042 | 메모리 단위소자 특성산포 AI 예측 | 반도체 | backlog | `AX-042-memory-device-variation-prediction-with-ai` |
-| AX-043 | 생성형 AI로 채우는 블록 검증 시나리오 | 반도체 | backlog | `AX-043-block-verification-scenario-generation-with-ai` |
-| AX-044 | AI 수명예측으로 보는 반도체 수명시험 | 반도체 | backlog | `AX-044-semiconductor-lifetime-test-with-ai-lifetime-prediction` |
-| AX-045 | 반도체 단위공정 개발과 AI 이상탐지 | 반도체 | backlog | `AX-045-semiconductor-unit-process-development-with-ai-anomaly-detection` |
-| AX-046 | 웨이퍼와 패키지 성능 검증의 AI 불량분류 | 반도체 | backlog | `AX-046-wafer-and-package-performance-validation-with-ai-defect-classification` |
-| AX-047 | AI 조치추천을 쓰는 반도체장비 유지보수 | 반도체 | backlog | `AX-047-semiconductor-equipment-maintenance-with-ai-action-recommendation` |
-| AX-048 | AI 산포분석 활용 반도체장비 공정성능 평가 | 반도체 | backlog | `AX-048-semiconductor-equipment-process-performance-with-ai-variation-analysis` |
-| AX-049 | 장비 시스템 소프트웨어의 AI 이상탐지와 코드생성 | 반도체 | backlog | `AX-049-equipment-system-software-ai-anomaly-detection-and-codegen` |
-| AX-050 | AI 이상감지 연동 반도체장비 유틸리티 소프트웨어 | 반도체 | backlog | `AX-050-semiconductor-equipment-utility-software-with-ai-anomaly-detection` |
-| AX-051 | 장비-호스트 통신 소프트웨어 AI 장애탐지 | 반도체 | backlog | `AX-051-equipment-host-communication-software-ai-fault-detection` |
-| AX-052 | 장비 CTC 제어시스템과 AI 스케줄링 | 반도체 | backlog | `AX-052-equipment-ctc-control-system-with-ai-scheduling` |
-| AX-053 | AI 레시피보정 연동 PM 소프트웨어 개발 | 반도체 | backlog | `AX-053-pm-software-development-with-ai-recipe-calibration` |
-| AX-054 | IIoT와 OPC 데이터 수집망의 AI 이상탐지 | 전기/에너지/제어 | backlog | `AX-054-iiot-opc-data-collection-network-with-ai-anomaly-detection` |
-| AX-055 | AI 특성예측으로 시스템 반도체 소자 개발 | 반도체 | backlog | `AX-055-system-semiconductor-device-development-with-ai-characteristic-prediction` |
-| AX-056 | AI 휨예측 기반 팬아웃 패키지 몰딩과 재배선 | 반도체 | backlog | `AX-056-fanout-package-molding-and-rdl-with-ai-warpage-prediction` |
-| AX-057 | ESS 및 예비전원설비 용량과 AI 운전패턴 분석 | 전기/에너지/제어 | backlog | `AX-057-ess-and-backup-power-capacity-design-with-ai-operation-pattern-analysis` |
-| AX-058 | 영상 AI로 웨이퍼레벨 재배선과 적층 공정 개발 | 반도체 | backlog | `AX-058-wafer-level-rdl-and-stacking-process-with-vision-ai` |
-| AX-059 | AI 정렬검사 적용 TSV 칩 적층과 마이크로범핑 | 반도체 | backlog | `AX-059-tsv-chip-stacking-and-microbumping-with-ai-alignment-inspection` |
-| AX-060 | AI 타이밍예측 반영 자동 배치배선 레이아웃 | 반도체 | backlog | `AX-060-auto-place-and-route-layout-with-ai-timing-prediction` |
-| AX-061 | AI 고장 분류, 예측으로 자동제어시스템 고장진단 | 전기/에너지/제어 | backlog | `AX-061-auto-control-system-fault-diagnosis-with-ai-classification-prediction` |
-| AX-062 | AI 로그 분석 활용 시퀀스, 연동제어 회로 분석 | 전기/에너지/제어 | backlog | `AX-062-sequence-and-interlock-circuit-analysis-with-ai-log-analysis` |
-| AX-063 | AI 정비주기 예측으로 짜는 예방정비 계획 | 시설물/유지관리 | backlog | `AX-063-preventive-maintenance-plan-with-ai-maintenance-cycle-prediction` |
+| AX-029 | 프로세스 안전 위험예측 기반 사고 예방 | 안전/플랜트 | in_progress | `AX-029-process-safety-accident-prevention-with-ai-risk-prediction` |
+| AX-030 | 공정 안전 점검 AI 영상 감지 | 안전/플랜트 | in_progress | `AX-030-process-safety-inspection-with-ai-video-detection` |
+| AX-031 | AI 기반 지게차·보행자 근접 안전관리 | 안전/물류 | in_progress | `AX-031-forklift-pedestrian-traffic-safety-with-ai-proximity-detection` |
+| AX-032 | AI 영상 기반 사업장 안전 점검 | 안전/건설 | in_progress | `AX-032-workplace-safety-inspection-with-ai-video-detection` |
+| AX-033 | AI 사례검색 기반 산업안전 위험성평가 | 안전/건설 | in_progress | `AX-033-industrial-safety-risk-assessment-with-ai-case-search` |
+| AX-034 | 생성형 AI 기반 안전계획·규정 작성 | 안전/건설 | in_progress | `AX-034-safety-plan-and-rules-authoring-with-generative-ai` |
+| AX-035 | 생성형 AI 기반 산업안전 교육자료 제작 | 안전/교육 | in_progress | `AX-035-industrial-safety-training-with-generative-ai-materials` |
+| AX-036 | AI 부하예측 기반 중앙감시·주차관제 설계 | 건축/설비 | in_progress | `AX-036-central-monitoring-and-parking-control-design-with-ai-load-prediction` |
+| AX-037 | AI 고장예측 기반 밸브 액추에이터 캘리브레이션 | 설비/제어 | in_progress | `AX-037-valve-actuator-calibration-with-ai-failure-prediction` |
+| AX-038 | 도면 AI 기반 건축자재 수량 산정·견적 | 건축/건설 | in_progress | `AX-038-construction-material-quantity-and-estimation-with-drawing-ai` |
+| AX-039 | AI 사고탐지 기반 교통정보·관제센터 구축 | 교통/인프라 | in_progress | `AX-039-traffic-info-and-ops-center-construction-with-ai-incident-detection` |
+| AX-040 | AI 시운전 진단 기반 전력설비 커미셔닝 | 전력/설비 | in_progress | `AX-040-power-equipment-commissioning-with-ai-startup-diagnosis` |
+| AX-041 | LLM 코드생성 기반 디지털회로 HDL 설계 | 전자/반도체 | in_progress | `AX-041-digital-circuit-hdl-design-with-llm-code-generation` |
+| AX-042 | AI 기반 메모리소자 편차 예측 | 전자/반도체 | in_progress | `AX-042-memory-device-variation-prediction-with-ai` |
+| AX-043 | AI 기반 블록 검증 시나리오 생성 | 전자/반도체 | in_progress | `AX-043-block-verification-scenario-generation-with-ai` |
+| AX-044 | AI 수명예측 기반 반도체 수명시험 | 전자/반도체 | in_progress | `AX-044-semiconductor-lifetime-test-with-ai-lifetime-prediction` |
+| AX-045 | AI 이상탐지 기반 반도체 단위공정 개발 | 전자/반도체 | in_progress | `AX-045-semiconductor-unit-process-development-with-ai-anomaly-detection` |
+| AX-046 | AI 결함분류 기반 웨이퍼·패키지 성능검증 | 전자/반도체 | in_progress | `AX-046-wafer-and-package-performance-validation-with-ai-defect-classification` |
+| AX-047 | AI 조치권고 기반 반도체 설비보전 | 전자/반도체 | in_progress | `AX-047-semiconductor-equipment-maintenance-with-ai-action-recommendation` |
+| AX-048 | AI 편차분석 기반 반도체 설비·공정성능 | 전자/반도체 | in_progress | `AX-048-semiconductor-equipment-process-performance-with-ai-variation-analysis` |
+| AX-049 | AI 이상탐지·코드생성 기반 장비제어 소프트웨어 | 전자/반도체 | in_progress | `AX-049-equipment-system-software-ai-anomaly-detection-and-codegen` |
+| AX-050 | AI 이상탐지 기반 반도체 설비·유틸리티 소프트웨어 | 전자/반도체 | in_progress | `AX-050-semiconductor-equipment-utility-software-with-ai-anomaly-detection` |
+| AX-051 | AI 고장탐지 기반 장비·호스트 통신 소프트웨어 | 전자/반도체 | in_progress | `AX-051-equipment-host-communication-software-ai-fault-detection` |
+| AX-052 | AI 스케줄링 기반 장비 CTC 제어시스템 | 전자/반도체 | in_progress | `AX-052-equipment-ctc-control-system-with-ai-scheduling` |
+| AX-053 | AI 레시피 교정 기반 PM 소프트웨어 개발 | 전자/반도체 | in_progress | `AX-053-pm-software-development-with-ai-recipe-calibration` |
+| AX-054 | AI 이상탐지 기반 IIoT OPC 데이터수집 네트워크 | 전자/반도체 | in_progress | `AX-054-iiot-opc-data-collection-network-with-ai-anomaly-detection` |
+| AX-055 | AI 특성예측 기반 시스템반도체 소자개발 | 전자/반도체 | in_progress | `AX-055-system-semiconductor-device-development-with-ai-characteristic-prediction` |
+| AX-056 | AI 휨예측 기반 팬아웃 패키지 몰딩·RDL | 전자/반도체 | in_progress | `AX-056-fanout-package-molding-and-rdl-with-ai-warpage-prediction` |
+| AX-057 | AI 운전패턴 분석 기반 ESS·백업전원 용량설계 | 전력/에너지 | in_progress | `AX-057-ess-and-backup-power-capacity-design-with-ai-operation-pattern-analysis` |
+| AX-058 | 비전 AI 기반 웨이퍼 레벨 RDL·적층 공정 | 전자/반도체 | in_progress | `AX-058-wafer-level-rdl-and-stacking-process-with-vision-ai` |
+| AX-059 | AI 정렬검사 기반 TSV 칩적층·마이크로범핑 | 전자/반도체 | in_progress | `AX-059-tsv-chip-stacking-and-microbumping-with-ai-alignment-inspection` |
+| AX-060 | AI 타이밍예측 기반 자동 배치·배선 레이아웃 | 전자/반도체 | in_progress | `AX-060-auto-place-and-route-layout-with-ai-timing-prediction` |
+| AX-061 | AI 분류·예측 기반 자동제어시스템 고장진단 | 제어/자동화 | in_progress | `AX-061-auto-control-system-fault-diagnosis-with-ai-classification-prediction` |
+| AX-062 | AI 로그분석 기반 시퀀스·인터록 회로분석 | 제어/자동화 | backlog | `AX-062-sequence-and-interlock-circuit-analysis-with-ai-log-analysis` |
+| AX-063 | AI 보전주기 예측 기반 예방보전 계획 | 제어/자동화 | backlog | `AX-063-preventive-maintenance-plan-with-ai-maintenance-cycle-prediction` |
 | AX-064 | AI 충전수요 예측 기반 전기차 충전시설 설계 | 전기/에너지/제어 | backlog | `AX-064-ev-charging-facility-design-with-ai-demand-prediction` |
 | AX-065 | AI 충전수요 예측 활용 전기차 충전장치 시공 | 전기/에너지/제어 | backlog | `AX-065-ev-charger-construction-with-ai-demand-prediction` |
 | AX-066 | AI 간섭 분류 활용 전기BIM 간섭검토 및 물량산출 | 전기/에너지/제어 | backlog | `AX-066-electrical-bim-clash-review-and-quantity-with-ai-classification` |
