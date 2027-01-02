@@ -1,0 +1,59 @@
+{
+  "dialect": "MySQL",
+  "definition_count": 2,
+  "valid_count": 2,
+  "test_total": 3,
+  "test_passed": 3,
+  "overall": "PASS",
+  "definitions": [
+    {
+      "id": "P1",
+      "type": "PROCEDURE",
+      "name": "sp_cancel_order",
+      "intent": "주문이 CREATED 상태일 때만 CANCELLED로 변경",
+      "sql": "DELIMITER $$\nCREATE PROCEDURE sp_cancel_order(p_order_id INT)\nBEGIN\n    UPDATE orders\n    SET status = 'CANCELLED'\n    WHERE id = p_order_id\n      AND status = 'CREATED';\nEND$$\nDELIMITER ;",
+      "checks": {
+        "name_unique": true,
+        "guard_present": true,
+        "delimiter_present": true
+      },
+      "valid": true
+    },
+    {
+      "id": "T1",
+      "type": "TRIGGER",
+      "name": "trg_orders_status_audit",
+      "intent": "주문 상태 변경 시 감사 로그 기록",
+      "sql": "DELIMITER $$\nCREATE TRIGGER trg_orders_status_audit\nAFTER UPDATE ON orders\nFOR EACH ROW\nBEGIN\n    INSERT INTO order_audit (order_id, old_status, new_status, changed_at)\n    VALUES (NEW.id, OLD.status, NEW.status, NOW());\nEND$$\nDELIMITER ;",
+      "checks": {
+        "name_unique": true,
+        "guard_present": true,
+        "delimiter_present": true,
+        "trigger_timing_valid": true,
+        "audit_table_defined": true
+      },
+      "valid": true
+    }
+  ],
+  "tests": [
+    {
+      "def": "P1",
+      "expect": "UPDATED",
+      "actual": "UPDATED",
+      "pass": true
+    },
+    {
+      "def": "P1",
+      "expect": "SKIPPED",
+      "actual": "SKIPPED",
+      "pass": true
+    },
+    {
+      "def": "T1",
+      "expect": "AUDIT_WRITTEN",
+      "actual": "AUDIT_WRITTEN",
+      "pass": true
+    }
+  ],
+  "summary_ko": "MySQL 프로시저/트리거 SQL 생성: 2건 중 2건 정적검증, 동작시험 3/3 통과 -> PASS."
+}

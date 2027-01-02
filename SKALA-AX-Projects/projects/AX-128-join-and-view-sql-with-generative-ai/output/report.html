@@ -1,0 +1,15 @@
+<!doctype html><html lang=ko><head><meta charset=utf-8><title>AX-128 조인/뷰 SQL</title>
+<style>body{font-family:'Malgun Gothic',sans-serif;margin:24px}pre{background:#f4f7fa;padding:12px;border:1px solid #d9e2ec;overflow:auto}.PASS{color:#2e7d32;font-weight:700}.FAIL{color:#c62828;font-weight:700}</style></head>
+<body><h1>AX-128 생성형 AI 조인/뷰 SQL 생성</h1><p>SQLite 조인/뷰 SQL 생성: 3건 중 3건 정적검증 통과 (테이블 4개).</p><h3>Q1 (JOIN) <span class="PASS">PASS</span></h3><p>고객별 주문 금액 합계(고객명, 등급 포함)</p><pre>SELECT customers.id, customers.name, customers.grade, SUM(orders.amount) AS total_amount
+FROM customers
+JOIN orders ON orders.customer_id = customers.id
+GROUP BY customers.id, customers.name, customers.grade;</pre><h3>Q2 (VIEW) <span class="PASS">PASS</span></h3><p>주문상세(주문ID,고객명,상품명,수량,금액)</p><pre>CREATE VIEW v_order_detail AS
+SELECT orders.id, customers.name, products.name, order_items.qty, order_items.price
+FROM customers
+JOIN orders ON orders.customer_id = customers.id
+JOIN order_items ON order_items.order_id = orders.id
+JOIN products ON order_items.product_id = products.id;</pre><h3>Q3 (JOIN) <span class="PASS">PASS</span></h3><p>지역별 완료 주문 건수</p><pre>SELECT customers.region, COUNT(orders.id) AS done_cnt
+FROM customers
+JOIN orders ON orders.customer_id = customers.id
+WHERE orders.status = 'DONE'
+GROUP BY customers.region;</pre></body></html>

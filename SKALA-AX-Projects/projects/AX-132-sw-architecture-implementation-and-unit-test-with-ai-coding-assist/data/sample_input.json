@@ -1,0 +1,135 @@
+{
+  "module": "order_service",
+  "requirements": [
+    {
+      "id": "REQ-01",
+      "name": "주문 생성",
+      "desc": "유효한 주문을 생성하고 총액을 계산한다",
+      "cases": [
+        {
+          "name": "정상 생성",
+          "func": "create_order",
+          "input": {
+            "customer_id": "C1",
+            "items": [
+              {
+                "sku": "A",
+                "qty": 2,
+                "price": 1000
+              },
+              {
+                "sku": "B",
+                "qty": 1,
+                "price": 500
+              }
+            ]
+          },
+          "expect": {
+            "status": "ok",
+            "total": 2500,
+            "item_count": 2
+          }
+        },
+        {
+          "name": "빈 아이템 거부",
+          "func": "create_order",
+          "input": {
+            "customer_id": "C1",
+            "items": []
+          },
+          "expect": {
+            "status": "error",
+            "reason": "empty_items"
+          }
+        }
+      ]
+    },
+    {
+      "id": "REQ-02",
+      "name": "주문 상태 전이",
+      "desc": "허용된 상태 전이만 통과",
+      "cases": [
+        {
+          "name": "created->paid",
+          "func": "transition_status",
+          "input": {
+            "current": "created",
+            "next": "paid"
+          },
+          "expect": {
+            "status": "ok",
+            "next": "paid"
+          }
+        },
+        {
+          "name": "created->shipped 거부",
+          "func": "transition_status",
+          "input": {
+            "current": "created",
+            "next": "shipped"
+          },
+          "expect": {
+            "status": "error",
+            "reason": "invalid_transition"
+          }
+        },
+        {
+          "name": "paid->shipped",
+          "func": "transition_status",
+          "input": {
+            "current": "paid",
+            "next": "shipped"
+          },
+          "expect": {
+            "status": "ok",
+            "next": "shipped"
+          }
+        }
+      ]
+    },
+    {
+      "id": "REQ-03",
+      "name": "할인 계산",
+      "desc": "등급별 할인율 적용, 상한 30%",
+      "cases": [
+        {
+          "name": "gold 10%",
+          "func": "apply_discount",
+          "input": {
+            "amount": 10000,
+            "tier": "gold"
+          },
+          "expect": {
+            "status": "ok",
+            "discounted": 9000,
+            "rate": 0.1
+          }
+        },
+        {
+          "name": "unknown 등급 거부",
+          "func": "apply_discount",
+          "input": {
+            "amount": 10000,
+            "tier": "vvip"
+          },
+          "expect": {
+            "status": "error",
+            "reason": "unknown_tier"
+          }
+        },
+        {
+          "name": "음수 금액 거부",
+          "func": "apply_discount",
+          "input": {
+            "amount": -1,
+            "tier": "silver"
+          },
+          "expect": {
+            "status": "error",
+            "reason": "invalid_amount"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "system": "회원/주문 Web API",
+  "files": [
+    {
+      "name": "user_dao.py",
+      "code": [
+        "def find_user(conn, uid):",
+        "    q = \"SELECT * FROM users WHERE id = '\" + uid + \"'\"",
+        "    return conn.execute(q).fetchone()",
+        "API_KEY = \"sk-live-1234567890abcdef\"",
+        "def hash_pw(pw):",
+        "    import hashlib; return hashlib.md5(pw.encode()).hexdigest()"
+      ]
+    },
+    {
+      "name": "render.py",
+      "code": [
+        "def render_comment(html, comment):",
+        "    return \"<div>\" + comment + \"</div>\""
+      ]
+    },
+    {
+      "name": "file_api.py",
+      "code": [
+        "import os",
+        "def read_file(base, name):",
+        "    return open(os.path.join(base, name)).read()"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "SQLi 방지",
+      "check": "no_string_concat_query"
+    },
+    {
+      "name": "시크릿 하드코딩 제거",
+      "check": "no_hardcoded_secret"
+    },
+    {
+      "name": "취약 해시 제거",
+      "check": "no_weak_hash"
+    },
+    {
+      "name": "XSS 이스케이프",
+      "check": "has_html_escape"
+    },
+    {
+      "name": "경로탐색 방지",
+      "check": "has_path_normalization"
+    }
+  ]
+}

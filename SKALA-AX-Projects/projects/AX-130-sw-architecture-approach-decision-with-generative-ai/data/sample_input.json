@@ -1,0 +1,20 @@
+{
+  "system": "사내 주문·정산 플랫폼 현대화",
+  "constraints": {
+    "team_size": 8,
+    "traffic_rps": 300,
+    "availability_target_pct": 99.5,
+    "deploy_frequency": "weekly",
+    "data_consistency": "strong",
+    "budget": "medium",
+    "time_to_market": "fast"
+  },
+  "quality_weights": {
+    "운영단순성": 0.2,
+    "확장성": 0.2,
+    "배포독립성": 0.15,
+    "데이터일관성": 0.2,
+    "개발생산성": 0.15,
+    "비용효율": 0.1
+  }
+}
