@@ -1,0 +1,10 @@
+﻿{
+  "site": "OO 제조공장 사업장 안전점검",
+  "date": "2027-01-02",
+  "inspector": "안전관리자",
+  "areas": [
+    {"id":"A-01","name":"조립라인","checks":{"helmet":true,"vest":true,"guardrail":true,"housekeeping":true,"extinguisher":true,"electrical":true,"signage":true,"ppe_gloves":true}},
+    {"id":"A-02","name":"고소작업 구역","checks":{"helmet":true,"vest":false,"guardrail":false,"housekeeping":true,"extinguisher":false,"electrical":true,"signage":true,"ppe_gloves":false}},
+    {"id":"A-03","name":"창고/하역장","checks":{"helmet":true,"vest":true,"guardrail":true,"housekeeping":false,"extinguisher":true,"electrical":true,"signage":false,"ppe_gloves":true}}
+  ]
+}

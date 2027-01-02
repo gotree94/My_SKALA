@@ -1,0 +1,11 @@
+﻿{
+  "plant": "OO 화학공장 공정안전 모니터링",
+  "period": "2027-01-01 08:00~09:00",
+  "scenarios": [
+    {"id":"S-01","unit":"R-101 반응기","description":"정상 운전","temperature_c":180,"temp_limit_c":200,"pressure_bar":8.5,"pressure_limit_bar":10,"gas_leak_ppm":2,"vibration_mm_s":3.2,"flow_ratio":1.0,"level_pct":60},
+    {"id":"S-02","unit":"R-102 반응기","description":"온도/압력 동시 상승","temperature_c":210,"temp_limit_c":200,"pressure_bar":10.8,"pressure_limit_bar":10,"gas_leak_ppm":5,"vibration_mm_s":4.0,"flow_ratio":0.9,"level_pct":72},
+    {"id":"S-03","unit":"TK-201 저장탱크","description":"가스 누출 감지","temperature_c":45,"temp_limit_c":80,"pressure_bar":1.2,"pressure_limit_bar":2,"gas_leak_ppm":85,"vibration_mm_s":1.2,"flow_ratio":1.0,"level_pct":55},
+    {"id":"S-04","unit":"P-301 펌프","description":"진동 증가 및 유량 저하","temperature_c":75,"temp_limit_c":90,"pressure_bar":4.2,"pressure_limit_bar":6,"gas_leak_ppm":3,"vibration_mm_s":11.5,"flow_ratio":0.2,"level_pct":40},
+    {"id":"S-05","unit":"TK-301 원료탱크","description":"레벨 상한 근접","temperature_c":35,"temp_limit_c":70,"pressure_bar":1.0,"pressure_limit_bar":2,"gas_leak_ppm":0,"vibration_mm_s":1.0,"flow_ratio":1.1,"level_pct":97}
+  ]
+}

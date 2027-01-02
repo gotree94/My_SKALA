@@ -1,0 +1,15 @@
+﻿{
+  "warehouse": "OO 물류센터 A동",
+  "timestamp": "2027-01-02 10:30",
+  "zone": "하역장",
+  "blind_spot_check": true,
+  "forklifts": [
+    {"id":"FL-01","x":0,"y":0,"speed_mps":2.5,"heading_deg":0},
+    {"id":"FL-02","x":30,"y":20,"speed_mps":1.8,"heading_deg":180}
+  ],
+  "pedestrians": [
+    {"id":"P-01","x":4,"y":0.5,"speed_mps":0.8,"heading_deg":180,"in_blind_zone":false},
+    {"id":"P-02","x":1.2,"y":0,"speed_mps":0.2,"heading_deg":90,"in_blind_zone":true},
+    {"id":"P-03","x":28,"y":20,"speed_mps":0.5,"heading_deg":0,"in_blind_zone":false}
+  ]
+}

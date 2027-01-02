@@ -1,0 +1,116 @@
+{
+  "warehouse": "OO 물류센터 A동",
+  "timestamp": "2027-01-02 10:30",
+  "forklift_count": 2,
+  "pedestrian_count": 3,
+  "event_count": 6,
+  "urgent_count": 3,
+  "warning_count": 0,
+  "events": [
+    {
+      "forklift": "FL-01",
+      "pedestrian": "P-02",
+      "distance_m": 1.2,
+      "closing_speed_mps": 2.5,
+      "ttc_s": 0.48,
+      "in_front": true,
+      "risk_score": 100.0,
+      "risk_level": "긴급",
+      "action": "즉시 정지 및 경보(부저/등)/보행자 회피 유도",
+      "reasons": [
+        "근접거리 위험(1.2m)",
+        "충돌예상시간(TTC) 0.5초",
+        "지게차 전방 주행/사각지대 가능",
+        "운전자 사각지대 진입"
+      ],
+      "zone": "하역장",
+      "rank": 1
+    },
+    {
+      "forklift": "FL-02",
+      "pedestrian": "P-03",
+      "distance_m": 2.0,
+      "closing_speed_mps": 2.3,
+      "ttc_s": 0.87,
+      "in_front": true,
+      "risk_score": 77.0,
+      "risk_level": "긴급",
+      "action": "즉시 정지 및 경보(부저/등)/보행자 회피 유도",
+      "reasons": [
+        "근접거리 주의(2.0m)",
+        "충돌예상시간(TTC) 0.9초",
+        "지게차 전방 주행/사각지대 가능"
+      ],
+      "zone": "하역장",
+      "rank": 2
+    },
+    {
+      "forklift": "FL-01",
+      "pedestrian": "P-01",
+      "distance_m": 4.03,
+      "closing_speed_mps": 3.27,
+      "ttc_s": 1.23,
+      "in_front": true,
+      "risk_score": 62.0,
+      "risk_level": "긴급",
+      "action": "즉시 정지 및 경보(부저/등)/보행자 회피 유도",
+      "reasons": [
+        "접근 감지(4.0m)",
+        "충돌예상시간(TTC) 1.2초",
+        "지게차 전방 주행/사각지대 가능"
+      ],
+      "zone": "하역장",
+      "rank": 3
+    },
+    {
+      "forklift": "FL-02",
+      "pedestrian": "P-02",
+      "distance_m": 35.06,
+      "closing_speed_mps": 1.59,
+      "ttc_s": 22.02,
+      "in_front": true,
+      "risk_score": 27.0,
+      "risk_level": "주의",
+      "action": "모니터링 강화 및 동선 분리 확인",
+      "reasons": [
+        "지게차 전방 주행/사각지대 가능",
+        "운전자 사각지대 진입"
+      ],
+      "zone": "하역장",
+      "rank": 4
+    },
+    {
+      "forklift": "FL-02",
+      "pedestrian": "P-01",
+      "distance_m": 32.5,
+      "closing_speed_mps": 0.8,
+      "ttc_s": 40.62,
+      "in_front": true,
+      "risk_score": 12.0,
+      "risk_level": "정상",
+      "action": "정상 운행",
+      "reasons": [
+        "지게차 전방 주행/사각지대 가능"
+      ],
+      "zone": "하역장",
+      "rank": 5
+    },
+    {
+      "forklift": "FL-01",
+      "pedestrian": "P-03",
+      "distance_m": 34.41,
+      "closing_speed_mps": 1.63,
+      "ttc_s": 21.14,
+      "in_front": true,
+      "risk_score": 12.0,
+      "risk_level": "정상",
+      "action": "정상 운행",
+      "reasons": [
+        "지게차 전방 주행/사각지대 가능"
+      ],
+      "zone": "하역장",
+      "rank": 6
+    }
+  ],
+  "summary_ko": "OO 물류센터 A동 근접관리: 2대/보행자 3명 조합 6건 중 긴급 3건, 경고 0건. 최우선: FL-01-P-02(긴급, 거리 1.2m, TTC 0.48s)."
+}

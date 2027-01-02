@@ -1,0 +1,143 @@
+{
+  "plant": "OO 화학공장 공정안전 모니터링",
+  "period": "2027-01-01 08:00~09:00",
+  "count": 5,
+  "urgent_count": 0,
+  "warning_count": 2,
+  "scenarios": [
+    {
+      "id": "S-03",
+      "unit": "TK-201 저장탱크",
+      "description": "가스 누출 감지",
+      "risk_score": 55.0,
+      "risk_level": "경고",
+      "predicted_accident": "공정 이상(복합)",
+      "reasons": [
+        "가스 누출 심각(85.0ppm/25.0ppm)"
+      ],
+      "recommended_actions": [
+        "부하감축 및 현장점검",
+        "누출원 차단/환기 및 가스감지기 경보 확인"
+      ],
+      "metrics": {
+        "temperature_c": 45.0,
+        "temp_limit_c": 80.0,
+        "pressure_bar": 1.2,
+        "pressure_limit_bar": 2.0,
+        "gas_leak_ppm": 85.0,
+        "vibration_mm_s": 1.2,
+        "flow_ratio": 1.0,
+        "level_pct": 55.0
+      },
+      "rank": 1
+    },
+    {
+      "id": "S-02",
+      "unit": "R-102 반응기",
+      "description": "온도/압력 동시 상승",
+      "risk_score": 54.0,
+      "risk_level": "경고",
+      "predicted_accident": "과압 파열/폭발",
+      "reasons": [
+        "온도 상한 근접/초과(210.0C/200.0C)",
+        "압력 상한 근접/초과(10.8bar/10.0bar)",
+        "온도-압력 동시 상승(복합위험)"
+      ],
+      "recommended_actions": [
+        "부하감축 및 현장점검",
+        "압력방출장치(PSV) 상태 확인 및 감압 운전",
+        "냉각수/열교환기 점검 및 반응기 온도 제어"
+      ],
+      "metrics": {
+        "temperature_c": 210.0,
+        "temp_limit_c": 200.0,
+        "pressure_bar": 10.8,
+        "pressure_limit_bar": 10.0,
+        "gas_leak_ppm": 5.0,
+        "vibration_mm_s": 4.0,
+        "flow_ratio": 0.9,
+        "level_pct": 72.0
+      },
+      "rank": 2
+    },
+    {
+      "id": "S-04",
+      "unit": "P-301 펌프",
+      "description": "진동 증가 및 유량 저하",
+      "risk_score": 27.0,
+      "risk_level": "주의",
+      "predicted_accident": "냉각실패/열폭주",
+      "reasons": [
+        "진동 위험(11.5/7.1mm/s)",
+        "유량 저하(20%)"
+      ],
+      "recommended_actions": [
+        "모니터링 강화/원인점검",
+        "펌프/밸브/라인 막힘 점검",
+        "회전체 정렬/베어링 점검 및 정지 준비"
+      ],
+      "metrics": {
+        "temperature_c": 75.0,
+        "temp_limit_c": 90.0,
+        "pressure_bar": 4.2,
+        "pressure_limit_bar": 6.0,
+        "gas_leak_ppm": 3.0,
+        "vibration_mm_s": 11.5,
+        "flow_ratio": 0.2,
+        "level_pct": 40.0
+      },
+      "rank": 3
+    },
+    {
+      "id": "S-05",
+      "unit": "TK-301 원료탱크",
+      "description": "레벨 상한 근접",
+      "risk_score": 12.0,
+      "risk_level": "정상",
+      "predicted_accident": "탱크 오버플로/드레인 이상",
+      "reasons": [
+        "레벨 상한 위험(97.0%)"
+      ],
+      "recommended_actions": [
+        "정상 운전 유지"
+      ],
+      "metrics": {
+        "temperature_c": 35.0,
+        "temp_limit_c": 70.0,
+        "pressure_bar": 1.0,
+        "pressure_limit_bar": 2.0,
+        "gas_leak_ppm": 0.0,
+        "vibration_mm_s": 1.0,
+        "flow_ratio": 1.1,
+        "level_pct": 97.0
+      },
+      "rank": 4
+    },
+    {
+      "id": "S-01",
+      "unit": "R-101 반응기",
+      "description": "정상 운전",
+      "risk_score": 10.0,
+      "risk_level": "정상",
+      "predicted_accident": "없음",
+      "reasons": [
+        "온도 상승 주의(180.0C/200.0C)"
+      ],
+      "recommended_actions": [
+        "정상 운전 유지"
+      ],
+      "metrics": {
+        "temperature_c": 180.0,
+        "temp_limit_c": 200.0,
+        "pressure_bar": 8.5,
+        "pressure_limit_bar": 10.0,
+        "gas_leak_ppm": 2.0,
+        "vibration_mm_s": 3.2,
+        "flow_ratio": 1.0,
+        "level_pct": 60.0
+      },
+      "rank": 5
+    }
+  ],
+  "summary_ko": "OO 화학공장 공정안전 모니터링 공정 위험예측: 5건 중 긴급 0건, 경고 2건. 최우선: TK-201 저장탱크(경고, 55.0점, 공정 이상(복합))."
+}
