@@ -1,0 +1,46 @@
+{
+  "system": "PCB 패턴 자동배선",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "회로 nets-01",
+      "name": "회로 nets #1",
+      "uncovered": 44.0,
+      "via_count": 264.0,
+      "length_mm": 17.6,
+      "drc_errors": 26.4
+    },
+    {
+      "id": "회로 nets-02",
+      "name": "회로 nets #2",
+      "uncovered": 21.5,
+      "via_count": 153.0,
+      "length_mm": 7.0,
+      "drc_errors": 12.9
+    },
+    {
+      "id": "회로 nets-03",
+      "name": "회로 nets #3",
+      "uncovered": 25.5,
+      "via_count": 105.0,
+      "length_mm": 8.6,
+      "drc_errors": 15.3
+    },
+    {
+      "id": "회로 nets-04",
+      "name": "회로 nets #4",
+      "uncovered": 17.5,
+      "via_count": 129.0,
+      "length_mm": 10.2,
+      "drc_errors": 10.5
+    },
+    {
+      "id": "회로 nets-05",
+      "name": "회로 nets #5",
+      "uncovered": 21.5,
+      "via_count": 153.0,
+      "length_mm": 7.0,
+      "drc_errors": 12.9
+    }
+  ]
+}

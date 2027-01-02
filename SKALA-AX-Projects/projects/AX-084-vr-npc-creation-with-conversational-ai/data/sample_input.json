@@ -1,0 +1,45 @@
+{
+  "system": "대화형 AI VR NPC",
+  "items": [
+    {
+      "id": "NPC-01",
+      "name": "NPC #1",
+      "persona": "Y",
+      "guardrail": "Y",
+      "latency_budget": 400.0,
+      "state_memory": "Y"
+    },
+    {
+      "id": "NPC-02",
+      "name": "NPC #2",
+      "persona": "N",
+      "guardrail": "N",
+      "latency_budget": 2400.0,
+      "state_memory": "N"
+    },
+    {
+      "id": "NPC-03",
+      "name": "NPC #3",
+      "persona": "N",
+      "guardrail": "Y",
+      "latency_budget": 400.0,
+      "state_memory": "Y"
+    },
+    {
+      "id": "NPC-04",
+      "name": "NPC #4",
+      "persona": "Y",
+      "guardrail": "Y",
+      "latency_budget": 400.0,
+      "state_memory": "Y"
+    },
+    {
+      "id": "NPC-05",
+      "name": "NPC #5",
+      "persona": "Y",
+      "guardrail": "Y",
+      "latency_budget": 400.0,
+      "state_memory": "Y"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "system": "네트워크 보안 설계",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "구간-01",
+      "name": "구간 #1",
+      "open_ports": 44.0,
+      "legacy_proto": 8.8,
+      "acl_gaps": 17.6,
+      "exposure": 8.8
+    },
+    {
+      "id": "구간-02",
+      "name": "구간 #2",
+      "open_ports": 21.5,
+      "legacy_proto": 5.1,
+      "acl_gaps": 7.0,
+      "exposure": 4.3
+    },
+    {
+      "id": "구간-03",
+      "name": "구간 #3",
+      "open_ports": 25.5,
+      "legacy_proto": 3.5,
+      "acl_gaps": 8.6,
+      "exposure": 5.1
+    },
+    {
+      "id": "구간-04",
+      "name": "구간 #4",
+      "open_ports": 17.5,
+      "legacy_proto": 4.3,
+      "acl_gaps": 10.2,
+      "exposure": 3.5
+    },
+    {
+      "id": "구간-05",
+      "name": "구간 #5",
+      "open_ports": 21.5,
+      "legacy_proto": 5.1,
+      "acl_gaps": 7.0,
+      "exposure": 4.3
+    }
+  ]
+}

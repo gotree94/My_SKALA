@@ -1,0 +1,311 @@
+{
+  "system": "네트워크 보안솔루션 운영",
+  "baseline_runs": 6,
+  "zscore_threshold": 2.5,
+  "entities": [
+    {
+      "id": "장비-01",
+      "name": "장비 #1",
+      "runs": [
+        {
+          "ts": "T00",
+          "attack_hits": 70.0,
+          "blocked_pps": 1700.4,
+          "cpu_pct": 20.8,
+          "policy_changes": 4.2
+        },
+        {
+          "ts": "T01",
+          "attack_hits": 70.4,
+          "blocked_pps": 1700.8,
+          "cpu_pct": 20.0,
+          "policy_changes": 4.6
+        },
+        {
+          "ts": "T02",
+          "attack_hits": 70.8,
+          "blocked_pps": 1700.0,
+          "cpu_pct": 20.4,
+          "policy_changes": 5.0
+        },
+        {
+          "ts": "T03",
+          "attack_hits": 70.0,
+          "blocked_pps": 1700.4,
+          "cpu_pct": 20.8,
+          "policy_changes": 4.2
+        },
+        {
+          "ts": "T04",
+          "attack_hits": 70.4,
+          "blocked_pps": 1700.8,
+          "cpu_pct": 20.0,
+          "policy_changes": 4.6
+        },
+        {
+          "ts": "T05",
+          "attack_hits": 70.8,
+          "blocked_pps": 1700.0,
+          "cpu_pct": 20.4,
+          "policy_changes": 5.0
+        },
+        {
+          "ts": "T06",
+          "attack_hits": 70.0,
+          "blocked_pps": 1700.4,
+          "cpu_pct": 20.8,
+          "policy_changes": 4.2
+        },
+        {
+          "ts": "T07",
+          "attack_hits": 70.4,
+          "blocked_pps": 1700.8,
+          "cpu_pct": 20.0,
+          "policy_changes": 4.6
+        },
+        {
+          "ts": "T08",
+          "attack_hits": 70.8,
+          "blocked_pps": 1700.0,
+          "cpu_pct": 20.4,
+          "policy_changes": 5.0
+        },
+        {
+          "ts": "T09",
+          "attack_hits": 70.0,
+          "blocked_pps": 1700.4,
+          "cpu_pct": 20.8,
+          "policy_changes": 4.2
+        }
+      ]
+    },
+    {
+      "id": "장비-02",
+      "name": "장비 #2",
+      "runs": [
+        {
+          "ts": "T00",
+          "attack_hits": 85.4,
+          "blocked_pps": 2000.8,
+          "cpu_pct": 14.0,
+          "policy_changes": 5.5
+        },
+        {
+          "ts": "T01",
+          "attack_hits": 85.8,
+          "blocked_pps": 2000.0,
+          "cpu_pct": 14.4,
+          "policy_changes": 5.9
+        },
+        {
+          "ts": "T02",
+          "attack_hits": 85.0,
+          "blocked_pps": 2000.4,
+          "cpu_pct": 14.8,
+          "policy_changes": 5.1
+        },
+        {
+          "ts": "T03",
+          "attack_hits": 85.4,
+          "blocked_pps": 2000.8,
+          "cpu_pct": 14.0,
+          "policy_changes": 5.5
+        },
+        {
+          "ts": "T04",
+          "attack_hits": 85.8,
+          "blocked_pps": 2000.0,
+          "cpu_pct": 14.4,
+          "policy_changes": 5.9
+        },
+        {
+          "ts": "T05",
+          "attack_hits": 85.0,
+          "blocked_pps": 2000.4,
+          "cpu_pct": 14.8,
+          "policy_changes": 5.1
+        },
+        {
+          "ts": "T06",
+          "attack_hits": 85.4,
+          "blocked_pps": 2000.8,
+          "cpu_pct": 14.0,
+          "policy_changes": 5.5
+        },
+        {
+          "ts": "T07",
+          "attack_hits": 85.8,
+          "blocked_pps": 2000.0,
+          "cpu_pct": 14.4,
+          "policy_changes": 5.9
+        },
+        {
+          "ts": "T08",
+          "attack_hits": 85.0,
+          "blocked_pps": 2000.4,
+          "cpu_pct": 14.8,
+          "policy_changes": 5.1
+        },
+        {
+          "ts": "T09",
+          "attack_hits": 85.4,
+          "blocked_pps": 2000.8,
+          "cpu_pct": 14.0,
+          "policy_changes": 5.5
+        }
+      ]
+    },
+    {
+      "id": "장비-03",
+      "name": "장비 #3",
+      "runs": [
+        {
+          "ts": "T00",
+          "attack_hits": 100.8,
+          "blocked_pps": 1400.0,
+          "cpu_pct": 17.4,
+          "policy_changes": 6.8
+        },
+        {
+          "ts": "T01",
+          "attack_hits": 100.0,
+          "blocked_pps": 1400.4,
+          "cpu_pct": 17.8,
+          "policy_changes": 6.0
+        },
+        {
+          "ts": "T02",
+          "attack_hits": 100.4,
+          "blocked_pps": 1400.8,
+          "cpu_pct": 17.0,
+          "policy_changes": 6.4
+        },
+        {
+          "ts": "T03",
+          "attack_hits": 100.8,
+          "blocked_pps": 1400.0,
+          "cpu_pct": 17.4,
+          "policy_changes": 6.8
+        },
+        {
+          "ts": "T04",
+          "attack_hits": 100.0,
+          "blocked_pps": 1400.4,
+          "cpu_pct": 17.8,
+          "policy_changes": 6.0
+        },
+        {
+          "ts": "T05",
+          "attack_hits": 100.4,
+          "blocked_pps": 1400.8,
+          "cpu_pct": 17.0,
+          "policy_changes": 6.4
+        },
+        {
+          "ts": "T06",
+          "attack_hits": 100.8,
+          "blocked_pps": 1400.0,
+          "cpu_pct": 17.4,
+          "policy_changes": 6.8
+        },
+        {
+          "ts": "T07",
+          "attack_hits": 100.0,
+          "blocked_pps": 1400.4,
+          "cpu_pct": 17.8,
+          "policy_changes": 6.0
+        },
+        {
+          "ts": "T08",
+          "attack_hits": 460.0,
+          "blocked_pps": 1400.8,
+          "cpu_pct": 17.0,
+          "policy_changes": 6.4
+        },
+        {
+          "ts": "T09",
+          "attack_hits": 460.0,
+          "blocked_pps": 1400.0,
+          "cpu_pct": 17.4,
+          "policy_changes": 6.8
+        }
+      ]
+    },
+    {
+      "id": "장비-04",
+      "name": "장비 #4",
+      "runs": [
+        {
+          "ts": "T00",
+          "attack_hits": 70.0,
+          "blocked_pps": 1700.4,
+          "cpu_pct": 20.8,
+          "policy_changes": 4.2
+        },
+        {
+          "ts": "T01",
+          "attack_hits": 70.4,
+          "blocked_pps": 1700.8,
+          "cpu_pct": 20.0,
+          "policy_changes": 4.6
+        },
+        {
+          "ts": "T02",
+          "attack_hits": 70.8,
+          "blocked_pps": 1700.0,
+          "cpu_pct": 20.4,
+          "policy_changes": 5.0
+        },
+        {
+          "ts": "T03",
+          "attack_hits": 70.0,
+          "blocked_pps": 1700.4,
+          "cpu_pct": 20.8,
+          "policy_changes": 4.2
+        },
+        {
+          "ts": "T04",
+          "attack_hits": 70.4,
+          "blocked_pps": 1700.8,
+          "cpu_pct": 20.0,
+          "policy_changes": 4.6
+        },
+        {
+          "ts": "T05",
+          "attack_hits": 70.8,
+          "blocked_pps": 1700.0,
+          "cpu_pct": 20.4,
+          "policy_changes": 5.0
+        },
+        {
+          "ts": "T06",
+          "attack_hits": 70.0,
+          "blocked_pps": 1700.4,
+          "cpu_pct": 20.8,
+          "policy_changes": 4.2
+        },
+        {
+          "ts": "T07",
+          "attack_hits": 70.4,
+          "blocked_pps": 1700.8,
+          "cpu_pct": 20.0,
+          "policy_changes": 4.6
+        },
+        {
+          "ts": "T08",
+          "attack_hits": 70.8,
+          "blocked_pps": 9200.0,
+          "cpu_pct": 20.4,
+          "policy_changes": 5.0
+        },
+        {
+          "ts": "T09",
+          "attack_hits": 70.0,
+          "blocked_pps": 9200.0,
+          "cpu_pct": 20.8,
+          "policy_changes": 4.2
+        }
+      ]
+    }
+  ]
+}
