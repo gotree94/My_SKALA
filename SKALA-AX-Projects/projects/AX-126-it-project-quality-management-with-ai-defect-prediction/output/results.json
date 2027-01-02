@@ -1,0 +1,49 @@
+{
+  "project": "차세대 멤버십 시스템 구축",
+  "threshold": 0.65,
+  "module_count": 4,
+  "high_risk_count": 1,
+  "predictions": [
+    {
+      "module": "결제연동",
+      "probability": 0.76,
+      "grade": "고위험",
+      "top_drivers": [
+        "변경횟수",
+        "복잡도"
+      ],
+      "action": "집중 테스트/코드리뷰 강화, 릴리스 전 결함 밀도 점검"
+    },
+    {
+      "module": "포인트정산",
+      "probability": 0.52,
+      "grade": "주의",
+      "top_drivers": [
+        "변경횟수",
+        "복잡도"
+      ],
+      "action": "회귀테스트 보강 및 변경 단위 축소"
+    },
+    {
+      "module": "회원가입",
+      "probability": 0.512,
+      "grade": "주의",
+      "top_drivers": [
+        "변경횟수",
+        "과거결함"
+      ],
+      "action": "회귀테스트 보강 및 변경 단위 축소"
+    },
+    {
+      "module": "알림발송",
+      "probability": 0.163,
+      "grade": "정상",
+      "top_drivers": [
+        "변경횟수",
+        "복잡도"
+      ],
+      "action": "현행 품질 게이트 유지"
+    }
+  ],
+  "summary_ko": "차세대 멤버십 시스템 구축 품질/결함예측: 4개 모듈 중 고위험 1건, 최고 결제연동(0.76)."
+}

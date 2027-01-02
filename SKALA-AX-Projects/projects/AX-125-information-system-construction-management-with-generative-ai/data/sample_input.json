@@ -1,0 +1,64 @@
+{
+  "system": "전자결재 정보시스템 구축",
+  "phases": [
+    {
+      "id": "P1",
+      "name": "요구사항정의",
+      "planned_w": 2,
+      "actual_w": 2,
+      "deliverables": [
+        "요구사항정의서",
+        "승인"
+      ],
+      "issues": []
+    },
+    {
+      "id": "P2",
+      "name": "설계",
+      "planned_w": 3,
+      "actual_w": 4,
+      "deliverables": [
+        "아키텍처설계서",
+        "DB설계서"
+      ],
+      "issues": [
+        "인터페이스 범위 변경"
+      ]
+    },
+    {
+      "id": "P3",
+      "name": "구현",
+      "planned_w": 6,
+      "actual_w": 7,
+      "deliverables": [
+        "소스",
+        "단위테스트"
+      ],
+      "issues": [
+        "결재엔진 성능 재검토"
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "시험",
+      "planned_w": 3,
+      "actual_w": 0,
+      "deliverables": [
+        "통합시험성적서"
+      ],
+      "issues": []
+    },
+    {
+      "id": "P5",
+      "name": "배포/인수",
+      "planned_w": 2,
+      "actual_w": 0,
+      "deliverables": [
+        "인수인계서",
+        "운영매뉴얼"
+      ],
+      "issues": []
+    }
+  ],
+  "milestone_date": "2027-02-28"
+}

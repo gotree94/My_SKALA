@@ -1,0 +1,37 @@
+{
+  "project": "스마트팩토리 MES 고도화",
+  "period": "2027-01주",
+  "audience": "경영진",
+  "plan_progress_pct": 45,
+  "actual_progress_pct": 38,
+  "budget_plan_m": 120,
+  "budget_spent_m": 55,
+  "milestones": [
+    {
+      "name": "기능설계 완료",
+      "done": true
+    },
+    {
+      "name": "interface 연동",
+      "done": false
+    },
+    {
+      "name": "파일럿 배포",
+      "done": false
+    }
+  ],
+  "issues": [
+    {
+      "level": "HIGH",
+      "text": "설비 인터페이스 사양 지연 확정"
+    },
+    {
+      "level": "MED",
+      "text": "테스트 환경 서버 증설 필요"
+    }
+  ],
+  "next_actions": [
+    "인터페이스 사양 확정 워크숍",
+    "테스트 환경 증설 요청"
+  ]
+}

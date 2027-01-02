@@ -1,0 +1,42 @@
+{
+  "project": "차세대 멤버십 시스템 구축",
+  "threshold": 0.65,
+  "modules": [
+    {
+      "name": "회원가입",
+      "size_kloc": 3.2,
+      "complexity": 4,
+      "changes": 12,
+      "prior_defects": 5,
+      "test_coverage_pct": 62,
+      "review_issues": 3
+    },
+    {
+      "name": "포인트정산",
+      "size_kloc": 5.8,
+      "complexity": 8,
+      "changes": 9,
+      "prior_defects": 2,
+      "test_coverage_pct": 85,
+      "review_issues": 1
+    },
+    {
+      "name": "결제연동",
+      "size_kloc": 4.1,
+      "complexity": 7,
+      "changes": 18,
+      "prior_defects": 7,
+      "test_coverage_pct": 48,
+      "review_issues": 5
+    },
+    {
+      "name": "알림발송",
+      "size_kloc": 1.5,
+      "complexity": 2,
+      "changes": 4,
+      "prior_defects": 1,
+      "test_coverage_pct": 90,
+      "review_issues": 0
+    }
+  ]
+}
