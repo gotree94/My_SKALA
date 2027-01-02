@@ -70,78 +70,78 @@ SKALA AX(AI 전환) 아이디어를 하나씩 구현하기 위한 마스터 목�
 | AX-059 | AI 정렬검사 기반 TSV 칩적층·마이크로범핑 | 전자/반도체 | in_progress | `AX-059-tsv-chip-stacking-and-microbumping-with-ai-alignment-inspection` |
 | AX-060 | AI 타이밍예측 기반 자동 배치·배선 레이아웃 | 전자/반도체 | in_progress | `AX-060-auto-place-and-route-layout-with-ai-timing-prediction` |
 | AX-061 | AI 분류·예측 기반 자동제어시스템 고장진단 | 제어/자동화 | in_progress | `AX-061-auto-control-system-fault-diagnosis-with-ai-classification-prediction` |
-| AX-062 | AI 로그분석 기반 시퀀스·인터록 회로분석 | 제어/자동화 | backlog | `AX-062-sequence-and-interlock-circuit-analysis-with-ai-log-analysis` |
-| AX-063 | AI 보전주기 예측 기반 예방보전 계획 | 제어/자동화 | backlog | `AX-063-preventive-maintenance-plan-with-ai-maintenance-cycle-prediction` |
-| AX-064 | AI 충전수요 예측 기반 전기차 충전시설 설계 | 전기/에너지/제어 | backlog | `AX-064-ev-charging-facility-design-with-ai-demand-prediction` |
-| AX-065 | AI 충전수요 예측 활용 전기차 충전장치 시공 | 전기/에너지/제어 | backlog | `AX-065-ev-charger-construction-with-ai-demand-prediction` |
-| AX-066 | AI 간섭 분류 활용 전기BIM 간섭검토 및 물량산출 | 전기/에너지/제어 | backlog | `AX-066-electrical-bim-clash-review-and-quantity-with-ai-classification` |
-| AX-067 | AI 대리모델 활용 전력변환회로 시뮬레이션 | 전기/에너지/제어 | backlog | `AX-067-power-conversion-circuit-simulation-with-ai-surrogate-model` |
-| AX-068 | 코드생성 AI 활용 전력변환장치 펌웨어 및 회로 설계 | 전기/에너지/제어 | backlog | `AX-068-power-converter-firmware-and-circuit-design-with-ai-codegen` |
-| AX-069 | AI 객체인식 연동 CCTV 및 정보통신설비 시공 | 통신/설비 | backlog | `AX-069-cctv-and-ict-facility-construction-with-ai-object-recognition` |
-| AX-070 | AI 이상탐지 연동 계측제어와 중앙감시설비 시공 | 전기/에너지/제어 | backlog | `AX-070-instrumentation-and-central-monitoring-construction-with-ai-anomaly-detection` |
-| AX-071 | AI 원인 추정 활용 제어시스템 오동작 및 계기오차 분석 | 전기/에너지/제어 | backlog | `AX-071-control-system-malfunction-and-instrument-error-analysis-with-ai` |
-| AX-072 | DCS, DDC 감시반 정비와 AI 조기 경보 | 전기/에너지/제어 | backlog | `AX-072-dcs-ddc-monitoring-panel-maintenance-with-ai-early-warning` |
-| AX-073 | AI 열화예측으로 축전지설비 시운전검사 | 전기/에너지/제어 | backlog | `AX-073-battery-system-commissioning-inspection-with-ai-deterioration-prediction` |
-| AX-074 | 태양광설비 시공, 해체와 AI 결함탐지 | 전기/에너지/제어 | backlog | `AX-074-solar-facility-construction-decommissioning-with-ai-defect-detection` |
-| AX-075 | AI 영상검사 활용 반도체 패키지 조립 | 반도체 | backlog | `AX-075-semiconductor-package-assembly-with-ai-vision-inspection` |
-| AX-076 | 풍력발전설비 전기공사와 AI 운전진단 시운전 | 전기/에너지/제어 | backlog | `AX-076-wind-power-electrical-work-and-commissioning-with-ai-operation-diagnosis` |
-| AX-077 | 생성형 AI 활용 PLC 래더 프로그래밍 및 시운전 | 전기/에너지/제어 | backlog | `AX-077-plc-ladder-programming-and-commissioning-with-generative-ai` |
-| AX-078 | AI 매뉴얼 검색 활용 PLC 확장모듈 통신 설정 | 전기/에너지/제어 | backlog | `AX-078-plc-expansion-module-comm-config-with-ai-manual-search` |
-| AX-079 | 하드웨어 시험 계측값 AI 이상 판정 | 하드웨어/임베디드 | backlog | `AX-079-hardware-test-measurement-anomaly-judgement-with-ai` |
-| AX-080 | AI 대체부품 추천으로 하드웨어 부품 선정 | 하드웨어/임베디드 | backlog | `AX-080-hardware-part-selection-with-ai-replacement-recommendation` |
-| AX-081 | 하드웨어 회로설계 AI 오류 탐지 | 하드웨어/임베디드 | backlog | `AX-081-hardware-circuit-design-error-detection-with-ai` |
-| AX-082 | AI 자동배선 활용 PCB 패턴 설계 및 제작 의뢰 | 하드웨어/임베디드 | backlog | `AX-082-pcb-pattern-design-and-fabrication-with-ai-auto-routing` |
-| AX-083 | AI 연쇄경보 분석으로 HMI 경보와 트렌드 운영 | 전기/에너지/제어 | backlog | `AX-083-hmi-alarm-and-trend-operation-with-ai-cascade-analysis` |
-| AX-084 | 대화형 AI로 만드는 가상현실 NPC | 소프트웨어/IT | backlog | `AX-084-vr-npc-creation-with-conversational-ai` |
-| AX-085 | AI 트래픽분석 활용 네트워크 보안 설계 및 구현 | 보안/네트워크 | backlog | `AX-085-network-security-design-and-implementation-with-ai-traffic-analysis` |
-| AX-086 | 네트워크 보안솔루션 운영과 AI 이상탐지 | 보안/네트워크 | backlog | `AX-086-network-security-solution-operation-with-ai-anomaly-detection` |
-| AX-087 | VR 서버 및 P2P 통신 AI 이상탐지 | 보안/네트워크 | backlog | `AX-087-vr-server-and-p2p-communication-with-ai-anomaly-detection` |
-| AX-088 | AI 튜닝안으로 다듬는 데이터 조작 프로시저 | 소프트웨어/IT | backlog | `AX-088-data-procedure-tuning-with-ai-recommendation` |
-| AX-089 | 데이터 전환 정합성 AI 이상탐지 | 소프트웨어/IT | backlog | `AX-089-data-migration-integrity-check-with-ai-anomaly-detection` |
-| AX-090 | AI 매핑 초안 활용 데이터 변환 설계서 작성 | 소프트웨어/IT | backlog | `AX-090-data-conversion-spec-authoring-with-ai-mapping-draft` |
-| AX-091 | AI 로그분석으로 SQL, 인덱스 성능개선 | 소프트웨어/IT | backlog | `AX-091-sql-index-performance-improvement-with-ai-log-analysis` |
-| AX-092 | 디바이스 드라이버 구현과 생성형 AI | 하드웨어/임베디드 | backlog | `AX-092-device-driver-implementation-with-generative-ai` |
-| AX-093 | 생성형 AI로 짜는 모의해킹 시나리오 | 보안/네트워크 | backlog | `AX-093-penetration-testing-scenario-with-generative-ai` |
-| AX-094 | CCTV AI 침입탐지로 물리 보안 운영 | 보안/네트워크 | backlog | `AX-094-physical-security-operation-with-cctv-ai-intrusion-detection` |
-| AX-095 | AI 위험분석 활용 정보보호 통제방안 수립 | 보안/네트워크 | backlog | `AX-095-information-security-control-plan-with-ai-risk-analysis` |
-| AX-096 | 보안취약점 진단 AI 위험순위 | 보안/네트워크 | backlog | `AX-096-vulnerability-assessment-with-ai-risk-priority` |
-| AX-097 | AI 코딩도구 활용 서버 및 배치 프로그램 구현 | 소프트웨어/IT | backlog | `AX-097-server-and-batch-program-implementation-with-ai-coding-assistant` |
-| AX-098 | AI 침해탐지를 붙인 서버 시스템 보안 구현 | 보안/네트워크 | backlog | `AX-098-server-system-security-with-ai-intrusion-detection` |
-| AX-099 | 시스템 보안 운영 AI 악성탐지 | 보안/네트워크 | backlog | `AX-099-system-security-operation-with-ai-malware-detection` |
-| AX-100 | 생성형 AI로 하는 소스 코드 리팩토링 | 소프트웨어/IT | backlog | `AX-100-source-code-refactoring-with-generative-ai` |
-| AX-101 | AI 실패진단 활용 애플리케이션 빌드 및 배포 | 소프트웨어/IT | backlog | `AX-101-application-build-and-deployment-with-ai-failure-diagnosis` |
-| AX-102 | 애플리케이션 보안 운영과 AI 차단규칙 | 소프트웨어/IT | backlog | `AX-102-application-security-operation-with-ai-blocking-rules` |
-| AX-103 | 생성형 AI 기반 요구사항 분석 및 SRS 작성 | 소프트웨어/IT | backlog | `AX-103-requirements-analysis-and-srs-authoring-with-generative-ai` |
-| AX-104 | 애플리케이션 테스트 관리의 AI 결함예측 | 소프트웨어/IT | backlog | `AX-104-application-test-management-with-ai-defect-prediction` |
-| AX-105 | 엣지컴퓨팅 데이터 라벨링과 AI 학습 | 소프트웨어/IT | backlog | `AX-105-edge-computing-data-labeling-and-ai-training` |
-| AX-106 | 엣지컴퓨팅 AI 모델 적용방안 설계 | 소프트웨어/IT | backlog | `AX-106-edge-computing-ai-model-application-design` |
-| AX-107 | 오픈 플랫폼 디바이스 제어와 경량 AI | 소프트웨어/IT | backlog | `AX-107-open-platform-device-control-with-lightweight-ai` |
-| AX-108 | 생성형 AI 활용 모듈 간 인터페이스 구현 | 소프트웨어/IT | backlog | `AX-108-module-interface-implementation-with-generative-ai` |
-| AX-109 | 생성형 AI로 짜는 임베디드 애플리케이션 모듈 | 소프트웨어/IT | backlog | `AX-109-embedded-application-module-with-generative-ai` |
-| AX-110 | AI 배치추천으로 가상화 인프라 구축 | 소프트웨어/IT | backlog | `AX-110-virtualization-infrastructure-build-with-ai-placement-recommendation` |
-| AX-111 | 클라우드 보안 검증 AI 위협탐지 | 보안/네트워크 | backlog | `AX-111-cloud-security-verification-with-ai-threat-detection` |
-| AX-112 | AI 장애예측 활용 클라우드 플랫폼 유지보수 | 소프트웨어/IT | backlog | `AX-112-cloud-platform-maintenance-with-ai-failure-prediction` |
-| AX-113 | AI 로그분석 활용 내외부 연계 모듈 구현 | 소프트웨어/IT | backlog | `AX-113-internal-external-integration-module-with-ai-log-analysis` |
-| AX-114 | AI 코드리뷰 활용 펌웨어 구현 및 인스펙션 | 하드웨어/임베디드 | backlog | `AX-114-firmware-implementation-and-inspection-with-ai-code-review` |
-| AX-115 | 언어별 라이브러리 선정과 AI 추천 | 소프트웨어/IT | backlog | `AX-115-library-selection-by-language-with-ai-recommendation` |
-| AX-116 | 생성형 AI로 오류를 고치는 프로그래밍 입문 | 소프트웨어/IT | backlog | `AX-116-programming-basics-fixing-errors-with-generative-ai` |
-| AX-117 | 화면 및 폼 흐름 구현과 접근성 AI 진단 | 소프트웨어/IT | backlog | `AX-117-screen-form-flow-implementation-with-ai-accessibility-diagnosis` |
-| AX-118 | 생성형 AI로 시안을 내는 UI 화면 설계 | 소프트웨어/IT | backlog | `AX-118-ui-screen-design-mockup-with-generative-ai` |
-| AX-119 | 생성형 AI로 3D 텍스쳐와 애니메이션 제작 | 소프트웨어/IT | backlog | `AX-119-3d-texture-and-animation-creation-with-generative-ai` |
-| AX-120 | AI 유출탐지 활용 DB보안 설계 및 구현 | 보안/네트워크 | backlog | `AX-120-db-security-design-and-implementation-with-ai-leak-detection` |
-| AX-121 | IT프로젝트 보안 통제와 AI 접근분석 | 소프트웨어/IT | backlog | `AX-121-it-project-security-control-with-ai-access-analysis` |
-| AX-122 | IT프로젝트 위험 통제 AI 조기경보 | 소프트웨어/IT | backlog | `AX-122-it-project-risk-control-with-ai-early-warning` |
-| AX-123 | 생성형 AI로 쓰는 IT프로젝트 상황보고서 | 소프트웨어/IT | backlog | `AX-123-it-project-status-report-with-generative-ai` |
-| AX-124 | AI 지연예측 활용 IT프로젝트 일정 통제 | 소프트웨어/IT | backlog | `AX-124-it-project-schedule-control-with-ai-delay-prediction` |
-| AX-125 | 생성형 AI로 하는 정보시스템 구축관리 | 소프트웨어/IT | backlog | `AX-125-information-system-construction-management-with-generative-ai` |
-| AX-126 | IT프로젝트 품질관리와 AI 결함예측 | 소프트웨어/IT | backlog | `AX-126-it-project-quality-management-with-ai-defect-prediction` |
-| AX-127 | 생성형 AI로 짜는 프로시저, 트리거 SQL | 소프트웨어/IT | backlog | `AX-127-procedure-and-trigger-sql-with-generative-ai` |
-| AX-128 | 생성형 AI로 쓰는 조인, 뷰 SQL | 소프트웨어/IT | backlog | `AX-128-join-and-view-sql-with-generative-ai` |
-| AX-129 | AI 정적분석 활용 SW개발 보안약점 수정 및 시험 | 소프트웨어/IT | backlog | `AX-129-sw-security-weakness-fix-and-test-with-ai-static-analysis` |
-| AX-130 | 생성형 AI 활용 SW아키텍처 접근법 결정 | 소프트웨어/IT | backlog | `AX-130-sw-architecture-approach-decision-with-generative-ai` |
-| AX-131 | AI 코드 분석 활용 현행 아키텍처 요구사항 명세 | 소프트웨어/IT | backlog | `AX-131-as-is-architecture-requirements-with-ai-code-analysis` |
-| AX-132 | AI 코딩 보조 활용 SW아키텍처 구현 및 단위 테스트 | 소프트웨어/IT | backlog | `AX-132-sw-architecture-implementation-and-unit-test-with-ai-coding-assist` |
-| AX-133 | SW아키텍처 통합, 시스템 테스트와 AI 이상탐지 | 소프트웨어/IT | backlog | `AX-133-sw-architecture-integration-system-test-with-ai-anomaly-detection` |
+| AX-062 | AI 로그분석 기반 시퀀스·인터록 회로분석 | 제어/자동화 | in_progress | `AX-062-sequence-and-interlock-circuit-analysis-with-ai-log-analysis` |
+| AX-063 | AI 보전주기 예측 기반 예방보전 계획 | 제어/자동화 | in_progress | `AX-063-preventive-maintenance-plan-with-ai-maintenance-cycle-prediction` |
+| AX-064 | AI 충전수요 예측 기반 전기차 충전시설 설계 | 전기/에너지/제어 | in_progress | `AX-064-ev-charging-facility-design-with-ai-demand-prediction` |
+| AX-065 | AI 충전수요 예측 활용 전기차 충전장치 시공 | 전기/에너지/제어 | in_progress | `AX-065-ev-charger-construction-with-ai-demand-prediction` |
+| AX-066 | AI 간섭 분류 활용 전기BIM 간섭검토 및 물량산출 | 전기/에너지/제어 | in_progress | `AX-066-electrical-bim-clash-review-and-quantity-with-ai-classification` |
+| AX-067 | AI 대리모델 활용 전력변환회로 시뮬레이션 | 전기/에너지/제어 | in_progress | `AX-067-power-conversion-circuit-simulation-with-ai-surrogate-model` |
+| AX-068 | 코드생성 AI 활용 전력변환장치 펌웨어 및 회로 설계 | 전기/에너지/제어 | in_progress | `AX-068-power-converter-firmware-and-circuit-design-with-ai-codegen` |
+| AX-069 | AI 객체인식 연동 CCTV 및 정보통신설비 시공 | 통신/설비 | in_progress | `AX-069-cctv-and-ict-facility-construction-with-ai-object-recognition` |
+| AX-070 | AI 이상탐지 연동 계측제어와 중앙감시설비 시공 | 전기/에너지/제어 | in_progress | `AX-070-instrumentation-and-central-monitoring-construction-with-ai-anomaly-detection` |
+| AX-071 | AI 원인 추정 활용 제어시스템 오동작 및 계기오차 분석 | 전기/에너지/제어 | in_progress | `AX-071-control-system-malfunction-and-instrument-error-analysis-with-ai` |
+| AX-072 | DCS, DDC 감시반 정비와 AI 조기 경보 | 전기/에너지/제어 | in_progress | `AX-072-dcs-ddc-monitoring-panel-maintenance-with-ai-early-warning` |
+| AX-073 | AI 열화예측으로 축전지설비 시운전검사 | 전기/에너지/제어 | in_progress | `AX-073-battery-system-commissioning-inspection-with-ai-deterioration-prediction` |
+| AX-074 | 태양광설비 시공, 해체와 AI 결함탐지 | 전기/에너지/제어 | in_progress | `AX-074-solar-facility-construction-decommissioning-with-ai-defect-detection` |
+| AX-075 | AI 영상검사 활용 반도체 패키지 조립 | 반도체 | in_progress | `AX-075-semiconductor-package-assembly-with-ai-vision-inspection` |
+| AX-076 | 풍력발전설비 전기공사와 AI 운전진단 시운전 | 전기/에너지/제어 | in_progress | `AX-076-wind-power-electrical-work-and-commissioning-with-ai-operation-diagnosis` |
+| AX-077 | 생성형 AI 활용 PLC 래더 프로그래밍 및 시운전 | 전기/에너지/제어 | in_progress | `AX-077-plc-ladder-programming-and-commissioning-with-generative-ai` |
+| AX-078 | AI 매뉴얼 검색 활용 PLC 확장모듈 통신 설정 | 전기/에너지/제어 | in_progress | `AX-078-plc-expansion-module-comm-config-with-ai-manual-search` |
+| AX-079 | 하드웨어 시험 계측값 AI 이상 판정 | 하드웨어/임베디드 | in_progress | `AX-079-hardware-test-measurement-anomaly-judgement-with-ai` |
+| AX-080 | AI 대체부품 추천으로 하드웨어 부품 선정 | 하드웨어/임베디드 | in_progress | `AX-080-hardware-part-selection-with-ai-replacement-recommendation` |
+| AX-081 | 하드웨어 회로설계 AI 오류 탐지 | 하드웨어/임베디드 | in_progress | `AX-081-hardware-circuit-design-error-detection-with-ai` |
+| AX-082 | AI 자동배선 활용 PCB 패턴 설계 및 제작 의뢰 | 하드웨어/임베디드 | in_progress | `AX-082-pcb-pattern-design-and-fabrication-with-ai-auto-routing` |
+| AX-083 | AI 연쇄경보 분석으로 HMI 경보와 트렌드 운영 | 전기/에너지/제어 | in_progress | `AX-083-hmi-alarm-and-trend-operation-with-ai-cascade-analysis` |
+| AX-084 | 대화형 AI로 만드는 가상현실 NPC | 소프트웨어/IT | in_progress | `AX-084-vr-npc-creation-with-conversational-ai` |
+| AX-085 | AI 트래픽분석 활용 네트워크 보안 설계 및 구현 | 보안/네트워크 | in_progress | `AX-085-network-security-design-and-implementation-with-ai-traffic-analysis` |
+| AX-086 | 네트워크 보안솔루션 운영과 AI 이상탐지 | 보안/네트워크 | in_progress | `AX-086-network-security-solution-operation-with-ai-anomaly-detection` |
+| AX-087 | VR 서버 및 P2P 통신 AI 이상탐지 | 보안/네트워크 | in_progress | `AX-087-vr-server-and-p2p-communication-with-ai-anomaly-detection` |
+| AX-088 | AI 튜닝안으로 다듬는 데이터 조작 프로시저 | 소프트웨어/IT | in_progress | `AX-088-data-procedure-tuning-with-ai-recommendation` |
+| AX-089 | 데이터 전환 정합성 AI 이상탐지 | 소프트웨어/IT | in_progress | `AX-089-data-migration-integrity-check-with-ai-anomaly-detection` |
+| AX-090 | AI 매핑 초안 활용 데이터 변환 설계서 작성 | 소프트웨어/IT | in_progress | `AX-090-data-conversion-spec-authoring-with-ai-mapping-draft` |
+| AX-091 | AI 로그분석으로 SQL, 인덱스 성능개선 | 소프트웨어/IT | in_progress | `AX-091-sql-index-performance-improvement-with-ai-log-analysis` |
+| AX-092 | 디바이스 드라이버 구현과 생성형 AI | 하드웨어/임베디드 | in_progress | `AX-092-device-driver-implementation-with-generative-ai` |
+| AX-093 | 생성형 AI로 짜는 모의해킹 시나리오 | 보안/네트워크 | in_progress | `AX-093-penetration-testing-scenario-with-generative-ai` |
+| AX-094 | CCTV AI 침입탐지로 물리 보안 운영 | 보안/네트워크 | in_progress | `AX-094-physical-security-operation-with-cctv-ai-intrusion-detection` |
+| AX-095 | AI 위험분석 활용 정보보호 통제방안 수립 | 보안/네트워크 | in_progress | `AX-095-information-security-control-plan-with-ai-risk-analysis` |
+| AX-096 | 보안취약점 진단 AI 위험순위 | 보안/네트워크 | in_progress | `AX-096-vulnerability-assessment-with-ai-risk-priority` |
+| AX-097 | AI 코딩도구 활용 서버 및 배치 프로그램 구현 | 소프트웨어/IT | in_progress | `AX-097-server-and-batch-program-implementation-with-ai-coding-assistant` |
+| AX-098 | AI 침해탐지를 붙인 서버 시스템 보안 구현 | 보안/네트워크 | in_progress | `AX-098-server-system-security-with-ai-intrusion-detection` |
+| AX-099 | 시스템 보안 운영 AI 악성탐지 | 보안/네트워크 | in_progress | `AX-099-system-security-operation-with-ai-malware-detection` |
+| AX-100 | 생성형 AI로 하는 소스 코드 리팩토링 | 소프트웨어/IT | in_progress | `AX-100-source-code-refactoring-with-generative-ai` |
+| AX-101 | AI 실패진단 활용 애플리케이션 빌드 및 배포 | 소프트웨어/IT | in_progress | `AX-101-application-build-and-deployment-with-ai-failure-diagnosis` |
+| AX-102 | 애플리케이션 보안 운영과 AI 차단규칙 | 소프트웨어/IT | in_progress | `AX-102-application-security-operation-with-ai-blocking-rules` |
+| AX-103 | 생성형 AI 기반 요구사항 분석 및 SRS 작성 | 소프트웨어/IT | in_progress | `AX-103-requirements-analysis-and-srs-authoring-with-generative-ai` |
+| AX-104 | 애플리케이션 테스트 관리의 AI 결함예측 | 소프트웨어/IT | in_progress | `AX-104-application-test-management-with-ai-defect-prediction` |
+| AX-105 | 엣지컴퓨팅 데이터 라벨링과 AI 학습 | 소프트웨어/IT | in_progress | `AX-105-edge-computing-data-labeling-and-ai-training` |
+| AX-106 | 엣지컴퓨팅 AI 모델 적용방안 설계 | 소프트웨어/IT | in_progress | `AX-106-edge-computing-ai-model-application-design` |
+| AX-107 | 오픈 플랫폼 디바이스 제어와 경량 AI | 소프트웨어/IT | in_progress | `AX-107-open-platform-device-control-with-lightweight-ai` |
+| AX-108 | 생성형 AI 활용 모듈 간 인터페이스 구현 | 소프트웨어/IT | in_progress | `AX-108-module-interface-implementation-with-generative-ai` |
+| AX-109 | 생성형 AI로 짜는 임베디드 애플리케이션 모듈 | 소프트웨어/IT | in_progress | `AX-109-embedded-application-module-with-generative-ai` |
+| AX-110 | AI 배치추천으로 가상화 인프라 구축 | 소프트웨어/IT | in_progress | `AX-110-virtualization-infrastructure-build-with-ai-placement-recommendation` |
+| AX-111 | 클라우드 보안 검증 AI 위협탐지 | 보안/네트워크 | in_progress | `AX-111-cloud-security-verification-with-ai-threat-detection` |
+| AX-112 | AI 장애예측 활용 클라우드 플랫폼 유지보수 | 소프트웨어/IT | in_progress | `AX-112-cloud-platform-maintenance-with-ai-failure-prediction` |
+| AX-113 | AI 로그분석 활용 내외부 연계 모듈 구현 | 소프트웨어/IT | in_progress | `AX-113-internal-external-integration-module-with-ai-log-analysis` |
+| AX-114 | AI 코드리뷰 활용 펌웨어 구현 및 인스펙션 | 하드웨어/임베디드 | in_progress | `AX-114-firmware-implementation-and-inspection-with-ai-code-review` |
+| AX-115 | 언어별 라이브러리 선정과 AI 추천 | 소프트웨어/IT | in_progress | `AX-115-library-selection-by-language-with-ai-recommendation` |
+| AX-116 | 생성형 AI로 오류를 고치는 프로그래밍 입문 | 소프트웨어/IT | in_progress | `AX-116-programming-basics-fixing-errors-with-generative-ai` |
+| AX-117 | 화면 및 폼 흐름 구현과 접근성 AI 진단 | 소프트웨어/IT | in_progress | `AX-117-screen-form-flow-implementation-with-ai-accessibility-diagnosis` |
+| AX-118 | 생성형 AI로 시안을 내는 UI 화면 설계 | 소프트웨어/IT | in_progress | `AX-118-ui-screen-design-mockup-with-generative-ai` |
+| AX-119 | 생성형 AI로 3D 텍스쳐와 애니메이션 제작 | 소프트웨어/IT | in_progress | `AX-119-3d-texture-and-animation-creation-with-generative-ai` |
+| AX-120 | AI 유출탐지 활용 DB보안 설계 및 구현 | 보안/네트워크 | in_progress | `AX-120-db-security-design-and-implementation-with-ai-leak-detection` |
+| AX-121 | IT프로젝트 보안 통제와 AI 접근분석 | 소프트웨어/IT | in_progress | `AX-121-it-project-security-control-with-ai-access-analysis` |
+| AX-122 | IT프로젝트 위험 통제 AI 조기경보 | 소프트웨어/IT | in_progress | `AX-122-it-project-risk-control-with-ai-early-warning` |
+| AX-123 | 생성형 AI로 쓰는 IT프로젝트 상황보고서 | 소프트웨어/IT | in_progress | `AX-123-it-project-status-report-with-generative-ai` |
+| AX-124 | AI 지연예측 활용 IT프로젝트 일정 통제 | 소프트웨어/IT | in_progress | `AX-124-it-project-schedule-control-with-ai-delay-prediction` |
+| AX-125 | 생성형 AI로 하는 정보시스템 구축관리 | 소프트웨어/IT | in_progress | `AX-125-information-system-construction-management-with-generative-ai` |
+| AX-126 | IT프로젝트 품질관리와 AI 결함예측 | 소프트웨어/IT | in_progress | `AX-126-it-project-quality-management-with-ai-defect-prediction` |
+| AX-127 | 생성형 AI로 짜는 프로시저, 트리거 SQL | 소프트웨어/IT | in_progress | `AX-127-procedure-and-trigger-sql-with-generative-ai` |
+| AX-128 | 생성형 AI로 쓰는 조인, 뷰 SQL | 소프트웨어/IT | in_progress | `AX-128-join-and-view-sql-with-generative-ai` |
+| AX-129 | AI 정적분석 활용 SW개발 보안약점 수정 및 시험 | 소프트웨어/IT | in_progress | `AX-129-sw-security-weakness-fix-and-test-with-ai-static-analysis` |
+| AX-130 | 생성형 AI 활용 SW아키텍처 접근법 결정 | 소프트웨어/IT | in_progress | `AX-130-sw-architecture-approach-decision-with-generative-ai` |
+| AX-131 | AI 코드 분석 활용 현행 아키텍처 요구사항 명세 | 소프트웨어/IT | in_progress | `AX-131-as-is-architecture-requirements-with-ai-code-analysis` |
+| AX-132 | AI 코딩 보조 활용 SW아키텍처 구현 및 단위 테스트 | 소프트웨어/IT | in_progress | `AX-132-sw-architecture-implementation-and-unit-test-with-ai-coding-assist` |
+| AX-133 | SW아키텍처 통합, 시스템 테스트와 AI 이상탐지 | 소프트웨어/IT | in_progress | `AX-133-sw-architecture-integration-system-test-with-ai-anomaly-detection` |
 | 소프트웨어/IT | 37 |
 | 전기/에너지/제어 | 21 |
 | 반도체 | 19 |
