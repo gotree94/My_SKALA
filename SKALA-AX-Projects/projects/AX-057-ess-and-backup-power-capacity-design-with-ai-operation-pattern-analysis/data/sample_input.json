@@ -1,0 +1,8 @@
+﻿{
+  "site": "OO 데이터센터 A동",
+  "backup_hours": 2.0,
+  "critical_load_ratio": 0.4,
+  "depth_of_discharge": 0.9,
+  "efficiency": 0.95,
+  "load_profile_kw": [180,170,165,160,165,190,240,320,380,400,410,395,390,400,415,405,370,300,250,220,210,200,195,185]
+}

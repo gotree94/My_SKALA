@@ -1,0 +1,14 @@
+{
+  "site": "OO 데이터센터 A동",
+  "sample_count": 24,
+  "peak_kw": 415,
+  "avg_kw": 279.8,
+  "load_factor": 0.67,
+  "critical_kw": 166.0,
+  "backup_hours": 2.0,
+  "backup_energy_kwh": 332.0,
+  "peak_shave_energy_kwh": 390.2,
+  "ess_recommended_kwh": 456.4,
+  "pcs_power_kw": 166.0,
+  "summary_ko": "OO 데이터센터 A동 ESS 용량설계: 피크 415kW, 평균 280kW, 백업 2.0h 기준 권장 ESS 456kWh(백업 332kWh / 피크저감 390kWh)."
+}

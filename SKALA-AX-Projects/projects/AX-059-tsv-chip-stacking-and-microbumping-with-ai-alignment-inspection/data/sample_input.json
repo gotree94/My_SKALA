@@ -1,0 +1,13 @@
+﻿{
+  "package": "OO 3D HBM 스택",
+  "offset_limit_um": 3.0,
+  "resistance_limit_mohm": 50.0,
+  "bumps": [
+    {"id":"B001","stack":"DIE-1","offset_um":0.5,"resistance_mohm":18,"open":false},
+    {"id":"B002","stack":"DIE-1","offset_um":1.2,"resistance_mohm":22,"open":false},
+    {"id":"B003","stack":"DIE-2","offset_um":3.8,"resistance_mohm":25,"open":false},
+    {"id":"B004","stack":"DIE-2","offset_um":0.8,"resistance_mohm":72,"open":false},
+    {"id":"B005","stack":"DIE-3","offset_um":0.4,"resistance_mohm":20,"open":true},
+    {"id":"B006","stack":"DIE-3","offset_um":0.6,"resistance_mohm":19,"open":false}
+  ]
+}
