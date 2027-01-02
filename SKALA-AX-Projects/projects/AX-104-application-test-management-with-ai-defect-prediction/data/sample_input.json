@@ -1,0 +1,46 @@
+{
+  "system": "애플리케이션 테스트 결함예측",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "기능-01",
+      "name": "기능 #1",
+      "changes": 22.0,
+      "complexity": 10.56,
+      "coverage_gap": 52.8,
+      "prior_defects": 8.8
+    },
+    {
+      "id": "기능-02",
+      "name": "기능 #2",
+      "changes": 10.75,
+      "complexity": 6.12,
+      "coverage_gap": 21.0,
+      "prior_defects": 4.3
+    },
+    {
+      "id": "기능-03",
+      "name": "기능 #3",
+      "changes": 12.75,
+      "complexity": 4.2,
+      "coverage_gap": 25.8,
+      "prior_defects": 5.1
+    },
+    {
+      "id": "기능-04",
+      "name": "기능 #4",
+      "changes": 8.75,
+      "complexity": 5.16,
+      "coverage_gap": 30.6,
+      "prior_defects": 3.5
+    },
+    {
+      "id": "기능-05",
+      "name": "기능 #5",
+      "changes": 10.75,
+      "complexity": 6.12,
+      "coverage_gap": 21.0,
+      "prior_defects": 4.3
+    }
+  ]
+}
