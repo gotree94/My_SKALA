@@ -1,0 +1,45 @@
+{
+  "system": "전기 BIM 간섭검토·물량산출",
+  "items": [
+    {
+      "id": "간섭-01",
+      "name": "간섭 #1",
+      "clash_resolved": "Y",
+      "clearance": 100.0,
+      "quantity_match": "Y",
+      "spec_tagged": "Y"
+    },
+    {
+      "id": "간섭-02",
+      "name": "간섭 #2",
+      "clash_resolved": "N",
+      "clearance": 2.0,
+      "quantity_match": "N",
+      "spec_tagged": "N"
+    },
+    {
+      "id": "간섭-03",
+      "name": "간섭 #3",
+      "clash_resolved": "N",
+      "clearance": 100.0,
+      "quantity_match": "Y",
+      "spec_tagged": "Y"
+    },
+    {
+      "id": "간섭-04",
+      "name": "간섭 #4",
+      "clash_resolved": "Y",
+      "clearance": 100.0,
+      "quantity_match": "Y",
+      "spec_tagged": "Y"
+    },
+    {
+      "id": "간섭-05",
+      "name": "간섭 #5",
+      "clash_resolved": "Y",
+      "clearance": 100.0,
+      "quantity_match": "Y",
+      "spec_tagged": "Y"
+    }
+  ]
+}

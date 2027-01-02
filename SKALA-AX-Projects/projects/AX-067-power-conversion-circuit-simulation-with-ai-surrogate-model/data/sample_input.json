@@ -1,0 +1,46 @@
+{
+  "system": "전력변환회로 대리모델 시뮬레이션",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "토폴로지-01",
+      "name": "토폴로지 #1",
+      "eff_gap": 8.8,
+      "ripple_mv": 176.0,
+      "thermal_err": 13.2,
+      "sim_ms": 440.0
+    },
+    {
+      "id": "토폴로지-02",
+      "name": "토폴로지 #2",
+      "eff_gap": 4.3,
+      "ripple_mv": 102.0,
+      "thermal_err": 5.25,
+      "sim_ms": 215.0
+    },
+    {
+      "id": "토폴로지-03",
+      "name": "토폴로지 #3",
+      "eff_gap": 5.1,
+      "ripple_mv": 70.0,
+      "thermal_err": 6.45,
+      "sim_ms": 255.0
+    },
+    {
+      "id": "토폴로지-04",
+      "name": "토폴로지 #4",
+      "eff_gap": 3.5,
+      "ripple_mv": 86.0,
+      "thermal_err": 7.65,
+      "sim_ms": 175.0
+    },
+    {
+      "id": "토폴로지-05",
+      "name": "토폴로지 #5",
+      "eff_gap": 4.3,
+      "ripple_mv": 102.0,
+      "thermal_err": 5.25,
+      "sim_ms": 215.0
+    }
+  ]
+}

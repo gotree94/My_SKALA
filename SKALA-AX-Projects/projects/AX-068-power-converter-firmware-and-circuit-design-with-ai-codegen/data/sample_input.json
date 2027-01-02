@@ -1,0 +1,45 @@
+{
+  "system": "전력변환 펌웨어·회로 설계",
+  "items": [
+    {
+      "id": "컨버터-01",
+      "name": "컨버터 #1",
+      "protection": "Y",
+      "deadtime": "Y",
+      "thermal": "Y",
+      "fw_test": "Y"
+    },
+    {
+      "id": "컨버터-02",
+      "name": "컨버터 #2",
+      "protection": "N",
+      "deadtime": "N",
+      "thermal": "N",
+      "fw_test": "N"
+    },
+    {
+      "id": "컨버터-03",
+      "name": "컨버터 #3",
+      "protection": "N",
+      "deadtime": "Y",
+      "thermal": "Y",
+      "fw_test": "Y"
+    },
+    {
+      "id": "컨버터-04",
+      "name": "컨버터 #4",
+      "protection": "Y",
+      "deadtime": "Y",
+      "thermal": "Y",
+      "fw_test": "Y"
+    },
+    {
+      "id": "컨버터-05",
+      "name": "컨버터 #5",
+      "protection": "Y",
+      "deadtime": "Y",
+      "thermal": "Y",
+      "fw_test": "Y"
+    }
+  ]
+}
