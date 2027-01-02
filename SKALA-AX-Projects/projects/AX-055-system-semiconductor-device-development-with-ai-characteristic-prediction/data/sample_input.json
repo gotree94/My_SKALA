@@ -1,0 +1,8 @@
+﻿{
+  "project": "OO 45nm NMOS 소자 후보 평가",
+  "devices": [
+    {"name":"NMOS-A","tox_nm":5,"l_nm":45,"w_nm":1000,"nsub_cm3":1e17,"vdd_v":1.0,"vt_spec":[0.3,0.8],"ion_min_ma":0.5,"ioff_max_ua":1.0},
+    {"name":"NMOS-B","tox_nm":8,"l_nm":60,"w_nm":1000,"nsub_cm3":1e17,"vdd_v":1.0,"vt_spec":[0.3,0.8],"ion_min_ma":0.5,"ioff_max_ua":1.0},
+    {"name":"NMOS-C","tox_nm":3,"l_nm":32,"w_nm":1000,"nsub_cm3":1e17,"vdd_v":1.0,"vt_spec":[0.3,0.8],"ion_min_ma":0.5,"ioff_max_ua":1.0}
+  ]
+}

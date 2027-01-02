@@ -1,0 +1,62 @@
+{
+  "equipment": "CVD-02",
+  "pm_id": "PM-2027-0112",
+  "param_count": 4,
+  "approved_count": 2,
+  "verdict": "교정 후 재검증",
+  "parameters": [
+    {
+      "param": "RF 전력",
+      "unit": "W",
+      "target": 800.0,
+      "before_pm": 802.0,
+      "after_pm": 808.0,
+      "delta_before": 2.0,
+      "delta_after": 8.0,
+      "correction": -8.0,
+      "adjusted": 800.0,
+      "tol": 5.0,
+      "status": "교정 필요"
+    },
+    {
+      "param": "챔버 압력",
+      "unit": "mTorr",
+      "target": 50.0,
+      "before_pm": 50.2,
+      "after_pm": 52.5,
+      "delta_before": 0.2,
+      "delta_after": 2.5,
+      "correction": -2.5,
+      "adjusted": 50.0,
+      "tol": 1.0,
+      "status": "교정 필요"
+    },
+    {
+      "param": "가스 유량",
+      "unit": "sccm",
+      "target": 100.0,
+      "before_pm": 100.0,
+      "after_pm": 99.5,
+      "delta_before": 0.0,
+      "delta_after": -0.5,
+      "correction": 0.5,
+      "adjusted": 100.0,
+      "tol": 2.0,
+      "status": "승인"
+    },
+    {
+      "param": "히터 온도",
+      "unit": "°C",
+      "target": 400.0,
+      "before_pm": 400.0,
+      "after_pm": 400.4,
+      "delta_before": 0.0,
+      "delta_after": 0.4,
+      "correction": -0.4,
+      "adjusted": 400.0,
+      "tol": 1.0,
+      "status": "승인"
+    }
+  ],
+  "summary_ko": "CVD-02 PM 후 레시피 교정: 4개 파라미터 중 2개 승인, 최종 교정 후 재검증."
+}

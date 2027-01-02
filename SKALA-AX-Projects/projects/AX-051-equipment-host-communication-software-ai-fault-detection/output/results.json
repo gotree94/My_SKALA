@@ -1,0 +1,50 @@
+{
+  "equipment": "ETCH-A01",
+  "host": "MES-HOST-01",
+  "message_count": 8,
+  "fault_count": 4,
+  "health_pct": 50.0,
+  "status": "고장 의심",
+  "top_fault": "NAK",
+  "fault_counts": {
+    "NAK": 1,
+    "TIMEOUT": 1,
+    "RETRY": 1,
+    "DISCONNECT": 1
+  },
+  "faults": [
+    {
+      "ts": "09:00:09",
+      "stream": "S2F41",
+      "code": "NAK",
+      "kind": "메시지 거부(NAK)",
+      "rtt_ms": 35.0,
+      "action": "메시지 포맷/Stream·Function 매핑 검증"
+    },
+    {
+      "ts": "09:00:14",
+      "stream": "S6F11",
+      "code": "TIMEOUT",
+      "kind": "응답 타임아웃",
+      "rtt_ms": 1500.0,
+      "action": "재전송 및 타임아웃 임계 재설정, 회선 지연 점검"
+    },
+    {
+      "ts": "09:00:25",
+      "stream": "S6F11",
+      "code": "RETRY",
+      "kind": "재전송 다발",
+      "rtt_ms": 120.0,
+      "action": "재전송 횟수 초과 점검, 링크 품질 확인"
+    },
+    {
+      "ts": "09:00:31",
+      "stream": "S2F23",
+      "code": "DISCONNECT",
+      "kind": "연결 끊김",
+      "rtt_ms": 0.0,
+      "action": "소켓/네트워크 재접속, 호스트 세션 복구"
+    }
+  ],
+  "summary_ko": "ETCH-A01↔MES-HOST-01 통신: 8건 중 고장 4건, 건전성 50.0% / 고장 의심, 주요 고장=메시지 거부(NAK)."
+}

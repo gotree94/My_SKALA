@@ -1,0 +1,47 @@
+{
+  "project": "OO 45nm NMOS 소자 후보 평가",
+  "device_count": 3,
+  "spec_pass_count": 2,
+  "devices": [
+    {
+      "name": "NMOS-A",
+      "tox_nm": 5.0,
+      "l_nm": 45.0,
+      "w_nm": 1000.0,
+      "cox_f_cm2": 6.9e-07,
+      "phi_f_v": 0.417,
+      "vt_v": 0.35,
+      "ion_ma": 2.3,
+      "ioff_ua": 0.0003,
+      "ss_mv_dec": 63.0,
+      "spec_ok": true
+    },
+    {
+      "name": "NMOS-B",
+      "tox_nm": 8.0,
+      "l_nm": 60.0,
+      "w_nm": 1000.0,
+      "cox_f_cm2": 4.3e-07,
+      "phi_f_v": 0.417,
+      "vt_v": 0.53,
+      "ion_ma": 0.9,
+      "ioff_ua": 0.0027,
+      "ss_mv_dec": 64.8,
+      "spec_ok": true
+    },
+    {
+      "name": "NMOS-C",
+      "tox_nm": 3.0,
+      "l_nm": 32.0,
+      "w_nm": 1000.0,
+      "cox_f_cm2": 1.15e-06,
+      "phi_f_v": 0.417,
+      "vt_v": 0.23,
+      "ion_ma": 4.6,
+      "ioff_ua": 0.0001,
+      "ss_mv_dec": 61.8,
+      "spec_ok": false
+    }
+  ],
+  "summary_ko": "OO 45nm NMOS 소자 후보 평가 소자 특성예측: 3개 후보 중 규격 충족 2개."
+}

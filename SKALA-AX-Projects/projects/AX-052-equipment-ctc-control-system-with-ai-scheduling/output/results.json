@@ -1,0 +1,59 @@
+{
+  "tool": "CTC-CLUSTER-01",
+  "strategy": "EDD",
+  "lot_count": 4,
+  "makespan_hours": 14.0,
+  "on_time_count": 4,
+  "total_late_hours": 0.0,
+  "schedule": [
+    {
+      "rank": 1,
+      "lot": "LOT-B",
+      "recipe": "DEP-20",
+      "priority": 1,
+      "proc_hours": 3.0,
+      "due_hour": 6.0,
+      "start": 0.0,
+      "finish": 3.0,
+      "wait_hours": 0.0,
+      "late_hours": 0.0
+    },
+    {
+      "rank": 2,
+      "lot": "LOT-D",
+      "recipe": "CLEAN",
+      "priority": 2,
+      "proc_hours": 2.0,
+      "due_hour": 8.0,
+      "start": 3.0,
+      "finish": 5.0,
+      "wait_hours": 3.0,
+      "late_hours": 0.0
+    },
+    {
+      "rank": 3,
+      "lot": "LOT-A",
+      "recipe": "ETCH-10",
+      "priority": 3,
+      "proc_hours": 4.0,
+      "due_hour": 12.0,
+      "start": 5.0,
+      "finish": 9.0,
+      "wait_hours": 5.0,
+      "late_hours": 0.0
+    },
+    {
+      "rank": 4,
+      "lot": "LOT-C",
+      "recipe": "ETCH-10",
+      "priority": 5,
+      "proc_hours": 5.0,
+      "due_hour": 20.0,
+      "start": 9.0,
+      "finish": 14.0,
+      "wait_hours": 9.0,
+      "late_hours": 0.0
+    }
+  ],
+  "summary_ko": "CTC-CLUSTER-01 CTC 스케줄(EDD): 4로트, 총 처리 14.0h, 납기준수 4/4, 총 지연 0.0h."
+}

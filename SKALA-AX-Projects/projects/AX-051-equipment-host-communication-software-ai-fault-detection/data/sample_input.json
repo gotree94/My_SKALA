@@ -1,0 +1,15 @@
+﻿{
+  "equipment": "ETCH-A01",
+  "host": "MES-HOST-01",
+  "timeout_ms": 1000,
+  "messages": [
+    {"ts":"09:00:01","stream":"S1F1","status":"OK","rtt_ms":25},
+    {"ts":"09:00:05","stream":"S6F11","status":"OK","rtt_ms":40},
+    {"ts":"09:00:09","stream":"S2F41","status":"NAK","rtt_ms":35},
+    {"ts":"09:00:14","stream":"S6F11","status":"TIMEOUT","rtt_ms":1500},
+    {"ts":"09:00:20","stream":"S1F2","status":"OK","rtt_ms":30},
+    {"ts":"09:00:25","stream":"S6F11","status":"RETRY","rtt_ms":120},
+    {"ts":"09:00:31","stream":"S2F23","status":"DISCONNECT","rtt_ms":0},
+    {"ts":"09:00:40","stream":"S1F1","status":"OK","rtt_ms":28}
+  ]
+}
