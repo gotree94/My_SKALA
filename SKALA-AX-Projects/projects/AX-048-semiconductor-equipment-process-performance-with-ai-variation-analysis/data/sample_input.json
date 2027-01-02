@@ -1,0 +1,14 @@
+﻿{
+  "process": "OO 증착 공정 균일도(Tool-to-Tool)",
+  "metric": "uniformity_pct",
+  "lower_is_better": true,
+  "z_threshold": 2.0,
+  "tools": [
+    {"id":"CVD-01","group":"A","uniformity_pct":2.1},
+    {"id":"CVD-02","group":"A","uniformity_pct":2.3},
+    {"id":"CVD-03","group":"A","uniformity_pct":2.0},
+    {"id":"CVD-04","group":"B","uniformity_pct":2.2},
+    {"id":"CVD-05","group":"B","uniformity_pct":4.8},
+    {"id":"CVD-06","group":"B","uniformity_pct":2.2}
+  ]
+}

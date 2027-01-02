@@ -1,0 +1,8 @@
+﻿{
+  "fab": "OO FAB-3 식각/증착 라인",
+  "equipment": [
+    {"id":"ETCH-A","type":"Dry Etcher","vibration_mm_s":1.8,"bearing_temp_c":55,"alarm_count_30d":0,"hours_since_service":300,"service_interval_h":1000},
+    {"id":"CVD-B","type":"LPCVD","vibration_mm_s":3.6,"bearing_temp_c":74,"alarm_count_30d":3,"hours_since_service":920,"service_interval_h":1000},
+    {"id":"CMP-C","type":"CMP","vibration_mm_s":5.8,"bearing_temp_c":86,"alarm_count_30d":6,"hours_since_service":1150,"service_interval_h":1000}
+  ]
+}

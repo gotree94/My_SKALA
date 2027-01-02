@@ -1,0 +1,10 @@
+﻿{
+  "fab": "OO FAB-3 유틸리티",
+  "utilities": [
+    {"id":"UPW-01","type":"초순수","value":17.8,"unit":"MΩ·cm","min":17.0,"nominal":18.2,"dev_limit_pct":5},
+    {"id":"CDA-01","type":"압축공기","value":6.1,"unit":"bar","min":5.5,"max":7.0,"nominal":6.3,"dev_limit_pct":10},
+    {"id":"CHW-02","type":"냉각수","value":24.5,"unit":"°C","max":22.0,"nominal":20.0,"dev_limit_pct":10},
+    {"id":"VAC-01","type":"진공","value":0.008,"unit":"Torr","max":0.010,"nominal":0.005,"dev_limit_pct":10},
+    {"id":"N2-01","type":"질소가스","value":7.2,"unit":"bar","min":6.0,"max":8.0,"nominal":7.0,"dev_limit_pct":10}
+  ]
+}

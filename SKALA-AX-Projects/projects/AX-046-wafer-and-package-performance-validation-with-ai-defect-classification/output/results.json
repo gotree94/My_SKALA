@@ -1,0 +1,102 @@
+{
+  "lot": "LOT-W2027-03",
+  "die_count": 8,
+  "pass_count": 4,
+  "yield_pct": 50.0,
+  "defect_distribution": {
+    "정상": 4,
+    "개방(Open)": 1,
+    "단락(Short)": 1,
+    "누설전류 초과": 2
+  },
+  "top_defect": "누설전류 초과",
+  "wafers": [
+    {
+      "wafer": "W01",
+      "total": 4,
+      "good": 2,
+      "yield_pct": 50.0
+    },
+    {
+      "wafer": "W02",
+      "total": 4,
+      "good": 2,
+      "yield_pct": 50.0
+    }
+  ],
+  "dies": [
+    {
+      "die": "D01",
+      "wafer": "W01",
+      "defect": "정상",
+      "grade": "A",
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "die": "D02",
+      "wafer": "W01",
+      "defect": "개방(Open)",
+      "grade": "B",
+      "reasons": [
+        "개방(Open)"
+      ],
+      "pass": false
+    },
+    {
+      "die": "D03",
+      "wafer": "W01",
+      "defect": "단락(Short)",
+      "grade": "B",
+      "reasons": [
+        "단락(Short)"
+      ],
+      "pass": false
+    },
+    {
+      "die": "D04",
+      "wafer": "W01",
+      "defect": "정상",
+      "grade": "A",
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "die": "D05",
+      "wafer": "W02",
+      "defect": "누설전류 초과",
+      "grade": "B",
+      "reasons": [
+        "누설전류 초과"
+      ],
+      "pass": false
+    },
+    {
+      "die": "D06",
+      "wafer": "W02",
+      "defect": "누설전류 초과",
+      "grade": "B",
+      "reasons": [
+        "누설전류 초과"
+      ],
+      "pass": false
+    },
+    {
+      "die": "D07",
+      "wafer": "W02",
+      "defect": "정상",
+      "grade": "A",
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "die": "D08",
+      "wafer": "W02",
+      "defect": "정상",
+      "grade": "A",
+      "reasons": [],
+      "pass": true
+    }
+  ],
+  "summary_ko": "LOT-W2027-03 웨이퍼·패키지 검증: 8다이 중 합격 4(수율 50.0%), 주요결함 누설전류 초과."
+}
