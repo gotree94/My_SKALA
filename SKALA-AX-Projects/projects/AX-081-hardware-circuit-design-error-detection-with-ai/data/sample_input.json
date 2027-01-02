@@ -1,0 +1,45 @@
+{
+  "system": "하드웨어 회로설계 오류탐지",
+  "items": [
+    {
+      "id": "회로-01",
+      "name": "회로 #1",
+      "decoupling": "Y",
+      "fanout_ok": "Y",
+      "timing_margin": 1.0,
+      "erc_ok": "Y"
+    },
+    {
+      "id": "회로-02",
+      "name": "회로 #2",
+      "decoupling": "N",
+      "fanout_ok": "N",
+      "timing_margin": 2.0,
+      "erc_ok": "N"
+    },
+    {
+      "id": "회로-03",
+      "name": "회로 #3",
+      "decoupling": "N",
+      "fanout_ok": "Y",
+      "timing_margin": 1.0,
+      "erc_ok": "Y"
+    },
+    {
+      "id": "회로-04",
+      "name": "회로 #4",
+      "decoupling": "Y",
+      "fanout_ok": "Y",
+      "timing_margin": 1.0,
+      "erc_ok": "Y"
+    },
+    {
+      "id": "회로-05",
+      "name": "회로 #5",
+      "decoupling": "Y",
+      "fanout_ok": "Y",
+      "timing_margin": 1.0,
+      "erc_ok": "Y"
+    }
+  ]
+}

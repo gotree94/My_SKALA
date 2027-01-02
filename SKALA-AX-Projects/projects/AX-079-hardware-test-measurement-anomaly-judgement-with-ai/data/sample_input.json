@@ -1,0 +1,311 @@
+{
+  "system": "하드웨어 시험 계측값 판정",
+  "baseline_runs": 6,
+  "zscore_threshold": 2.5,
+  "entities": [
+    {
+      "id": "측정채널-01",
+      "name": "측정채널 #1",
+      "runs": [
+        {
+          "ts": "T00",
+          "dev_sigma": 0.84,
+          "noise_mv": 17.4,
+          "drift_pct": 2.8,
+          "fail_cnt": 2.8
+        },
+        {
+          "ts": "T01",
+          "dev_sigma": 1.24,
+          "noise_mv": 17.8,
+          "drift_pct": 2.0,
+          "fail_cnt": 3.2
+        },
+        {
+          "ts": "T02",
+          "dev_sigma": 1.64,
+          "noise_mv": 17.0,
+          "drift_pct": 2.4,
+          "fail_cnt": 3.6
+        },
+        {
+          "ts": "T03",
+          "dev_sigma": 0.84,
+          "noise_mv": 17.4,
+          "drift_pct": 2.8,
+          "fail_cnt": 2.8
+        },
+        {
+          "ts": "T04",
+          "dev_sigma": 1.24,
+          "noise_mv": 17.8,
+          "drift_pct": 2.0,
+          "fail_cnt": 3.2
+        },
+        {
+          "ts": "T05",
+          "dev_sigma": 1.64,
+          "noise_mv": 17.0,
+          "drift_pct": 2.4,
+          "fail_cnt": 3.6
+        },
+        {
+          "ts": "T06",
+          "dev_sigma": 0.84,
+          "noise_mv": 17.4,
+          "drift_pct": 2.8,
+          "fail_cnt": 2.8
+        },
+        {
+          "ts": "T07",
+          "dev_sigma": 1.24,
+          "noise_mv": 17.8,
+          "drift_pct": 2.0,
+          "fail_cnt": 3.2
+        },
+        {
+          "ts": "T08",
+          "dev_sigma": 1.64,
+          "noise_mv": 17.0,
+          "drift_pct": 2.4,
+          "fail_cnt": 3.6
+        },
+        {
+          "ts": "T09",
+          "dev_sigma": 0.84,
+          "noise_mv": 17.4,
+          "drift_pct": 2.8,
+          "fail_cnt": 2.8
+        }
+      ]
+    },
+    {
+      "id": "측정채널-02",
+      "name": "측정채널 #2",
+      "runs": [
+        {
+          "ts": "T00",
+          "dev_sigma": 1.42,
+          "noise_mv": 20.8,
+          "drift_pct": 1.4,
+          "fail_cnt": 3.8
+        },
+        {
+          "ts": "T01",
+          "dev_sigma": 1.82,
+          "noise_mv": 20.0,
+          "drift_pct": 1.8,
+          "fail_cnt": 4.2
+        },
+        {
+          "ts": "T02",
+          "dev_sigma": 1.02,
+          "noise_mv": 20.4,
+          "drift_pct": 2.2,
+          "fail_cnt": 3.4
+        },
+        {
+          "ts": "T03",
+          "dev_sigma": 1.42,
+          "noise_mv": 20.8,
+          "drift_pct": 1.4,
+          "fail_cnt": 3.8
+        },
+        {
+          "ts": "T04",
+          "dev_sigma": 1.82,
+          "noise_mv": 20.0,
+          "drift_pct": 1.8,
+          "fail_cnt": 4.2
+        },
+        {
+          "ts": "T05",
+          "dev_sigma": 1.02,
+          "noise_mv": 20.4,
+          "drift_pct": 2.2,
+          "fail_cnt": 3.4
+        },
+        {
+          "ts": "T06",
+          "dev_sigma": 1.42,
+          "noise_mv": 20.8,
+          "drift_pct": 1.4,
+          "fail_cnt": 3.8
+        },
+        {
+          "ts": "T07",
+          "dev_sigma": 1.82,
+          "noise_mv": 20.0,
+          "drift_pct": 1.8,
+          "fail_cnt": 4.2
+        },
+        {
+          "ts": "T08",
+          "dev_sigma": 1.02,
+          "noise_mv": 20.4,
+          "drift_pct": 2.2,
+          "fail_cnt": 3.4
+        },
+        {
+          "ts": "T09",
+          "dev_sigma": 1.42,
+          "noise_mv": 20.8,
+          "drift_pct": 1.4,
+          "fail_cnt": 3.8
+        }
+      ]
+    },
+    {
+      "id": "측정채널-03",
+      "name": "측정채널 #3",
+      "runs": [
+        {
+          "ts": "T00",
+          "dev_sigma": 2.0,
+          "noise_mv": 14.0,
+          "drift_pct": 2.1,
+          "fail_cnt": 4.8
+        },
+        {
+          "ts": "T01",
+          "dev_sigma": 1.2,
+          "noise_mv": 14.4,
+          "drift_pct": 2.5,
+          "fail_cnt": 4.0
+        },
+        {
+          "ts": "T02",
+          "dev_sigma": 1.6,
+          "noise_mv": 14.8,
+          "drift_pct": 1.7,
+          "fail_cnt": 4.4
+        },
+        {
+          "ts": "T03",
+          "dev_sigma": 2.0,
+          "noise_mv": 14.0,
+          "drift_pct": 2.1,
+          "fail_cnt": 4.8
+        },
+        {
+          "ts": "T04",
+          "dev_sigma": 1.2,
+          "noise_mv": 14.4,
+          "drift_pct": 2.5,
+          "fail_cnt": 4.0
+        },
+        {
+          "ts": "T05",
+          "dev_sigma": 1.6,
+          "noise_mv": 14.8,
+          "drift_pct": 1.7,
+          "fail_cnt": 4.4
+        },
+        {
+          "ts": "T06",
+          "dev_sigma": 2.0,
+          "noise_mv": 14.0,
+          "drift_pct": 2.1,
+          "fail_cnt": 4.8
+        },
+        {
+          "ts": "T07",
+          "dev_sigma": 1.2,
+          "noise_mv": 14.4,
+          "drift_pct": 2.5,
+          "fail_cnt": 4.0
+        },
+        {
+          "ts": "T08",
+          "dev_sigma": 5.52,
+          "noise_mv": 14.8,
+          "drift_pct": 1.7,
+          "fail_cnt": 4.4
+        },
+        {
+          "ts": "T09",
+          "dev_sigma": 5.52,
+          "noise_mv": 14.0,
+          "drift_pct": 2.1,
+          "fail_cnt": 4.8
+        }
+      ]
+    },
+    {
+      "id": "측정채널-04",
+      "name": "측정채널 #4",
+      "runs": [
+        {
+          "ts": "T00",
+          "dev_sigma": 0.84,
+          "noise_mv": 17.4,
+          "drift_pct": 2.8,
+          "fail_cnt": 2.8
+        },
+        {
+          "ts": "T01",
+          "dev_sigma": 1.24,
+          "noise_mv": 17.8,
+          "drift_pct": 2.0,
+          "fail_cnt": 3.2
+        },
+        {
+          "ts": "T02",
+          "dev_sigma": 1.64,
+          "noise_mv": 17.0,
+          "drift_pct": 2.4,
+          "fail_cnt": 3.6
+        },
+        {
+          "ts": "T03",
+          "dev_sigma": 0.84,
+          "noise_mv": 17.4,
+          "drift_pct": 2.8,
+          "fail_cnt": 2.8
+        },
+        {
+          "ts": "T04",
+          "dev_sigma": 1.24,
+          "noise_mv": 17.8,
+          "drift_pct": 2.0,
+          "fail_cnt": 3.2
+        },
+        {
+          "ts": "T05",
+          "dev_sigma": 1.64,
+          "noise_mv": 17.0,
+          "drift_pct": 2.4,
+          "fail_cnt": 3.6
+        },
+        {
+          "ts": "T06",
+          "dev_sigma": 0.84,
+          "noise_mv": 17.4,
+          "drift_pct": 2.8,
+          "fail_cnt": 2.8
+        },
+        {
+          "ts": "T07",
+          "dev_sigma": 1.24,
+          "noise_mv": 17.8,
+          "drift_pct": 2.0,
+          "fail_cnt": 3.2
+        },
+        {
+          "ts": "T08",
+          "dev_sigma": 1.64,
+          "noise_mv": 92.0,
+          "drift_pct": 2.4,
+          "fail_cnt": 3.6
+        },
+        {
+          "ts": "T09",
+          "dev_sigma": 0.84,
+          "noise_mv": 92.0,
+          "drift_pct": 2.8,
+          "fail_cnt": 2.8
+        }
+      ]
+    }
+  ]
+}

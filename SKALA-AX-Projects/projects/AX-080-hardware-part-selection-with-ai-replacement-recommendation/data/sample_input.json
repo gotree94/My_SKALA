@@ -1,0 +1,46 @@
+{
+  "system": "하드웨어 대체부품 선정",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "부품-01",
+      "name": "부품 #1",
+      "price_gap": 88.0,
+      "lead_week": 45.76,
+      "pin_compat": 8.8,
+      "lifecycle_risk": 8.8
+    },
+    {
+      "id": "부품-02",
+      "name": "부품 #2",
+      "price_gap": 43.0,
+      "lead_week": 26.52,
+      "pin_compat": 3.5,
+      "lifecycle_risk": 4.3
+    },
+    {
+      "id": "부품-03",
+      "name": "부품 #3",
+      "price_gap": 51.0,
+      "lead_week": 18.2,
+      "pin_compat": 4.3,
+      "lifecycle_risk": 5.1
+    },
+    {
+      "id": "부품-04",
+      "name": "부품 #4",
+      "price_gap": 35.0,
+      "lead_week": 22.36,
+      "pin_compat": 5.1,
+      "lifecycle_risk": 3.5
+    },
+    {
+      "id": "부품-05",
+      "name": "부품 #5",
+      "price_gap": 43.0,
+      "lead_week": 26.52,
+      "pin_compat": 3.5,
+      "lifecycle_risk": 4.3
+    }
+  ]
+}

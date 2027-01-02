@@ -1,0 +1,16 @@
+<!doctype html><html lang=ko><head><meta charset=utf-8><title>하드웨어 회로설계 오류탐지 AI 규칙점검</title><style>body{font-family:'Malgun Gothic',sans-serif;margin:24px}table{border-collapse:collapse;width:100%;margin:8px 0 18px}th,td{border:1px solid #d9e2ec;padding:7px;font-size:13px;vertical-align:top}th{background:#f0f4f8}.FAIL,.고위험{color:#c62828;font-weight:700}.WARN,.주의{color:#ef6c00;font-weight:700}.PASS,.정상{color:#2e7d32;font-weight:700}</style></head><body>
+<h1>하드웨어 회로설계 오류탐지 AI 규칙점검</h1><p><b>대상:</b> 하드웨어 회로설계 오류탐지 / <b>종합:</b> <span class='FAIL'>FAIL</span></p><p>하드웨어 회로설계 오류탐지: 점검 5건, 미준수 2건, 발견 4건.</p>
+<h2>점검 결과</h2><table><thead><tr><th>ID</th><th>대상</th><th>미준수</th><th>판정</th><th>항목</th></tr></thead><tbody>
+<tr><td>회로-01</td><td>회로 #1</td><td>0</td><td>PASS</td><td>-</td></tr>
+<tr><td>회로-02</td><td>회로 #2</td><td>3</td><td>FAIL</td><td>디커플링커패시터, 팬아웃제한, ERC통과</td></tr>
+<tr><td>회로-03</td><td>회로 #3</td><td>1</td><td>FAIL</td><td>디커플링커패시터</td></tr>
+<tr><td>회로-04</td><td>회로 #4</td><td>0</td><td>PASS</td><td>-</td></tr>
+<tr><td>회로-05</td><td>회로 #5</td><td>0</td><td>PASS</td><td>-</td></tr>
+</tbody></table>
+<h2>발견 및 조치 권고</h2><table><thead><tr><th>ID</th><th>대상</th><th>항목</th><th>실제값</th><th>조치</th></tr></thead><tbody>
+<tr><td>회로-02</td><td>회로 #2</td><td>디커플링커패시터</td><td>N</td><td>전원 핀별 디커플링 추가</td></tr>
+<tr><td>회로-02</td><td>회로 #2</td><td>팬아웃제한</td><td>N</td><td>출력 부하 초과 확인</td></tr>
+<tr><td>회로-02</td><td>회로 #2</td><td>ERC통과</td><td>N</td><td>ERC 오류 수정</td></tr>
+<tr><td>회로-03</td><td>회로 #3</td><td>디커플링커패시터</td><td>N</td><td>전원 핀별 디커플링 추가</td></tr>
+</tbody></table>
+</body></html>

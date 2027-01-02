@@ -1,0 +1,45 @@
+{
+  "system": "PLC 확장모듈 통신 설정",
+  "items": [
+    {
+      "id": "모듈-01",
+      "name": "모듈 #1",
+      "baud_match": "Y",
+      "address_unique": "Y",
+      "parity_ok": "Y",
+      "comm_test": "Y"
+    },
+    {
+      "id": "모듈-02",
+      "name": "모듈 #2",
+      "baud_match": "N",
+      "address_unique": "N",
+      "parity_ok": "N",
+      "comm_test": "N"
+    },
+    {
+      "id": "모듈-03",
+      "name": "모듈 #3",
+      "baud_match": "N",
+      "address_unique": "Y",
+      "parity_ok": "Y",
+      "comm_test": "Y"
+    },
+    {
+      "id": "모듈-04",
+      "name": "모듈 #4",
+      "baud_match": "Y",
+      "address_unique": "Y",
+      "parity_ok": "Y",
+      "comm_test": "Y"
+    },
+    {
+      "id": "모듈-05",
+      "name": "모듈 #5",
+      "baud_match": "Y",
+      "address_unique": "Y",
+      "parity_ok": "Y",
+      "comm_test": "Y"
+    }
+  ]
+}
