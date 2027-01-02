@@ -1,0 +1,46 @@
+{
+  "system": "오픈플랫폼 경량 AI 제어",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "디바이스-01",
+      "name": "디바이스 #1",
+      "model_kb": 901.12,
+      "latency_ms": 176.0,
+      "ram_mb": 225.28,
+      "power_mw": 440.0
+    },
+    {
+      "id": "디바이스-02",
+      "name": "디바이스 #2",
+      "model_kb": 440.32,
+      "latency_ms": 102.0,
+      "ram_mb": 89.6,
+      "power_mw": 215.0
+    },
+    {
+      "id": "디바이스-03",
+      "name": "디바이스 #3",
+      "model_kb": 522.24,
+      "latency_ms": 70.0,
+      "ram_mb": 110.08,
+      "power_mw": 255.0
+    },
+    {
+      "id": "디바이스-04",
+      "name": "디바이스 #4",
+      "model_kb": 358.4,
+      "latency_ms": 86.0,
+      "ram_mb": 130.56,
+      "power_mw": 175.0
+    },
+    {
+      "id": "디바이스-05",
+      "name": "디바이스 #5",
+      "model_kb": 440.32,
+      "latency_ms": 102.0,
+      "ram_mb": 89.6,
+      "power_mw": 215.0
+    }
+  ]
+}

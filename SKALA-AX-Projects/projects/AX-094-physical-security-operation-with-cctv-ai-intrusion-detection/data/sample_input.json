@@ -1,0 +1,311 @@
+{
+  "system": "CCTV 물리보안 침입탐지",
+  "baseline_runs": 6,
+  "zscore_threshold": 2.5,
+  "entities": [
+    {
+      "id": "구역-01",
+      "name": "구역 #1",
+      "runs": [
+        {
+          "ts": "T00",
+          "intrusions": 4.2,
+          "loiter_sec": 51.4,
+          "zone_breaches": 4.8,
+          "night_events": 3.5
+        },
+        {
+          "ts": "T01",
+          "intrusions": 4.6,
+          "loiter_sec": 51.8,
+          "zone_breaches": 4.0,
+          "night_events": 3.9
+        },
+        {
+          "ts": "T02",
+          "intrusions": 5.0,
+          "loiter_sec": 51.0,
+          "zone_breaches": 4.4,
+          "night_events": 4.3
+        },
+        {
+          "ts": "T03",
+          "intrusions": 4.2,
+          "loiter_sec": 51.4,
+          "zone_breaches": 4.8,
+          "night_events": 3.5
+        },
+        {
+          "ts": "T04",
+          "intrusions": 4.6,
+          "loiter_sec": 51.8,
+          "zone_breaches": 4.0,
+          "night_events": 3.9
+        },
+        {
+          "ts": "T05",
+          "intrusions": 5.0,
+          "loiter_sec": 51.0,
+          "zone_breaches": 4.4,
+          "night_events": 4.3
+        },
+        {
+          "ts": "T06",
+          "intrusions": 4.2,
+          "loiter_sec": 51.4,
+          "zone_breaches": 4.8,
+          "night_events": 3.5
+        },
+        {
+          "ts": "T07",
+          "intrusions": 4.6,
+          "loiter_sec": 51.8,
+          "zone_breaches": 4.0,
+          "night_events": 3.9
+        },
+        {
+          "ts": "T08",
+          "intrusions": 5.0,
+          "loiter_sec": 51.0,
+          "zone_breaches": 4.4,
+          "night_events": 4.3
+        },
+        {
+          "ts": "T09",
+          "intrusions": 4.2,
+          "loiter_sec": 51.4,
+          "zone_breaches": 4.8,
+          "night_events": 3.5
+        }
+      ]
+    },
+    {
+      "id": "구역-02",
+      "name": "구역 #2",
+      "runs": [
+        {
+          "ts": "T00",
+          "intrusions": 5.5,
+          "loiter_sec": 60.8,
+          "zone_breaches": 2.8,
+          "night_events": 4.65
+        },
+        {
+          "ts": "T01",
+          "intrusions": 5.9,
+          "loiter_sec": 60.0,
+          "zone_breaches": 3.2,
+          "night_events": 5.05
+        },
+        {
+          "ts": "T02",
+          "intrusions": 5.1,
+          "loiter_sec": 60.4,
+          "zone_breaches": 3.6,
+          "night_events": 4.25
+        },
+        {
+          "ts": "T03",
+          "intrusions": 5.5,
+          "loiter_sec": 60.8,
+          "zone_breaches": 2.8,
+          "night_events": 4.65
+        },
+        {
+          "ts": "T04",
+          "intrusions": 5.9,
+          "loiter_sec": 60.0,
+          "zone_breaches": 3.2,
+          "night_events": 5.05
+        },
+        {
+          "ts": "T05",
+          "intrusions": 5.1,
+          "loiter_sec": 60.4,
+          "zone_breaches": 3.6,
+          "night_events": 4.25
+        },
+        {
+          "ts": "T06",
+          "intrusions": 5.5,
+          "loiter_sec": 60.8,
+          "zone_breaches": 2.8,
+          "night_events": 4.65
+        },
+        {
+          "ts": "T07",
+          "intrusions": 5.9,
+          "loiter_sec": 60.0,
+          "zone_breaches": 3.2,
+          "night_events": 5.05
+        },
+        {
+          "ts": "T08",
+          "intrusions": 5.1,
+          "loiter_sec": 60.4,
+          "zone_breaches": 3.6,
+          "night_events": 4.25
+        },
+        {
+          "ts": "T09",
+          "intrusions": 5.5,
+          "loiter_sec": 60.8,
+          "zone_breaches": 2.8,
+          "night_events": 4.65
+        }
+      ]
+    },
+    {
+      "id": "구역-03",
+      "name": "구역 #3",
+      "runs": [
+        {
+          "ts": "T00",
+          "intrusions": 6.8,
+          "loiter_sec": 42.0,
+          "zone_breaches": 3.8,
+          "night_events": 5.8
+        },
+        {
+          "ts": "T01",
+          "intrusions": 6.0,
+          "loiter_sec": 42.4,
+          "zone_breaches": 4.2,
+          "night_events": 5.0
+        },
+        {
+          "ts": "T02",
+          "intrusions": 6.4,
+          "loiter_sec": 42.8,
+          "zone_breaches": 3.4,
+          "night_events": 5.4
+        },
+        {
+          "ts": "T03",
+          "intrusions": 6.8,
+          "loiter_sec": 42.0,
+          "zone_breaches": 3.8,
+          "night_events": 5.8
+        },
+        {
+          "ts": "T04",
+          "intrusions": 6.0,
+          "loiter_sec": 42.4,
+          "zone_breaches": 4.2,
+          "night_events": 5.0
+        },
+        {
+          "ts": "T05",
+          "intrusions": 6.4,
+          "loiter_sec": 42.8,
+          "zone_breaches": 3.4,
+          "night_events": 5.4
+        },
+        {
+          "ts": "T06",
+          "intrusions": 6.8,
+          "loiter_sec": 42.0,
+          "zone_breaches": 3.8,
+          "night_events": 5.8
+        },
+        {
+          "ts": "T07",
+          "intrusions": 6.0,
+          "loiter_sec": 42.4,
+          "zone_breaches": 4.2,
+          "night_events": 5.0
+        },
+        {
+          "ts": "T08",
+          "intrusions": 27.6,
+          "loiter_sec": 42.8,
+          "zone_breaches": 3.4,
+          "night_events": 5.4
+        },
+        {
+          "ts": "T09",
+          "intrusions": 27.6,
+          "loiter_sec": 42.0,
+          "zone_breaches": 3.8,
+          "night_events": 5.8
+        }
+      ]
+    },
+    {
+      "id": "구역-04",
+      "name": "구역 #4",
+      "runs": [
+        {
+          "ts": "T00",
+          "intrusions": 4.2,
+          "loiter_sec": 51.4,
+          "zone_breaches": 4.8,
+          "night_events": 3.5
+        },
+        {
+          "ts": "T01",
+          "intrusions": 4.6,
+          "loiter_sec": 51.8,
+          "zone_breaches": 4.0,
+          "night_events": 3.9
+        },
+        {
+          "ts": "T02",
+          "intrusions": 5.0,
+          "loiter_sec": 51.0,
+          "zone_breaches": 4.4,
+          "night_events": 4.3
+        },
+        {
+          "ts": "T03",
+          "intrusions": 4.2,
+          "loiter_sec": 51.4,
+          "zone_breaches": 4.8,
+          "night_events": 3.5
+        },
+        {
+          "ts": "T04",
+          "intrusions": 4.6,
+          "loiter_sec": 51.8,
+          "zone_breaches": 4.0,
+          "night_events": 3.9
+        },
+        {
+          "ts": "T05",
+          "intrusions": 5.0,
+          "loiter_sec": 51.0,
+          "zone_breaches": 4.4,
+          "night_events": 4.3
+        },
+        {
+          "ts": "T06",
+          "intrusions": 4.2,
+          "loiter_sec": 51.4,
+          "zone_breaches": 4.8,
+          "night_events": 3.5
+        },
+        {
+          "ts": "T07",
+          "intrusions": 4.6,
+          "loiter_sec": 51.8,
+          "zone_breaches": 4.0,
+          "night_events": 3.9
+        },
+        {
+          "ts": "T08",
+          "intrusions": 5.0,
+          "loiter_sec": 276.0,
+          "zone_breaches": 4.4,
+          "night_events": 4.3
+        },
+        {
+          "ts": "T09",
+          "intrusions": 4.2,
+          "loiter_sec": 276.0,
+          "zone_breaches": 4.8,
+          "night_events": 3.5
+        }
+      ]
+    }
+  ]
+}

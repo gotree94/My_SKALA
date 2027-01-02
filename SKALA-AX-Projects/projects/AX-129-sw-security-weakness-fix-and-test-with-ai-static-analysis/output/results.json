@@ -1,0 +1,118 @@
+{
+  "system": "회원/주문 Web API",
+  "file_count": 3,
+  "finding_count": 5,
+  "high_count": 4,
+  "med_count": 1,
+  "test_total": 5,
+  "test_passed": 5,
+  "overall": "PASS",
+  "files": [
+    {
+      "file": "user_dao.py",
+      "finding_count": 3,
+      "residual_count": 0,
+      "findings": [
+        {
+          "rule": "SA-001",
+          "type": "SQL Injection",
+          "severity": "HIGH",
+          "line": 2,
+          "code": "q = \"SELECT * FROM users WHERE id = '\" + uid + \"'\"",
+          "advice": "파라미터 바인딩(?/占位符) 또는 ORM 사용. 문자열 연결 금지",
+          "suggested_fix": "q = \"SELECT * FROM users WHERE id = ?\"; conn.execute(q, (uid,)).fetchone()",
+          "fixed": true
+        },
+        {
+          "rule": "SA-002",
+          "type": "하드코딩 시크릿",
+          "severity": "HIGH",
+          "line": 4,
+          "code": "API_KEY = \"sk-live-1234567890abcdef\"",
+          "advice": "환경변수/시크릿 매니저로 이동 및 코드 내 상수 제거",
+          "suggested_fix": "API_KEY = os.environ[\"API_KEY\"]",
+          "fixed": true
+        },
+        {
+          "rule": "SA-003",
+          "type": "취약 해시(MD5/SHA1)",
+          "severity": "MED",
+          "line": 6,
+          "code": "import hashlib; return hashlib.md5(pw.encode()).hexdigest()",
+          "advice": "bcrypt/argon2 등 salt 기반 KDF로 교체",
+          "suggested_fix": "import bcrypt; return bcrypt.hashpw(pw.encode(), bcrypt.gensalt()).decode()",
+          "fixed": true
+        }
+      ],
+      "residual_rules": []
+    },
+    {
+      "file": "render.py",
+      "finding_count": 1,
+      "residual_count": 1,
+      "findings": [
+        {
+          "rule": "SA-004",
+          "type": "XSS(미이스케이프 출력)",
+          "severity": "HIGH",
+          "line": 2,
+          "code": "return \"<div>\" + comment + \"</div>\"",
+          "advice": "html.escape() 또는 템플릿 자동 이스케이프 적용",
+          "suggested_fix": "import html; return \"<div>\" + html.escape(comment) + \"</div>\"",
+          "fixed": true
+        }
+      ],
+      "residual_rules": [
+        "SA-004"
+      ]
+    },
+    {
+      "file": "file_api.py",
+      "finding_count": 1,
+      "residual_count": 1,
+      "findings": [
+        {
+          "rule": "SA-005",
+          "type": "경로 탐색(Path Traversal)",
+          "severity": "HIGH",
+          "line": 3,
+          "code": "return open(os.path.join(base, name)).read()",
+          "advice": "실 경로 정규화 후 base 디렉터리 포함 여부 검증",
+          "suggested_fix": "full = os.path.abspath(os.path.join(base, name)); assert full.startswith(os.path.abspath(base) + os.sep); return open(full).read()",
+          "fixed": true
+        }
+      ],
+      "residual_rules": [
+        "SA-005"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "name": "SQLi 방지",
+      "check": "no_string_concat_query",
+      "pass": true
+    },
+    {
+      "name": "시크릿 하드코딩 제거",
+      "check": "no_hardcoded_secret",
+      "pass": true
+    },
+    {
+      "name": "취약 해시 제거",
+      "check": "no_weak_hash",
+      "pass": true
+    },
+    {
+      "name": "XSS 이스케이프",
+      "check": "has_html_escape",
+      "pass": true
+    },
+    {
+      "name": "경로탐색 방지",
+      "check": "has_path_normalization",
+      "pass": true
+    }
+  ],
+  "summary_ko": "회원/주문 Web API AI 정적분석: 3개 파일에서 약점 5건(HIGH 4/MED 1) 탐지·수정 제안, 보안시험 5/5 통과 -> PASS."
+}

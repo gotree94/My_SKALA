@@ -1,0 +1,311 @@
+{
+  "system": "계측제어·중앙감시 시공 이상탐지",
+  "baseline_runs": 6,
+  "zscore_threshold": 2.5,
+  "entities": [
+    {
+      "id": "채널-01",
+      "name": "채널 #1",
+      "runs": [
+        {
+          "ts": "T00",
+          "signal_noise": 1.4,
+          "calib_err": 1.76,
+          "loss_pkt": 6.8,
+          "alarm_flood": 11.2
+        },
+        {
+          "ts": "T01",
+          "signal_noise": 1.8,
+          "calib_err": 2.16,
+          "loss_pkt": 6.0,
+          "alarm_flood": 11.6
+        },
+        {
+          "ts": "T02",
+          "signal_noise": 2.2,
+          "calib_err": 1.36,
+          "loss_pkt": 6.4,
+          "alarm_flood": 12.0
+        },
+        {
+          "ts": "T03",
+          "signal_noise": 1.4,
+          "calib_err": 1.76,
+          "loss_pkt": 6.8,
+          "alarm_flood": 11.2
+        },
+        {
+          "ts": "T04",
+          "signal_noise": 1.8,
+          "calib_err": 2.16,
+          "loss_pkt": 6.0,
+          "alarm_flood": 11.6
+        },
+        {
+          "ts": "T05",
+          "signal_noise": 2.2,
+          "calib_err": 1.36,
+          "loss_pkt": 6.4,
+          "alarm_flood": 12.0
+        },
+        {
+          "ts": "T06",
+          "signal_noise": 1.4,
+          "calib_err": 1.76,
+          "loss_pkt": 6.8,
+          "alarm_flood": 11.2
+        },
+        {
+          "ts": "T07",
+          "signal_noise": 1.8,
+          "calib_err": 2.16,
+          "loss_pkt": 6.0,
+          "alarm_flood": 11.6
+        },
+        {
+          "ts": "T08",
+          "signal_noise": 2.2,
+          "calib_err": 1.36,
+          "loss_pkt": 6.4,
+          "alarm_flood": 12.0
+        },
+        {
+          "ts": "T09",
+          "signal_noise": 1.4,
+          "calib_err": 1.76,
+          "loss_pkt": 6.8,
+          "alarm_flood": 11.2
+        }
+      ]
+    },
+    {
+      "id": "채널-02",
+      "name": "채널 #2",
+      "runs": [
+        {
+          "ts": "T00",
+          "signal_noise": 2.1,
+          "calib_err": 2.4,
+          "loss_pkt": 4.2,
+          "alarm_flood": 14.0
+        },
+        {
+          "ts": "T01",
+          "signal_noise": 2.5,
+          "calib_err": 1.6,
+          "loss_pkt": 4.6,
+          "alarm_flood": 14.4
+        },
+        {
+          "ts": "T02",
+          "signal_noise": 1.7,
+          "calib_err": 2.0,
+          "loss_pkt": 5.0,
+          "alarm_flood": 13.6
+        },
+        {
+          "ts": "T03",
+          "signal_noise": 2.1,
+          "calib_err": 2.4,
+          "loss_pkt": 4.2,
+          "alarm_flood": 14.0
+        },
+        {
+          "ts": "T04",
+          "signal_noise": 2.5,
+          "calib_err": 1.6,
+          "loss_pkt": 4.6,
+          "alarm_flood": 14.4
+        },
+        {
+          "ts": "T05",
+          "signal_noise": 1.7,
+          "calib_err": 2.0,
+          "loss_pkt": 5.0,
+          "alarm_flood": 13.6
+        },
+        {
+          "ts": "T06",
+          "signal_noise": 2.1,
+          "calib_err": 2.4,
+          "loss_pkt": 4.2,
+          "alarm_flood": 14.0
+        },
+        {
+          "ts": "T07",
+          "signal_noise": 2.5,
+          "calib_err": 1.6,
+          "loss_pkt": 4.6,
+          "alarm_flood": 14.4
+        },
+        {
+          "ts": "T08",
+          "signal_noise": 1.7,
+          "calib_err": 2.0,
+          "loss_pkt": 5.0,
+          "alarm_flood": 13.6
+        },
+        {
+          "ts": "T09",
+          "signal_noise": 2.1,
+          "calib_err": 2.4,
+          "loss_pkt": 4.2,
+          "alarm_flood": 14.0
+        }
+      ]
+    },
+    {
+      "id": "채널-03",
+      "name": "채널 #3",
+      "runs": [
+        {
+          "ts": "T00",
+          "signal_noise": 2.8,
+          "calib_err": 1.12,
+          "loss_pkt": 5.5,
+          "alarm_flood": 16.8
+        },
+        {
+          "ts": "T01",
+          "signal_noise": 2.0,
+          "calib_err": 1.52,
+          "loss_pkt": 5.9,
+          "alarm_flood": 16.0
+        },
+        {
+          "ts": "T02",
+          "signal_noise": 2.4,
+          "calib_err": 1.92,
+          "loss_pkt": 5.1,
+          "alarm_flood": 16.4
+        },
+        {
+          "ts": "T03",
+          "signal_noise": 2.8,
+          "calib_err": 1.12,
+          "loss_pkt": 5.5,
+          "alarm_flood": 16.8
+        },
+        {
+          "ts": "T04",
+          "signal_noise": 2.0,
+          "calib_err": 1.52,
+          "loss_pkt": 5.9,
+          "alarm_flood": 16.0
+        },
+        {
+          "ts": "T05",
+          "signal_noise": 2.4,
+          "calib_err": 1.92,
+          "loss_pkt": 5.1,
+          "alarm_flood": 16.4
+        },
+        {
+          "ts": "T06",
+          "signal_noise": 2.8,
+          "calib_err": 1.12,
+          "loss_pkt": 5.5,
+          "alarm_flood": 16.8
+        },
+        {
+          "ts": "T07",
+          "signal_noise": 2.0,
+          "calib_err": 1.52,
+          "loss_pkt": 5.9,
+          "alarm_flood": 16.0
+        },
+        {
+          "ts": "T08",
+          "signal_noise": 9.2,
+          "calib_err": 1.92,
+          "loss_pkt": 5.1,
+          "alarm_flood": 16.4
+        },
+        {
+          "ts": "T09",
+          "signal_noise": 9.2,
+          "calib_err": 1.12,
+          "loss_pkt": 5.5,
+          "alarm_flood": 16.8
+        }
+      ]
+    },
+    {
+      "id": "채널-04",
+      "name": "채널 #4",
+      "runs": [
+        {
+          "ts": "T00",
+          "signal_noise": 1.4,
+          "calib_err": 1.76,
+          "loss_pkt": 6.8,
+          "alarm_flood": 11.2
+        },
+        {
+          "ts": "T01",
+          "signal_noise": 1.8,
+          "calib_err": 2.16,
+          "loss_pkt": 6.0,
+          "alarm_flood": 11.6
+        },
+        {
+          "ts": "T02",
+          "signal_noise": 2.2,
+          "calib_err": 1.36,
+          "loss_pkt": 6.4,
+          "alarm_flood": 12.0
+        },
+        {
+          "ts": "T03",
+          "signal_noise": 1.4,
+          "calib_err": 1.76,
+          "loss_pkt": 6.8,
+          "alarm_flood": 11.2
+        },
+        {
+          "ts": "T04",
+          "signal_noise": 1.8,
+          "calib_err": 2.16,
+          "loss_pkt": 6.0,
+          "alarm_flood": 11.6
+        },
+        {
+          "ts": "T05",
+          "signal_noise": 2.2,
+          "calib_err": 1.36,
+          "loss_pkt": 6.4,
+          "alarm_flood": 12.0
+        },
+        {
+          "ts": "T06",
+          "signal_noise": 1.4,
+          "calib_err": 1.76,
+          "loss_pkt": 6.8,
+          "alarm_flood": 11.2
+        },
+        {
+          "ts": "T07",
+          "signal_noise": 1.8,
+          "calib_err": 2.16,
+          "loss_pkt": 6.0,
+          "alarm_flood": 11.6
+        },
+        {
+          "ts": "T08",
+          "signal_noise": 2.2,
+          "calib_err": 7.36,
+          "loss_pkt": 6.4,
+          "alarm_flood": 12.0
+        },
+        {
+          "ts": "T09",
+          "signal_noise": 1.4,
+          "calib_err": 7.36,
+          "loss_pkt": 6.8,
+          "alarm_flood": 11.2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+<!doctype html><html lang=ko><head><meta charset=utf-8><title>전력변환 펌웨어·회로 설계 AI 규칙점검</title><style>body{font-family:'Malgun Gothic',sans-serif;margin:24px}table{border-collapse:collapse;width:100%;margin:8px 0 18px}th,td{border:1px solid #d9e2ec;padding:7px;font-size:13px;vertical-align:top}th{background:#f0f4f8}.FAIL,.고위험{color:#c62828;font-weight:700}.WARN,.주의{color:#ef6c00;font-weight:700}.PASS,.정상{color:#2e7d32;font-weight:700}</style></head><body>
+<h1>전력변환 펌웨어·회로 설계 AI 규칙점검</h1><p><b>대상:</b> 전력변환 펌웨어·회로 설계 / <b>종합:</b> <span class='FAIL'>FAIL</span></p><p>전력변환 펌웨어·회로 설계: 점검 5건, 미준수 2건, 발견 5건.</p>
+<h2>점검 결과</h2><table><thead><tr><th>ID</th><th>대상</th><th>미준수</th><th>판정</th><th>항목</th></tr></thead><tbody>
+<tr><td>컨버터-01</td><td>컨버터 #1</td><td>0</td><td>PASS</td><td>-</td></tr>
+<tr><td>컨버터-02</td><td>컨버터 #2</td><td>4</td><td>FAIL</td><td>보호회로, 데드타임설정, 열설계, 펌웨어시험</td></tr>
+<tr><td>컨버터-03</td><td>컨버터 #3</td><td>1</td><td>FAIL</td><td>보호회로</td></tr>
+<tr><td>컨버터-04</td><td>컨버터 #4</td><td>0</td><td>PASS</td><td>-</td></tr>
+<tr><td>컨버터-05</td><td>컨버터 #5</td><td>0</td><td>PASS</td><td>-</td></tr>
+</tbody></table>
+<h2>발견 및 조치 권고</h2><table><thead><tr><th>ID</th><th>대상</th><th>항목</th><th>실제값</th><th>조치</th></tr></thead><tbody>
+<tr><td>컨버터-02</td><td>컨버터 #2</td><td>보호회로</td><td>N</td><td>과전압/과전류 보호 회로 확인</td></tr>
+<tr><td>컨버터-02</td><td>컨버터 #2</td><td>데드타임설정</td><td>N</td><td>스위칭 데드타임 설정</td></tr>
+<tr><td>컨버터-02</td><td>컨버터 #2</td><td>열설계</td><td>N</td><td>방열/온도 보호 검증</td></tr>
+<tr><td>컨버터-02</td><td>컨버터 #2</td><td>펌웨어시험</td><td>N</td><td>제어 루프 시뮬레이션 통과</td></tr>
+<tr><td>컨버터-03</td><td>컨버터 #3</td><td>보호회로</td><td>N</td><td>과전압/과전류 보호 회로 확인</td></tr>
+</tbody></table>
+</body></html>

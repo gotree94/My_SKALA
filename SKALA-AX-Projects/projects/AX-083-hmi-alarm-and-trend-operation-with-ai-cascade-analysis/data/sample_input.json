@@ -1,0 +1,311 @@
+{
+  "system": "HMI 경보·트렌드 연쇄분석",
+  "baseline_runs": 6,
+  "zscore_threshold": 2.5,
+  "entities": [
+    {
+      "id": "경보그룹-01",
+      "name": "경보그룹 #1",
+      "runs": [
+        {
+          "ts": "T00",
+          "alarm_cnt": 14.0,
+          "cascade_depth": 2.1,
+          "ack_delay_ms": 12000.8,
+          "repeat_rate": 5.6
+        },
+        {
+          "ts": "T01",
+          "alarm_cnt": 14.4,
+          "cascade_depth": 2.5,
+          "ack_delay_ms": 12000.0,
+          "repeat_rate": 6.0
+        },
+        {
+          "ts": "T02",
+          "alarm_cnt": 14.8,
+          "cascade_depth": 1.7,
+          "ack_delay_ms": 12000.4,
+          "repeat_rate": 6.4
+        },
+        {
+          "ts": "T03",
+          "alarm_cnt": 14.0,
+          "cascade_depth": 2.1,
+          "ack_delay_ms": 12000.8,
+          "repeat_rate": 5.6
+        },
+        {
+          "ts": "T04",
+          "alarm_cnt": 14.4,
+          "cascade_depth": 2.5,
+          "ack_delay_ms": 12000.0,
+          "repeat_rate": 6.0
+        },
+        {
+          "ts": "T05",
+          "alarm_cnt": 14.8,
+          "cascade_depth": 1.7,
+          "ack_delay_ms": 12000.4,
+          "repeat_rate": 6.4
+        },
+        {
+          "ts": "T06",
+          "alarm_cnt": 14.0,
+          "cascade_depth": 2.1,
+          "ack_delay_ms": 12000.8,
+          "repeat_rate": 5.6
+        },
+        {
+          "ts": "T07",
+          "alarm_cnt": 14.4,
+          "cascade_depth": 2.5,
+          "ack_delay_ms": 12000.0,
+          "repeat_rate": 6.0
+        },
+        {
+          "ts": "T08",
+          "alarm_cnt": 14.8,
+          "cascade_depth": 1.7,
+          "ack_delay_ms": 12000.4,
+          "repeat_rate": 6.4
+        },
+        {
+          "ts": "T09",
+          "alarm_cnt": 14.0,
+          "cascade_depth": 2.1,
+          "ack_delay_ms": 12000.8,
+          "repeat_rate": 5.6
+        }
+      ]
+    },
+    {
+      "id": "경보그룹-02",
+      "name": "경보그룹 #2",
+      "runs": [
+        {
+          "ts": "T00",
+          "alarm_cnt": 17.4,
+          "cascade_depth": 2.8,
+          "ack_delay_ms": 8400.0,
+          "repeat_rate": 7.2
+        },
+        {
+          "ts": "T01",
+          "alarm_cnt": 17.8,
+          "cascade_depth": 2.0,
+          "ack_delay_ms": 8400.4,
+          "repeat_rate": 7.6
+        },
+        {
+          "ts": "T02",
+          "alarm_cnt": 17.0,
+          "cascade_depth": 2.4,
+          "ack_delay_ms": 8400.8,
+          "repeat_rate": 6.8
+        },
+        {
+          "ts": "T03",
+          "alarm_cnt": 17.4,
+          "cascade_depth": 2.8,
+          "ack_delay_ms": 8400.0,
+          "repeat_rate": 7.2
+        },
+        {
+          "ts": "T04",
+          "alarm_cnt": 17.8,
+          "cascade_depth": 2.0,
+          "ack_delay_ms": 8400.4,
+          "repeat_rate": 7.6
+        },
+        {
+          "ts": "T05",
+          "alarm_cnt": 17.0,
+          "cascade_depth": 2.4,
+          "ack_delay_ms": 8400.8,
+          "repeat_rate": 6.8
+        },
+        {
+          "ts": "T06",
+          "alarm_cnt": 17.4,
+          "cascade_depth": 2.8,
+          "ack_delay_ms": 8400.0,
+          "repeat_rate": 7.2
+        },
+        {
+          "ts": "T07",
+          "alarm_cnt": 17.8,
+          "cascade_depth": 2.0,
+          "ack_delay_ms": 8400.4,
+          "repeat_rate": 7.6
+        },
+        {
+          "ts": "T08",
+          "alarm_cnt": 17.0,
+          "cascade_depth": 2.4,
+          "ack_delay_ms": 8400.8,
+          "repeat_rate": 6.8
+        },
+        {
+          "ts": "T09",
+          "alarm_cnt": 17.4,
+          "cascade_depth": 2.8,
+          "ack_delay_ms": 8400.0,
+          "repeat_rate": 7.2
+        }
+      ]
+    },
+    {
+      "id": "경보그룹-03",
+      "name": "경보그룹 #3",
+      "runs": [
+        {
+          "ts": "T00",
+          "alarm_cnt": 20.8,
+          "cascade_depth": 1.4,
+          "ack_delay_ms": 10200.4,
+          "repeat_rate": 8.8
+        },
+        {
+          "ts": "T01",
+          "alarm_cnt": 20.0,
+          "cascade_depth": 1.8,
+          "ack_delay_ms": 10200.8,
+          "repeat_rate": 8.0
+        },
+        {
+          "ts": "T02",
+          "alarm_cnt": 20.4,
+          "cascade_depth": 2.2,
+          "ack_delay_ms": 10200.0,
+          "repeat_rate": 8.4
+        },
+        {
+          "ts": "T03",
+          "alarm_cnt": 20.8,
+          "cascade_depth": 1.4,
+          "ack_delay_ms": 10200.4,
+          "repeat_rate": 8.8
+        },
+        {
+          "ts": "T04",
+          "alarm_cnt": 20.0,
+          "cascade_depth": 1.8,
+          "ack_delay_ms": 10200.8,
+          "repeat_rate": 8.0
+        },
+        {
+          "ts": "T05",
+          "alarm_cnt": 20.4,
+          "cascade_depth": 2.2,
+          "ack_delay_ms": 10200.0,
+          "repeat_rate": 8.4
+        },
+        {
+          "ts": "T06",
+          "alarm_cnt": 20.8,
+          "cascade_depth": 1.4,
+          "ack_delay_ms": 10200.4,
+          "repeat_rate": 8.8
+        },
+        {
+          "ts": "T07",
+          "alarm_cnt": 20.0,
+          "cascade_depth": 1.8,
+          "ack_delay_ms": 10200.8,
+          "repeat_rate": 8.0
+        },
+        {
+          "ts": "T08",
+          "alarm_cnt": 92.0,
+          "cascade_depth": 2.2,
+          "ack_delay_ms": 10200.0,
+          "repeat_rate": 8.4
+        },
+        {
+          "ts": "T09",
+          "alarm_cnt": 92.0,
+          "cascade_depth": 1.4,
+          "ack_delay_ms": 10200.4,
+          "repeat_rate": 8.8
+        }
+      ]
+    },
+    {
+      "id": "경보그룹-04",
+      "name": "경보그룹 #4",
+      "runs": [
+        {
+          "ts": "T00",
+          "alarm_cnt": 14.0,
+          "cascade_depth": 2.1,
+          "ack_delay_ms": 12000.8,
+          "repeat_rate": 5.6
+        },
+        {
+          "ts": "T01",
+          "alarm_cnt": 14.4,
+          "cascade_depth": 2.5,
+          "ack_delay_ms": 12000.0,
+          "repeat_rate": 6.0
+        },
+        {
+          "ts": "T02",
+          "alarm_cnt": 14.8,
+          "cascade_depth": 1.7,
+          "ack_delay_ms": 12000.4,
+          "repeat_rate": 6.4
+        },
+        {
+          "ts": "T03",
+          "alarm_cnt": 14.0,
+          "cascade_depth": 2.1,
+          "ack_delay_ms": 12000.8,
+          "repeat_rate": 5.6
+        },
+        {
+          "ts": "T04",
+          "alarm_cnt": 14.4,
+          "cascade_depth": 2.5,
+          "ack_delay_ms": 12000.0,
+          "repeat_rate": 6.0
+        },
+        {
+          "ts": "T05",
+          "alarm_cnt": 14.8,
+          "cascade_depth": 1.7,
+          "ack_delay_ms": 12000.4,
+          "repeat_rate": 6.4
+        },
+        {
+          "ts": "T06",
+          "alarm_cnt": 14.0,
+          "cascade_depth": 2.1,
+          "ack_delay_ms": 12000.8,
+          "repeat_rate": 5.6
+        },
+        {
+          "ts": "T07",
+          "alarm_cnt": 14.4,
+          "cascade_depth": 2.5,
+          "ack_delay_ms": 12000.0,
+          "repeat_rate": 6.0
+        },
+        {
+          "ts": "T08",
+          "alarm_cnt": 14.8,
+          "cascade_depth": 9.2,
+          "ack_delay_ms": 12000.4,
+          "repeat_rate": 6.4
+        },
+        {
+          "ts": "T09",
+          "alarm_cnt": 14.0,
+          "cascade_depth": 9.2,
+          "ack_delay_ms": 12000.8,
+          "repeat_rate": 5.6
+        }
+      ]
+    }
+  ]
+}

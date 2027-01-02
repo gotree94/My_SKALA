@@ -1,0 +1,46 @@
+{
+  "system": "데이터 조작 프로시저 튜닝",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "프로시저-01",
+      "name": "프로시저 #1",
+      "exec_ms": 4400.0,
+      "logical_reads": 440.0,
+      "lock_ms": 1760.0,
+      "recompiles": 44.0
+    },
+    {
+      "id": "프로시저-02",
+      "name": "프로시저 #2",
+      "exec_ms": 2150.0,
+      "logical_reads": 255.0,
+      "lock_ms": 700.0,
+      "recompiles": 21.5
+    },
+    {
+      "id": "프로시저-03",
+      "name": "프로시저 #3",
+      "exec_ms": 2550.0,
+      "logical_reads": 175.0,
+      "lock_ms": 860.0,
+      "recompiles": 25.5
+    },
+    {
+      "id": "프로시저-04",
+      "name": "프로시저 #4",
+      "exec_ms": 1750.0,
+      "logical_reads": 215.0,
+      "lock_ms": 1020.0,
+      "recompiles": 17.5
+    },
+    {
+      "id": "프로시저-05",
+      "name": "프로시저 #5",
+      "exec_ms": 2150.0,
+      "logical_reads": 255.0,
+      "lock_ms": 700.0,
+      "recompiles": 21.5
+    }
+  ]
+}

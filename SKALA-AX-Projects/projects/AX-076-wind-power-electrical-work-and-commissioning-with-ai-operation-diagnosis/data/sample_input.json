@@ -1,0 +1,311 @@
+{
+  "system": "풍력발전 전기공사 운전진단",
+  "baseline_runs": 6,
+  "zscore_threshold": 2.5,
+  "entities": [
+    {
+      "id": "터빈-01",
+      "name": "터빈 #1",
+      "runs": [
+        {
+          "ts": "T00",
+          "vib_mm": 2.8,
+          "gear_temp": 15.7,
+          "pitch_dev": 2.8,
+          "grid_err": 4.2
+        },
+        {
+          "ts": "T01",
+          "vib_mm": 3.2,
+          "gear_temp": 16.1,
+          "pitch_dev": 2.0,
+          "grid_err": 4.6
+        },
+        {
+          "ts": "T02",
+          "vib_mm": 3.6,
+          "gear_temp": 15.3,
+          "pitch_dev": 2.4,
+          "grid_err": 5.0
+        },
+        {
+          "ts": "T03",
+          "vib_mm": 2.8,
+          "gear_temp": 15.7,
+          "pitch_dev": 2.8,
+          "grid_err": 4.2
+        },
+        {
+          "ts": "T04",
+          "vib_mm": 3.2,
+          "gear_temp": 16.1,
+          "pitch_dev": 2.0,
+          "grid_err": 4.6
+        },
+        {
+          "ts": "T05",
+          "vib_mm": 3.6,
+          "gear_temp": 15.3,
+          "pitch_dev": 2.4,
+          "grid_err": 5.0
+        },
+        {
+          "ts": "T06",
+          "vib_mm": 2.8,
+          "gear_temp": 15.7,
+          "pitch_dev": 2.8,
+          "grid_err": 4.2
+        },
+        {
+          "ts": "T07",
+          "vib_mm": 3.2,
+          "gear_temp": 16.1,
+          "pitch_dev": 2.0,
+          "grid_err": 4.6
+        },
+        {
+          "ts": "T08",
+          "vib_mm": 3.6,
+          "gear_temp": 15.3,
+          "pitch_dev": 2.4,
+          "grid_err": 5.0
+        },
+        {
+          "ts": "T09",
+          "vib_mm": 2.8,
+          "gear_temp": 15.7,
+          "pitch_dev": 2.8,
+          "grid_err": 4.2
+        }
+      ]
+    },
+    {
+      "id": "터빈-02",
+      "name": "터빈 #2",
+      "runs": [
+        {
+          "ts": "T00",
+          "vib_mm": 3.8,
+          "gear_temp": 18.8,
+          "pitch_dev": 1.4,
+          "grid_err": 5.5
+        },
+        {
+          "ts": "T01",
+          "vib_mm": 4.2,
+          "gear_temp": 18.0,
+          "pitch_dev": 1.8,
+          "grid_err": 5.9
+        },
+        {
+          "ts": "T02",
+          "vib_mm": 3.4,
+          "gear_temp": 18.4,
+          "pitch_dev": 2.2,
+          "grid_err": 5.1
+        },
+        {
+          "ts": "T03",
+          "vib_mm": 3.8,
+          "gear_temp": 18.8,
+          "pitch_dev": 1.4,
+          "grid_err": 5.5
+        },
+        {
+          "ts": "T04",
+          "vib_mm": 4.2,
+          "gear_temp": 18.0,
+          "pitch_dev": 1.8,
+          "grid_err": 5.9
+        },
+        {
+          "ts": "T05",
+          "vib_mm": 3.4,
+          "gear_temp": 18.4,
+          "pitch_dev": 2.2,
+          "grid_err": 5.1
+        },
+        {
+          "ts": "T06",
+          "vib_mm": 3.8,
+          "gear_temp": 18.8,
+          "pitch_dev": 1.4,
+          "grid_err": 5.5
+        },
+        {
+          "ts": "T07",
+          "vib_mm": 4.2,
+          "gear_temp": 18.0,
+          "pitch_dev": 1.8,
+          "grid_err": 5.9
+        },
+        {
+          "ts": "T08",
+          "vib_mm": 3.4,
+          "gear_temp": 18.4,
+          "pitch_dev": 2.2,
+          "grid_err": 5.1
+        },
+        {
+          "ts": "T09",
+          "vib_mm": 3.8,
+          "gear_temp": 18.8,
+          "pitch_dev": 1.4,
+          "grid_err": 5.5
+        }
+      ]
+    },
+    {
+      "id": "터빈-03",
+      "name": "터빈 #3",
+      "runs": [
+        {
+          "ts": "T00",
+          "vib_mm": 4.8,
+          "gear_temp": 12.6,
+          "pitch_dev": 2.1,
+          "grid_err": 6.8
+        },
+        {
+          "ts": "T01",
+          "vib_mm": 4.0,
+          "gear_temp": 13.0,
+          "pitch_dev": 2.5,
+          "grid_err": 6.0
+        },
+        {
+          "ts": "T02",
+          "vib_mm": 4.4,
+          "gear_temp": 13.4,
+          "pitch_dev": 1.7,
+          "grid_err": 6.4
+        },
+        {
+          "ts": "T03",
+          "vib_mm": 4.8,
+          "gear_temp": 12.6,
+          "pitch_dev": 2.1,
+          "grid_err": 6.8
+        },
+        {
+          "ts": "T04",
+          "vib_mm": 4.0,
+          "gear_temp": 13.0,
+          "pitch_dev": 2.5,
+          "grid_err": 6.0
+        },
+        {
+          "ts": "T05",
+          "vib_mm": 4.4,
+          "gear_temp": 13.4,
+          "pitch_dev": 1.7,
+          "grid_err": 6.4
+        },
+        {
+          "ts": "T06",
+          "vib_mm": 4.8,
+          "gear_temp": 12.6,
+          "pitch_dev": 2.1,
+          "grid_err": 6.8
+        },
+        {
+          "ts": "T07",
+          "vib_mm": 4.0,
+          "gear_temp": 13.0,
+          "pitch_dev": 2.5,
+          "grid_err": 6.0
+        },
+        {
+          "ts": "T08",
+          "vib_mm": 18.4,
+          "gear_temp": 13.4,
+          "pitch_dev": 1.7,
+          "grid_err": 6.4
+        },
+        {
+          "ts": "T09",
+          "vib_mm": 18.4,
+          "gear_temp": 12.6,
+          "pitch_dev": 2.1,
+          "grid_err": 6.8
+        }
+      ]
+    },
+    {
+      "id": "터빈-04",
+      "name": "터빈 #4",
+      "runs": [
+        {
+          "ts": "T00",
+          "vib_mm": 2.8,
+          "gear_temp": 15.7,
+          "pitch_dev": 2.8,
+          "grid_err": 4.2
+        },
+        {
+          "ts": "T01",
+          "vib_mm": 3.2,
+          "gear_temp": 16.1,
+          "pitch_dev": 2.0,
+          "grid_err": 4.6
+        },
+        {
+          "ts": "T02",
+          "vib_mm": 3.6,
+          "gear_temp": 15.3,
+          "pitch_dev": 2.4,
+          "grid_err": 5.0
+        },
+        {
+          "ts": "T03",
+          "vib_mm": 2.8,
+          "gear_temp": 15.7,
+          "pitch_dev": 2.8,
+          "grid_err": 4.2
+        },
+        {
+          "ts": "T04",
+          "vib_mm": 3.2,
+          "gear_temp": 16.1,
+          "pitch_dev": 2.0,
+          "grid_err": 4.6
+        },
+        {
+          "ts": "T05",
+          "vib_mm": 3.6,
+          "gear_temp": 15.3,
+          "pitch_dev": 2.4,
+          "grid_err": 5.0
+        },
+        {
+          "ts": "T06",
+          "vib_mm": 2.8,
+          "gear_temp": 15.7,
+          "pitch_dev": 2.8,
+          "grid_err": 4.2
+        },
+        {
+          "ts": "T07",
+          "vib_mm": 3.2,
+          "gear_temp": 16.1,
+          "pitch_dev": 2.0,
+          "grid_err": 4.6
+        },
+        {
+          "ts": "T08",
+          "vib_mm": 3.6,
+          "gear_temp": 82.8,
+          "pitch_dev": 2.4,
+          "grid_err": 5.0
+        },
+        {
+          "ts": "T09",
+          "vib_mm": 2.8,
+          "gear_temp": 82.8,
+          "pitch_dev": 2.8,
+          "grid_err": 4.2
+        }
+      ]
+    }
+  ]
+}

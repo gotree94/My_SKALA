@@ -1,0 +1,17 @@
+<!doctype html><html lang=ko><head><meta charset=utf-8><title>PLC 확장모듈 통신 설정 AI 규칙점검</title><style>body{font-family:'Malgun Gothic',sans-serif;margin:24px}table{border-collapse:collapse;width:100%;margin:8px 0 18px}th,td{border:1px solid #d9e2ec;padding:7px;font-size:13px;vertical-align:top}th{background:#f0f4f8}.FAIL,.고위험{color:#c62828;font-weight:700}.WARN,.주의{color:#ef6c00;font-weight:700}.PASS,.정상{color:#2e7d32;font-weight:700}</style></head><body>
+<h1>PLC 확장모듈 통신 설정 AI 규칙점검</h1><p><b>대상:</b> PLC 확장모듈 통신 설정 / <b>종합:</b> <span class='FAIL'>FAIL</span></p><p>PLC 확장모듈 통신 설정: 점검 5건, 미준수 2건, 발견 5건.</p>
+<h2>점검 결과</h2><table><thead><tr><th>ID</th><th>대상</th><th>미준수</th><th>판정</th><th>항목</th></tr></thead><tbody>
+<tr><td>모듈-01</td><td>모듈 #1</td><td>0</td><td>PASS</td><td>-</td></tr>
+<tr><td>모듈-02</td><td>모듈 #2</td><td>4</td><td>FAIL</td><td>보레이트일치, 주소유일, 패리티일치, 통신시험</td></tr>
+<tr><td>모듈-03</td><td>모듈 #3</td><td>1</td><td>FAIL</td><td>보레이트일치</td></tr>
+<tr><td>모듈-04</td><td>모듈 #4</td><td>0</td><td>PASS</td><td>-</td></tr>
+<tr><td>모듈-05</td><td>모듈 #5</td><td>0</td><td>PASS</td><td>-</td></tr>
+</tbody></table>
+<h2>발견 및 조치 권고</h2><table><thead><tr><th>ID</th><th>대상</th><th>항목</th><th>실제값</th><th>조치</th></tr></thead><tbody>
+<tr><td>모듈-02</td><td>모듈 #2</td><td>보레이트일치</td><td>N</td><td>마스터/슬레이브 보레이트 통일</td></tr>
+<tr><td>모듈-02</td><td>모듈 #2</td><td>주소유일</td><td>N</td><td>노드 주소 중복 해소</td></tr>
+<tr><td>모듈-02</td><td>모듈 #2</td><td>패리티일치</td><td>N</td><td>패리티/데이터비트 설정 일치</td></tr>
+<tr><td>모듈-02</td><td>모듈 #2</td><td>통신시험</td><td>N</td><td>실통신 응답 확인</td></tr>
+<tr><td>모듈-03</td><td>모듈 #3</td><td>보레이트일치</td><td>N</td><td>마스터/슬레이브 보레이트 통일</td></tr>
+</tbody></table>
+</body></html>

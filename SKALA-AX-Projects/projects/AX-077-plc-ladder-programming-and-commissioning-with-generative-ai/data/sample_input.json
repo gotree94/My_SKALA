@@ -1,0 +1,45 @@
+{
+  "system": "PLC 래더 프로그래밍·시운전",
+  "items": [
+    {
+      "id": "래더-01",
+      "name": "래더 #1",
+      "interlock": "Y",
+      "e_stop": "Y",
+      "scan_budget": 10.0,
+      "sim_ok": "Y"
+    },
+    {
+      "id": "래더-02",
+      "name": "래더 #2",
+      "interlock": "N",
+      "e_stop": "N",
+      "scan_budget": 60.0,
+      "sim_ok": "N"
+    },
+    {
+      "id": "래더-03",
+      "name": "래더 #3",
+      "interlock": "N",
+      "e_stop": "Y",
+      "scan_budget": 10.0,
+      "sim_ok": "Y"
+    },
+    {
+      "id": "래더-04",
+      "name": "래더 #4",
+      "interlock": "Y",
+      "e_stop": "Y",
+      "scan_budget": 10.0,
+      "sim_ok": "Y"
+    },
+    {
+      "id": "래더-05",
+      "name": "래더 #5",
+      "interlock": "Y",
+      "e_stop": "Y",
+      "scan_budget": 10.0,
+      "sim_ok": "Y"
+    }
+  ]
+}

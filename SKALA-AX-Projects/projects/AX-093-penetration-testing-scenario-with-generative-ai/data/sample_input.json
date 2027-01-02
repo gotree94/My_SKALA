@@ -1,0 +1,45 @@
+{
+  "system": "모의해킹 시나리오 생성",
+  "items": [
+    {
+      "id": "시나리오-01",
+      "name": "시나리오 #1",
+      "scope_approved": "Y",
+      "rule_of_engagement": "Y",
+      "evidence": "Y",
+      "remediation": "Y"
+    },
+    {
+      "id": "시나리오-02",
+      "name": "시나리오 #2",
+      "scope_approved": "N",
+      "rule_of_engagement": "N",
+      "evidence": "N",
+      "remediation": "N"
+    },
+    {
+      "id": "시나리오-03",
+      "name": "시나리오 #3",
+      "scope_approved": "N",
+      "rule_of_engagement": "Y",
+      "evidence": "Y",
+      "remediation": "Y"
+    },
+    {
+      "id": "시나리오-04",
+      "name": "시나리오 #4",
+      "scope_approved": "Y",
+      "rule_of_engagement": "Y",
+      "evidence": "Y",
+      "remediation": "Y"
+    },
+    {
+      "id": "시나리오-05",
+      "name": "시나리오 #5",
+      "scope_approved": "Y",
+      "rule_of_engagement": "Y",
+      "evidence": "Y",
+      "remediation": "Y"
+    }
+  ]
+}

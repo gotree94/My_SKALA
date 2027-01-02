@@ -1,0 +1,132 @@
+{
+  "system": "레거시 주문 플랫폼(As-Is)",
+  "modules": [
+    {
+      "name": "OrderController",
+      "layer": "presentation",
+      "lang": "java",
+      "loc": 420,
+      "imports": [
+        "OrderService",
+        "AuthUtil",
+        "OrderDTO"
+      ],
+      "endpoints": [
+        "POST /orders",
+        "GET /orders/{id}"
+      ],
+      "db_access": false,
+      "issues": [
+        "god_class_hint"
+      ]
+    },
+    {
+      "name": "OrderService",
+      "layer": "application",
+      "lang": "java",
+      "loc": 860,
+      "imports": [
+        "OrderRepository",
+        "PaymentClient",
+        "InventoryClient",
+        "NotificationClient"
+      ],
+      "endpoints": [],
+      "db_access": false,
+      "issues": [
+        "high_coupling",
+        "long_method_hint"
+      ]
+    },
+    {
+      "name": "OrderRepository",
+      "layer": "data",
+      "lang": "java",
+      "loc": 310,
+      "imports": [
+        "JdbcTemplate",
+        "OrderEntity"
+      ],
+      "endpoints": [],
+      "db_access": true,
+      "tables": [
+        "ORDERS",
+        "ORDER_ITEMS"
+      ]
+    },
+    {
+      "name": "PaymentClient",
+      "layer": "integration",
+      "lang": "java",
+      "loc": 150,
+      "imports": [
+        "RestTemplate"
+      ],
+      "endpoints": [],
+      "calls_external": [
+        "POST https://pay.internal/v1/charge"
+      ],
+      "db_access": false
+    },
+    {
+      "name": "InventoryClient",
+      "layer": "integration",
+      "lang": "java",
+      "loc": 120,
+      "imports": [
+        "RestTemplate"
+      ],
+      "endpoints": [],
+      "calls_external": [
+        "GET https://inv.internal/v1/stock"
+      ],
+      "db_access": false
+    },
+    {
+      "name": "NotificationClient",
+      "layer": "integration",
+      "lang": "java",
+      "loc": 95,
+      "imports": [
+        "SmtpSender"
+      ],
+      "endpoints": [],
+      "calls_external": [
+        "SMTP mail.internal"
+      ],
+      "db_access": false
+    },
+    {
+      "name": "AuthUtil",
+      "layer": "crosscutting",
+      "lang": "java",
+      "loc": 60,
+      "imports": [
+        "JwtLib"
+      ],
+      "endpoints": [],
+      "db_access": false
+    },
+    {
+      "name": "BatchJob",
+      "layer": "batch",
+      "lang": "java",
+      "loc": 200,
+      "imports": [
+        "OrderRepository",
+        "ReportWriter"
+      ],
+      "endpoints": [],
+      "db_access": true,
+      "tables": [
+        "ORDERS"
+      ]
+    }
+  ],
+  "desired_quality": [
+    "낮은 결합도",
+    "계층 분리",
+    "외부연동 격리",
+    "테스트 용이성"
+  ]
+}

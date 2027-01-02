@@ -1,0 +1,45 @@
+{
+  "system": "모듈 간 인터페이스 구현",
+  "items": [
+    {
+      "id": "인터페이스-01",
+      "name": "인터페이스 #1",
+      "schema_match": "Y",
+      "versioned": "Y",
+      "contract_test": "Y",
+      "error_spec": "Y"
+    },
+    {
+      "id": "인터페이스-02",
+      "name": "인터페이스 #2",
+      "schema_match": "N",
+      "versioned": "N",
+      "contract_test": "N",
+      "error_spec": "N"
+    },
+    {
+      "id": "인터페이스-03",
+      "name": "인터페이스 #3",
+      "schema_match": "N",
+      "versioned": "Y",
+      "contract_test": "Y",
+      "error_spec": "Y"
+    },
+    {
+      "id": "인터페이스-04",
+      "name": "인터페이스 #4",
+      "schema_match": "Y",
+      "versioned": "Y",
+      "contract_test": "Y",
+      "error_spec": "Y"
+    },
+    {
+      "id": "인터페이스-05",
+      "name": "인터페이스 #5",
+      "schema_match": "Y",
+      "versioned": "Y",
+      "contract_test": "Y",
+      "error_spec": "Y"
+    }
+  ]
+}

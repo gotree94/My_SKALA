@@ -1,0 +1,92 @@
+{
+  "dialect": "SQLite",
+  "tables": {
+    "customers": [
+      "id",
+      "name",
+      "grade",
+      "region"
+    ],
+    "orders": [
+      "id",
+      "customer_id",
+      "order_date",
+      "status",
+      "amount"
+    ],
+    "order_items": [
+      "id",
+      "order_id",
+      "product_id",
+      "qty",
+      "price"
+    ],
+    "products": [
+      "id",
+      "name",
+      "category"
+    ]
+  },
+  "queries": [
+    {
+      "id": "Q1",
+      "type": "JOIN",
+      "intent": "고객별 주문 금액 합계(고객명, 등급 포함)",
+      "joins": [
+        "customers",
+        "orders"
+      ],
+      "group_by": [
+        "customers.id",
+        "customers.name",
+        "customers.grade"
+      ],
+      "aggregates": [
+        {
+          "func": "SUM",
+          "col": "orders.amount",
+          "alias": "total_amount"
+        }
+      ]
+    },
+    {
+      "id": "Q2",
+      "type": "VIEW",
+      "name": "v_order_detail",
+      "intent": "주문상세(주문ID,고객명,상품명,수량,금액)",
+      "joins": [
+        "orders",
+        "customers",
+        "order_items",
+        "products"
+      ],
+      "select": [
+        "orders.id",
+        "customers.name",
+        "products.name",
+        "order_items.qty",
+        "order_items.price"
+      ]
+    },
+    {
+      "id": "Q3",
+      "type": "JOIN",
+      "intent": "지역별 완료 주문 건수",
+      "joins": [
+        "customers",
+        "orders"
+      ],
+      "where": "orders.status = 'DONE'",
+      "group_by": [
+        "customers.region"
+      ],
+      "aggregates": [
+        {
+          "func": "COUNT",
+          "col": "orders.id",
+          "alias": "done_cnt"
+        }
+      ]
+    }
+  ]
+}

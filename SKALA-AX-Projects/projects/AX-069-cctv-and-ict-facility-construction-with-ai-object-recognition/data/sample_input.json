@@ -1,0 +1,311 @@
+{
+  "system": "CCTV·정보통신 설비 객체인식",
+  "baseline_runs": 6,
+  "zscore_threshold": 2.5,
+  "entities": [
+    {
+      "id": "카메라-01",
+      "name": "카메라 #1",
+      "runs": [
+        {
+          "ts": "T00",
+          "false_pos": 7.0,
+          "missed_det": 7.2,
+          "fps_drop": 6.8,
+          "blur_score": 14.0
+        },
+        {
+          "ts": "T01",
+          "false_pos": 7.4,
+          "missed_det": 7.6,
+          "fps_drop": 6.0,
+          "blur_score": 14.4
+        },
+        {
+          "ts": "T02",
+          "false_pos": 7.8,
+          "missed_det": 6.8,
+          "fps_drop": 6.4,
+          "blur_score": 14.8
+        },
+        {
+          "ts": "T03",
+          "false_pos": 7.0,
+          "missed_det": 7.2,
+          "fps_drop": 6.8,
+          "blur_score": 14.0
+        },
+        {
+          "ts": "T04",
+          "false_pos": 7.4,
+          "missed_det": 7.6,
+          "fps_drop": 6.0,
+          "blur_score": 14.4
+        },
+        {
+          "ts": "T05",
+          "false_pos": 7.8,
+          "missed_det": 6.8,
+          "fps_drop": 6.4,
+          "blur_score": 14.8
+        },
+        {
+          "ts": "T06",
+          "false_pos": 7.0,
+          "missed_det": 7.2,
+          "fps_drop": 6.8,
+          "blur_score": 14.0
+        },
+        {
+          "ts": "T07",
+          "false_pos": 7.4,
+          "missed_det": 7.6,
+          "fps_drop": 6.0,
+          "blur_score": 14.4
+        },
+        {
+          "ts": "T08",
+          "false_pos": 7.8,
+          "missed_det": 6.8,
+          "fps_drop": 6.4,
+          "blur_score": 14.8
+        },
+        {
+          "ts": "T09",
+          "false_pos": 7.0,
+          "missed_det": 7.2,
+          "fps_drop": 6.8,
+          "blur_score": 14.0
+        }
+      ]
+    },
+    {
+      "id": "카메라-02",
+      "name": "카메라 #2",
+      "runs": [
+        {
+          "ts": "T00",
+          "false_pos": 8.9,
+          "missed_det": 8.8,
+          "fps_drop": 4.2,
+          "blur_score": 17.4
+        },
+        {
+          "ts": "T01",
+          "false_pos": 9.3,
+          "missed_det": 8.0,
+          "fps_drop": 4.6,
+          "blur_score": 17.8
+        },
+        {
+          "ts": "T02",
+          "false_pos": 8.5,
+          "missed_det": 8.4,
+          "fps_drop": 5.0,
+          "blur_score": 17.0
+        },
+        {
+          "ts": "T03",
+          "false_pos": 8.9,
+          "missed_det": 8.8,
+          "fps_drop": 4.2,
+          "blur_score": 17.4
+        },
+        {
+          "ts": "T04",
+          "false_pos": 9.3,
+          "missed_det": 8.0,
+          "fps_drop": 4.6,
+          "blur_score": 17.8
+        },
+        {
+          "ts": "T05",
+          "false_pos": 8.5,
+          "missed_det": 8.4,
+          "fps_drop": 5.0,
+          "blur_score": 17.0
+        },
+        {
+          "ts": "T06",
+          "false_pos": 8.9,
+          "missed_det": 8.8,
+          "fps_drop": 4.2,
+          "blur_score": 17.4
+        },
+        {
+          "ts": "T07",
+          "false_pos": 9.3,
+          "missed_det": 8.0,
+          "fps_drop": 4.6,
+          "blur_score": 17.8
+        },
+        {
+          "ts": "T08",
+          "false_pos": 8.5,
+          "missed_det": 8.4,
+          "fps_drop": 5.0,
+          "blur_score": 17.0
+        },
+        {
+          "ts": "T09",
+          "false_pos": 8.9,
+          "missed_det": 8.8,
+          "fps_drop": 4.2,
+          "blur_score": 17.4
+        }
+      ]
+    },
+    {
+      "id": "카메라-03",
+      "name": "카메라 #3",
+      "runs": [
+        {
+          "ts": "T00",
+          "false_pos": 10.8,
+          "missed_det": 5.6,
+          "fps_drop": 5.5,
+          "blur_score": 20.8
+        },
+        {
+          "ts": "T01",
+          "false_pos": 10.0,
+          "missed_det": 6.0,
+          "fps_drop": 5.9,
+          "blur_score": 20.0
+        },
+        {
+          "ts": "T02",
+          "false_pos": 10.4,
+          "missed_det": 6.4,
+          "fps_drop": 5.1,
+          "blur_score": 20.4
+        },
+        {
+          "ts": "T03",
+          "false_pos": 10.8,
+          "missed_det": 5.6,
+          "fps_drop": 5.5,
+          "blur_score": 20.8
+        },
+        {
+          "ts": "T04",
+          "false_pos": 10.0,
+          "missed_det": 6.0,
+          "fps_drop": 5.9,
+          "blur_score": 20.0
+        },
+        {
+          "ts": "T05",
+          "false_pos": 10.4,
+          "missed_det": 6.4,
+          "fps_drop": 5.1,
+          "blur_score": 20.4
+        },
+        {
+          "ts": "T06",
+          "false_pos": 10.8,
+          "missed_det": 5.6,
+          "fps_drop": 5.5,
+          "blur_score": 20.8
+        },
+        {
+          "ts": "T07",
+          "false_pos": 10.0,
+          "missed_det": 6.0,
+          "fps_drop": 5.9,
+          "blur_score": 20.0
+        },
+        {
+          "ts": "T08",
+          "false_pos": 46.0,
+          "missed_det": 6.4,
+          "fps_drop": 5.1,
+          "blur_score": 20.4
+        },
+        {
+          "ts": "T09",
+          "false_pos": 46.0,
+          "missed_det": 5.6,
+          "fps_drop": 5.5,
+          "blur_score": 20.8
+        }
+      ]
+    },
+    {
+      "id": "카메라-04",
+      "name": "카메라 #4",
+      "runs": [
+        {
+          "ts": "T00",
+          "false_pos": 7.0,
+          "missed_det": 7.2,
+          "fps_drop": 6.8,
+          "blur_score": 14.0
+        },
+        {
+          "ts": "T01",
+          "false_pos": 7.4,
+          "missed_det": 7.6,
+          "fps_drop": 6.0,
+          "blur_score": 14.4
+        },
+        {
+          "ts": "T02",
+          "false_pos": 7.8,
+          "missed_det": 6.8,
+          "fps_drop": 6.4,
+          "blur_score": 14.8
+        },
+        {
+          "ts": "T03",
+          "false_pos": 7.0,
+          "missed_det": 7.2,
+          "fps_drop": 6.8,
+          "blur_score": 14.0
+        },
+        {
+          "ts": "T04",
+          "false_pos": 7.4,
+          "missed_det": 7.6,
+          "fps_drop": 6.0,
+          "blur_score": 14.4
+        },
+        {
+          "ts": "T05",
+          "false_pos": 7.8,
+          "missed_det": 6.8,
+          "fps_drop": 6.4,
+          "blur_score": 14.8
+        },
+        {
+          "ts": "T06",
+          "false_pos": 7.0,
+          "missed_det": 7.2,
+          "fps_drop": 6.8,
+          "blur_score": 14.0
+        },
+        {
+          "ts": "T07",
+          "false_pos": 7.4,
+          "missed_det": 7.6,
+          "fps_drop": 6.0,
+          "blur_score": 14.4
+        },
+        {
+          "ts": "T08",
+          "false_pos": 7.8,
+          "missed_det": 36.8,
+          "fps_drop": 6.4,
+          "blur_score": 14.8
+        },
+        {
+          "ts": "T09",
+          "false_pos": 7.0,
+          "missed_det": 36.8,
+          "fps_drop": 6.8,
+          "blur_score": 14.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "system": "태양광 설비 결함탐지",
+  "baseline_runs": 6,
+  "zscore_threshold": 2.5,
+  "entities": [
+    {
+      "id": "어레이-01",
+      "name": "어레이 #1",
+      "runs": [
+        {
+          "ts": "T00",
+          "hotspot_cnt": 3.5,
+          "string_drop": 3.8,
+          "soiling_pct": 6.8,
+          "inverter_err": 4.2
+        },
+        {
+          "ts": "T01",
+          "hotspot_cnt": 3.9,
+          "string_drop": 4.2,
+          "soiling_pct": 6.0,
+          "inverter_err": 4.6
+        },
+        {
+          "ts": "T02",
+          "hotspot_cnt": 4.3,
+          "string_drop": 3.4,
+          "soiling_pct": 6.4,
+          "inverter_err": 5.0
+        },
+        {
+          "ts": "T03",
+          "hotspot_cnt": 3.5,
+          "string_drop": 3.8,
+          "soiling_pct": 6.8,
+          "inverter_err": 4.2
+        },
+        {
+          "ts": "T04",
+          "hotspot_cnt": 3.9,
+          "string_drop": 4.2,
+          "soiling_pct": 6.0,
+          "inverter_err": 4.6
+        },
+        {
+          "ts": "T05",
+          "hotspot_cnt": 4.3,
+          "string_drop": 3.4,
+          "soiling_pct": 6.4,
+          "inverter_err": 5.0
+        },
+        {
+          "ts": "T06",
+          "hotspot_cnt": 3.5,
+          "string_drop": 3.8,
+          "soiling_pct": 6.8,
+          "inverter_err": 4.2
+        },
+        {
+          "ts": "T07",
+          "hotspot_cnt": 3.9,
+          "string_drop": 4.2,
+          "soiling_pct": 6.0,
+          "inverter_err": 4.6
+        },
+        {
+          "ts": "T08",
+          "hotspot_cnt": 4.3,
+          "string_drop": 3.4,
+          "soiling_pct": 6.4,
+          "inverter_err": 5.0
+        },
+        {
+          "ts": "T09",
+          "hotspot_cnt": 3.5,
+          "string_drop": 3.8,
+          "soiling_pct": 6.8,
+          "inverter_err": 4.2
+        }
+      ]
+    },
+    {
+      "id": "어레이-02",
+      "name": "어레이 #2",
+      "runs": [
+        {
+          "ts": "T00",
+          "hotspot_cnt": 4.65,
+          "string_drop": 4.8,
+          "soiling_pct": 4.2,
+          "inverter_err": 5.5
+        },
+        {
+          "ts": "T01",
+          "hotspot_cnt": 5.05,
+          "string_drop": 4.0,
+          "soiling_pct": 4.6,
+          "inverter_err": 5.9
+        },
+        {
+          "ts": "T02",
+          "hotspot_cnt": 4.25,
+          "string_drop": 4.4,
+          "soiling_pct": 5.0,
+          "inverter_err": 5.1
+        },
+        {
+          "ts": "T03",
+          "hotspot_cnt": 4.65,
+          "string_drop": 4.8,
+          "soiling_pct": 4.2,
+          "inverter_err": 5.5
+        },
+        {
+          "ts": "T04",
+          "hotspot_cnt": 5.05,
+          "string_drop": 4.0,
+          "soiling_pct": 4.6,
+          "inverter_err": 5.9
+        },
+        {
+          "ts": "T05",
+          "hotspot_cnt": 4.25,
+          "string_drop": 4.4,
+          "soiling_pct": 5.0,
+          "inverter_err": 5.1
+        },
+        {
+          "ts": "T06",
+          "hotspot_cnt": 4.65,
+          "string_drop": 4.8,
+          "soiling_pct": 4.2,
+          "inverter_err": 5.5
+        },
+        {
+          "ts": "T07",
+          "hotspot_cnt": 5.05,
+          "string_drop": 4.0,
+          "soiling_pct": 4.6,
+          "inverter_err": 5.9
+        },
+        {
+          "ts": "T08",
+          "hotspot_cnt": 4.25,
+          "string_drop": 4.4,
+          "soiling_pct": 5.0,
+          "inverter_err": 5.1
+        },
+        {
+          "ts": "T09",
+          "hotspot_cnt": 4.65,
+          "string_drop": 4.8,
+          "soiling_pct": 4.2,
+          "inverter_err": 5.5
+        }
+      ]
+    },
+    {
+      "id": "어레이-03",
+      "name": "어레이 #3",
+      "runs": [
+        {
+          "ts": "T00",
+          "hotspot_cnt": 5.8,
+          "string_drop": 2.8,
+          "soiling_pct": 5.5,
+          "inverter_err": 6.8
+        },
+        {
+          "ts": "T01",
+          "hotspot_cnt": 5.0,
+          "string_drop": 3.2,
+          "soiling_pct": 5.9,
+          "inverter_err": 6.0
+        },
+        {
+          "ts": "T02",
+          "hotspot_cnt": 5.4,
+          "string_drop": 3.6,
+          "soiling_pct": 5.1,
+          "inverter_err": 6.4
+        },
+        {
+          "ts": "T03",
+          "hotspot_cnt": 5.8,
+          "string_drop": 2.8,
+          "soiling_pct": 5.5,
+          "inverter_err": 6.8
+        },
+        {
+          "ts": "T04",
+          "hotspot_cnt": 5.0,
+          "string_drop": 3.2,
+          "soiling_pct": 5.9,
+          "inverter_err": 6.0
+        },
+        {
+          "ts": "T05",
+          "hotspot_cnt": 5.4,
+          "string_drop": 3.6,
+          "soiling_pct": 5.1,
+          "inverter_err": 6.4
+        },
+        {
+          "ts": "T06",
+          "hotspot_cnt": 5.8,
+          "string_drop": 2.8,
+          "soiling_pct": 5.5,
+          "inverter_err": 6.8
+        },
+        {
+          "ts": "T07",
+          "hotspot_cnt": 5.0,
+          "string_drop": 3.2,
+          "soiling_pct": 5.9,
+          "inverter_err": 6.0
+        },
+        {
+          "ts": "T08",
+          "hotspot_cnt": 23.0,
+          "string_drop": 3.6,
+          "soiling_pct": 5.1,
+          "inverter_err": 6.4
+        },
+        {
+          "ts": "T09",
+          "hotspot_cnt": 23.0,
+          "string_drop": 2.8,
+          "soiling_pct": 5.5,
+          "inverter_err": 6.8
+        }
+      ]
+    },
+    {
+      "id": "어레이-04",
+      "name": "어레이 #4",
+      "runs": [
+        {
+          "ts": "T00",
+          "hotspot_cnt": 3.5,
+          "string_drop": 3.8,
+          "soiling_pct": 6.8,
+          "inverter_err": 4.2
+        },
+        {
+          "ts": "T01",
+          "hotspot_cnt": 3.9,
+          "string_drop": 4.2,
+          "soiling_pct": 6.0,
+          "inverter_err": 4.6
+        },
+        {
+          "ts": "T02",
+          "hotspot_cnt": 4.3,
+          "string_drop": 3.4,
+          "soiling_pct": 6.4,
+          "inverter_err": 5.0
+        },
+        {
+          "ts": "T03",
+          "hotspot_cnt": 3.5,
+          "string_drop": 3.8,
+          "soiling_pct": 6.8,
+          "inverter_err": 4.2
+        },
+        {
+          "ts": "T04",
+          "hotspot_cnt": 3.9,
+          "string_drop": 4.2,
+          "soiling_pct": 6.0,
+          "inverter_err": 4.6
+        },
+        {
+          "ts": "T05",
+          "hotspot_cnt": 4.3,
+          "string_drop": 3.4,
+          "soiling_pct": 6.4,
+          "inverter_err": 5.0
+        },
+        {
+          "ts": "T06",
+          "hotspot_cnt": 3.5,
+          "string_drop": 3.8,
+          "soiling_pct": 6.8,
+          "inverter_err": 4.2
+        },
+        {
+          "ts": "T07",
+          "hotspot_cnt": 3.9,
+          "string_drop": 4.2,
+          "soiling_pct": 6.0,
+          "inverter_err": 4.6
+        },
+        {
+          "ts": "T08",
+          "hotspot_cnt": 4.3,
+          "string_drop": 18.4,
+          "soiling_pct": 6.4,
+          "inverter_err": 5.0
+        },
+        {
+          "ts": "T09",
+          "hotspot_cnt": 3.5,
+          "string_drop": 18.4,
+          "soiling_pct": 6.8,
+          "inverter_err": 4.2
+        }
+      ]
+    }
+  ]
+}

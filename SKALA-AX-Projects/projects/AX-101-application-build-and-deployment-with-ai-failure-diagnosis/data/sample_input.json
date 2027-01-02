@@ -1,0 +1,45 @@
+{
+  "system": "빌드·배포 실패진단",
+  "items": [
+    {
+      "id": "파이프라인-01",
+      "name": "파이프라인 #1",
+      "compile_ok": "Y",
+      "test_ok": "Y",
+      "artifact_ok": "Y",
+      "deploy_ok": "Y"
+    },
+    {
+      "id": "파이프라인-02",
+      "name": "파이프라인 #2",
+      "compile_ok": "N",
+      "test_ok": "N",
+      "artifact_ok": "N",
+      "deploy_ok": "N"
+    },
+    {
+      "id": "파이프라인-03",
+      "name": "파이프라인 #3",
+      "compile_ok": "N",
+      "test_ok": "Y",
+      "artifact_ok": "Y",
+      "deploy_ok": "Y"
+    },
+    {
+      "id": "파이프라인-04",
+      "name": "파이프라인 #4",
+      "compile_ok": "Y",
+      "test_ok": "Y",
+      "artifact_ok": "Y",
+      "deploy_ok": "Y"
+    },
+    {
+      "id": "파이프라인-05",
+      "name": "파이프라인 #5",
+      "compile_ok": "Y",
+      "test_ok": "Y",
+      "artifact_ok": "Y",
+      "deploy_ok": "Y"
+    }
+  ]
+}

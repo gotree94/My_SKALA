@@ -1,0 +1,311 @@
+{
+  "system": "엣지 데이터 라벨링 품질",
+  "baseline_runs": 6,
+  "zscore_threshold": 2.5,
+  "entities": [
+    {
+      "id": "배치-01",
+      "name": "배치 #1",
+      "runs": [
+        {
+          "ts": "T00",
+          "mislabel_cnt": 7.0,
+          "ambiguous": 5.5,
+          "dup_rate": 3.8,
+          "missing_meta": 5.6
+        },
+        {
+          "ts": "T01",
+          "mislabel_cnt": 7.4,
+          "ambiguous": 5.9,
+          "dup_rate": 3.0,
+          "missing_meta": 6.0
+        },
+        {
+          "ts": "T02",
+          "mislabel_cnt": 7.8,
+          "ambiguous": 5.1,
+          "dup_rate": 3.4,
+          "missing_meta": 6.4
+        },
+        {
+          "ts": "T03",
+          "mislabel_cnt": 7.0,
+          "ambiguous": 5.5,
+          "dup_rate": 3.8,
+          "missing_meta": 5.6
+        },
+        {
+          "ts": "T04",
+          "mislabel_cnt": 7.4,
+          "ambiguous": 5.9,
+          "dup_rate": 3.0,
+          "missing_meta": 6.0
+        },
+        {
+          "ts": "T05",
+          "mislabel_cnt": 7.8,
+          "ambiguous": 5.1,
+          "dup_rate": 3.4,
+          "missing_meta": 6.4
+        },
+        {
+          "ts": "T06",
+          "mislabel_cnt": 7.0,
+          "ambiguous": 5.5,
+          "dup_rate": 3.8,
+          "missing_meta": 5.6
+        },
+        {
+          "ts": "T07",
+          "mislabel_cnt": 7.4,
+          "ambiguous": 5.9,
+          "dup_rate": 3.0,
+          "missing_meta": 6.0
+        },
+        {
+          "ts": "T08",
+          "mislabel_cnt": 7.8,
+          "ambiguous": 5.1,
+          "dup_rate": 3.4,
+          "missing_meta": 6.4
+        },
+        {
+          "ts": "T09",
+          "mislabel_cnt": 7.0,
+          "ambiguous": 5.5,
+          "dup_rate": 3.8,
+          "missing_meta": 5.6
+        }
+      ]
+    },
+    {
+      "id": "배치-02",
+      "name": "배치 #2",
+      "runs": [
+        {
+          "ts": "T00",
+          "mislabel_cnt": 8.9,
+          "ambiguous": 6.8,
+          "dup_rate": 2.1,
+          "missing_meta": 7.2
+        },
+        {
+          "ts": "T01",
+          "mislabel_cnt": 9.3,
+          "ambiguous": 6.0,
+          "dup_rate": 2.5,
+          "missing_meta": 7.6
+        },
+        {
+          "ts": "T02",
+          "mislabel_cnt": 8.5,
+          "ambiguous": 6.4,
+          "dup_rate": 2.9,
+          "missing_meta": 6.8
+        },
+        {
+          "ts": "T03",
+          "mislabel_cnt": 8.9,
+          "ambiguous": 6.8,
+          "dup_rate": 2.1,
+          "missing_meta": 7.2
+        },
+        {
+          "ts": "T04",
+          "mislabel_cnt": 9.3,
+          "ambiguous": 6.0,
+          "dup_rate": 2.5,
+          "missing_meta": 7.6
+        },
+        {
+          "ts": "T05",
+          "mislabel_cnt": 8.5,
+          "ambiguous": 6.4,
+          "dup_rate": 2.9,
+          "missing_meta": 6.8
+        },
+        {
+          "ts": "T06",
+          "mislabel_cnt": 8.9,
+          "ambiguous": 6.8,
+          "dup_rate": 2.1,
+          "missing_meta": 7.2
+        },
+        {
+          "ts": "T07",
+          "mislabel_cnt": 9.3,
+          "ambiguous": 6.0,
+          "dup_rate": 2.5,
+          "missing_meta": 7.6
+        },
+        {
+          "ts": "T08",
+          "mislabel_cnt": 8.5,
+          "ambiguous": 6.4,
+          "dup_rate": 2.9,
+          "missing_meta": 6.8
+        },
+        {
+          "ts": "T09",
+          "mislabel_cnt": 8.9,
+          "ambiguous": 6.8,
+          "dup_rate": 2.1,
+          "missing_meta": 7.2
+        }
+      ]
+    },
+    {
+      "id": "배치-03",
+      "name": "배치 #3",
+      "runs": [
+        {
+          "ts": "T00",
+          "mislabel_cnt": 10.8,
+          "ambiguous": 4.2,
+          "dup_rate": 2.95,
+          "missing_meta": 8.8
+        },
+        {
+          "ts": "T01",
+          "mislabel_cnt": 10.0,
+          "ambiguous": 4.6,
+          "dup_rate": 3.35,
+          "missing_meta": 8.0
+        },
+        {
+          "ts": "T02",
+          "mislabel_cnt": 10.4,
+          "ambiguous": 5.0,
+          "dup_rate": 2.55,
+          "missing_meta": 8.4
+        },
+        {
+          "ts": "T03",
+          "mislabel_cnt": 10.8,
+          "ambiguous": 4.2,
+          "dup_rate": 2.95,
+          "missing_meta": 8.8
+        },
+        {
+          "ts": "T04",
+          "mislabel_cnt": 10.0,
+          "ambiguous": 4.6,
+          "dup_rate": 3.35,
+          "missing_meta": 8.0
+        },
+        {
+          "ts": "T05",
+          "mislabel_cnt": 10.4,
+          "ambiguous": 5.0,
+          "dup_rate": 2.55,
+          "missing_meta": 8.4
+        },
+        {
+          "ts": "T06",
+          "mislabel_cnt": 10.8,
+          "ambiguous": 4.2,
+          "dup_rate": 2.95,
+          "missing_meta": 8.8
+        },
+        {
+          "ts": "T07",
+          "mislabel_cnt": 10.0,
+          "ambiguous": 4.6,
+          "dup_rate": 3.35,
+          "missing_meta": 8.0
+        },
+        {
+          "ts": "T08",
+          "mislabel_cnt": 46.0,
+          "ambiguous": 5.0,
+          "dup_rate": 2.55,
+          "missing_meta": 8.4
+        },
+        {
+          "ts": "T09",
+          "mislabel_cnt": 46.0,
+          "ambiguous": 4.2,
+          "dup_rate": 2.95,
+          "missing_meta": 8.8
+        }
+      ]
+    },
+    {
+      "id": "배치-04",
+      "name": "배치 #4",
+      "runs": [
+        {
+          "ts": "T00",
+          "mislabel_cnt": 7.0,
+          "ambiguous": 5.5,
+          "dup_rate": 3.8,
+          "missing_meta": 5.6
+        },
+        {
+          "ts": "T01",
+          "mislabel_cnt": 7.4,
+          "ambiguous": 5.9,
+          "dup_rate": 3.0,
+          "missing_meta": 6.0
+        },
+        {
+          "ts": "T02",
+          "mislabel_cnt": 7.8,
+          "ambiguous": 5.1,
+          "dup_rate": 3.4,
+          "missing_meta": 6.4
+        },
+        {
+          "ts": "T03",
+          "mislabel_cnt": 7.0,
+          "ambiguous": 5.5,
+          "dup_rate": 3.8,
+          "missing_meta": 5.6
+        },
+        {
+          "ts": "T04",
+          "mislabel_cnt": 7.4,
+          "ambiguous": 5.9,
+          "dup_rate": 3.0,
+          "missing_meta": 6.0
+        },
+        {
+          "ts": "T05",
+          "mislabel_cnt": 7.8,
+          "ambiguous": 5.1,
+          "dup_rate": 3.4,
+          "missing_meta": 6.4
+        },
+        {
+          "ts": "T06",
+          "mislabel_cnt": 7.0,
+          "ambiguous": 5.5,
+          "dup_rate": 3.8,
+          "missing_meta": 5.6
+        },
+        {
+          "ts": "T07",
+          "mislabel_cnt": 7.4,
+          "ambiguous": 5.9,
+          "dup_rate": 3.0,
+          "missing_meta": 6.0
+        },
+        {
+          "ts": "T08",
+          "mislabel_cnt": 7.8,
+          "ambiguous": 27.6,
+          "dup_rate": 3.4,
+          "missing_meta": 6.4
+        },
+        {
+          "ts": "T09",
+          "mislabel_cnt": 7.0,
+          "ambiguous": 27.6,
+          "dup_rate": 3.8,
+          "missing_meta": 5.6
+        }
+      ]
+    }
+  ]
+}

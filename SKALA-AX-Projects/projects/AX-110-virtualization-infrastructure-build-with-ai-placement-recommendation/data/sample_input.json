@@ -1,0 +1,46 @@
+{
+  "system": "가상화 인프라 배치추천",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "호스트-01",
+      "name": "호스트 #1",
+      "cpu_over": 88.0,
+      "mem_over": 88.0,
+      "vm_count": 35.2,
+      "io_wait": 44.0
+    },
+    {
+      "id": "호스트-02",
+      "name": "호스트 #2",
+      "cpu_over": 43.0,
+      "mem_over": 51.0,
+      "vm_count": 14.0,
+      "io_wait": 21.5
+    },
+    {
+      "id": "호스트-03",
+      "name": "호스트 #3",
+      "cpu_over": 51.0,
+      "mem_over": 35.0,
+      "vm_count": 17.2,
+      "io_wait": 25.5
+    },
+    {
+      "id": "호스트-04",
+      "name": "호스트 #4",
+      "cpu_over": 35.0,
+      "mem_over": 43.0,
+      "vm_count": 20.4,
+      "io_wait": 17.5
+    },
+    {
+      "id": "호스트-05",
+      "name": "호스트 #5",
+      "cpu_over": 43.0,
+      "mem_over": 51.0,
+      "vm_count": 14.0,
+      "io_wait": 21.5
+    }
+  ]
+}

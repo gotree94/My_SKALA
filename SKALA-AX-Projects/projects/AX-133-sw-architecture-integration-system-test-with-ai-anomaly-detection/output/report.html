@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<title>AX-133 통합/시스템 테스트 AI 이상탐지</title>
+<style>
+body{font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;margin:24px;color:#1a1a1a}
+table{border-collapse:collapse;width:100%;margin:8px 0 20px}
+th,td{border:1px solid #d9e2ec;padding:7px;font-size:13px;vertical-align:top}
+th{background:#f0f4f8} .FAIL{color:#c62828;font-weight:700} .WARN{color:#ef6c00;font-weight:700} .PASS{color:#2e7d32;font-weight:700}
+.summary{background:#f7fafc;border:1px solid #d9e2ec;padding:12px;border-radius:6px}
+</style></head><body>
+<h1>AX-133 SW아키텍처 통합/시스템 테스트 AI 이상탐지</h1>
+<div class="summary">
+<p><b>시스템:</b> 주문/결제 마이크로서비스 통합 시스템 / <b>테스트 ID:</b> SIT-2027-001</p>
+<p><b>기준선:</b> 처음 10회 / <b>Z-score 임계치:</b> 3.0 / <b>종합판정:</b> <span class="FAIL">FAIL</span></p>
+<p>주문/결제 마이크로서비스 통합 시스템 통합/시스템 테스트(SIT-2027-001): 3개 서비스 중 FAIL 2건, WARN 0건, 총 이상 4건 -> FAIL.</p>
+</div>
+<h2>서비스별 결과</h2>
+<table><thead><tr><th>서비스</th><th>엔드포인트</th><th>테스트구간</th><th>이상건수</th><th>판정</th><th>조치</th></tr></thead>
+<tbody><tr><td>api-gateway</td><td>/checkout</td><td>2</td><td>2</td><td class='FAIL'>FAIL</td><td>배포 차단/롤백 검토. 원인 로그·트레이스 추적 및 부하/의존성 점검 필요.</td></tr><tr><td>order-service</td><td>/orders</td><td>2</td><td>0</td><td class='PASS'>PASS</td><td>정상 범위 내. 현행 기준선 유지.</td></tr><tr><td>payment-service</td><td>/pay</td><td>2</td><td>2</td><td class='FAIL'>FAIL</td><td>배포 차단/롤백 검토. 원인 로그·트레이스 추적 및 부하/의존성 점검 필요.</td></tr></tbody></table>
+<h2>이상 상세</h2>
+<h3>api-gateway</h3><table><thead><tr><th>시각</th><th>유형</th><th>심각도</th><th>max Z</th><th>지표</th></tr></thead><tbody><tr><td>10:10</td><td>서비스 장애 징후</td><td>높음</td><td>101.79</td><td>지연시간(ms)=480 (avg 124.3, z=101.79); 에러율(%)=0.4 (avg 0.19, z=3.9); 처리량(rps)=198 (avg 210.0, z=4.3); CPU(%)=55 (avg 35.5, z=24.19); 메모리(%)=54 (avg 50.1, z=3.43)</td></tr><tr><td>10:11</td><td>서비스 장애 징후</td><td>높음</td><td>113.24</td><td>지연시간(ms)=520 (avg 124.3, z=113.24); 에러율(%)=0.6 (avg 0.19, z=7.61); 처리량(rps)=190 (avg 210.0, z=7.16); CPU(%)=60 (avg 35.5, z=30.39); 메모리(%)=55 (avg 50.1, z=4.31)</td></tr></tbody></table>
+<h3>payment-service</h3><table><thead><tr><th>시각</th><th>유형</th><th>심각도</th><th>max Z</th><th>지표</th></tr></thead><tbody><tr><td>10:10</td><td>서비스 장애 징후</td><td>높음</td><td>67.99</td><td>지연시간(ms)=260 (avg 202.7, z=12.75); 에러율(%)=4.8 (avg 0.5, z=67.99); 처리량(rps)=70 (avg 119.5, z=48.31); CPU(%)=72 (avg 40.5, z=63.0); 메모리(%)=81 (avg 56.5, z=23.91)</td></tr><tr><td>10:11</td><td>서비스 장애 징후</td><td>높음</td><td>105.94</td><td>지연시간(ms)=310 (avg 202.7, z=23.87); 에러율(%)=7.2 (avg 0.5, z=105.94); 처리량(rps)=55 (avg 119.5, z=62.95); CPU(%)=85 (avg 40.5, z=89.0); 메모리(%)=88 (avg 56.5, z=30.74)</td></tr></tbody></table>
+</body></html>

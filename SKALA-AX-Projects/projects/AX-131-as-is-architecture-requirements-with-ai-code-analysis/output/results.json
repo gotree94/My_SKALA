@@ -1,0 +1,299 @@
+{
+  "system": "레거시 주문 플랫폼(As-Is)",
+  "module_count": 8,
+  "dependency_count": 18,
+  "finding_count": 6,
+  "high_finding_count": 2,
+  "requirement_count": 7,
+  "risk": "HIGH",
+  "layers": {
+    "application": [
+      "OrderService"
+    ],
+    "batch": [
+      "BatchJob"
+    ],
+    "crosscutting": [
+      "AuthUtil"
+    ],
+    "data": [
+      "OrderRepository"
+    ],
+    "integration": [
+      "InventoryClient",
+      "NotificationClient",
+      "PaymentClient"
+    ],
+    "presentation": [
+      "OrderController"
+    ]
+  },
+  "modules": [
+    {
+      "module": "OrderService",
+      "layer": "application",
+      "loc": 860,
+      "fan_out": 4,
+      "fan_in": 1,
+      "endpoints": 0,
+      "tables": 0
+    },
+    {
+      "module": "OrderRepository",
+      "layer": "data",
+      "loc": 310,
+      "fan_out": 2,
+      "fan_in": 2,
+      "endpoints": 0,
+      "tables": 2
+    },
+    {
+      "module": "OrderController",
+      "layer": "presentation",
+      "loc": 420,
+      "fan_out": 3,
+      "fan_in": 0,
+      "endpoints": 2,
+      "tables": 0
+    },
+    {
+      "module": "PaymentClient",
+      "layer": "integration",
+      "loc": 150,
+      "fan_out": 2,
+      "fan_in": 1,
+      "endpoints": 0,
+      "tables": 0
+    },
+    {
+      "module": "InventoryClient",
+      "layer": "integration",
+      "loc": 120,
+      "fan_out": 2,
+      "fan_in": 1,
+      "endpoints": 0,
+      "tables": 0
+    },
+    {
+      "module": "NotificationClient",
+      "layer": "integration",
+      "loc": 95,
+      "fan_out": 2,
+      "fan_in": 1,
+      "endpoints": 0,
+      "tables": 0
+    },
+    {
+      "module": "BatchJob",
+      "layer": "batch",
+      "loc": 200,
+      "fan_out": 2,
+      "fan_in": 0,
+      "endpoints": 0,
+      "tables": 1
+    },
+    {
+      "module": "AuthUtil",
+      "layer": "crosscutting",
+      "loc": 60,
+      "fan_out": 1,
+      "fan_in": 1,
+      "endpoints": 0,
+      "tables": 0
+    }
+  ],
+  "dependencies": [
+    {
+      "from": "OrderController",
+      "to": "OrderService",
+      "kind": "import"
+    },
+    {
+      "from": "OrderController",
+      "to": "AuthUtil",
+      "kind": "import"
+    },
+    {
+      "from": "OrderController",
+      "to": "OrderDTO",
+      "kind": "import"
+    },
+    {
+      "from": "OrderService",
+      "to": "OrderRepository",
+      "kind": "import"
+    },
+    {
+      "from": "OrderService",
+      "to": "PaymentClient",
+      "kind": "import"
+    },
+    {
+      "from": "OrderService",
+      "to": "InventoryClient",
+      "kind": "import"
+    },
+    {
+      "from": "OrderService",
+      "to": "NotificationClient",
+      "kind": "import"
+    },
+    {
+      "from": "OrderRepository",
+      "to": "JdbcTemplate",
+      "kind": "import"
+    },
+    {
+      "from": "OrderRepository",
+      "to": "OrderEntity",
+      "kind": "import"
+    },
+    {
+      "from": "PaymentClient",
+      "to": "RestTemplate",
+      "kind": "import"
+    },
+    {
+      "from": "PaymentClient",
+      "to": "POST https://pay.internal/v1/charge",
+      "kind": "external_call"
+    },
+    {
+      "from": "InventoryClient",
+      "to": "RestTemplate",
+      "kind": "import"
+    },
+    {
+      "from": "InventoryClient",
+      "to": "GET https://inv.internal/v1/stock",
+      "kind": "external_call"
+    },
+    {
+      "from": "NotificationClient",
+      "to": "SmtpSender",
+      "kind": "import"
+    },
+    {
+      "from": "NotificationClient",
+      "to": "SMTP mail.internal",
+      "kind": "external_call"
+    },
+    {
+      "from": "AuthUtil",
+      "to": "JwtLib",
+      "kind": "import"
+    },
+    {
+      "from": "BatchJob",
+      "to": "OrderRepository",
+      "kind": "import"
+    },
+    {
+      "from": "BatchJob",
+      "to": "ReportWriter",
+      "kind": "import"
+    }
+  ],
+  "findings": [
+    {
+      "module": "OrderController",
+      "severity": "MED",
+      "type": "코드스멜",
+      "detail": "god_class_hint",
+      "req": "리팩터링 요구사항화"
+    },
+    {
+      "module": "OrderService",
+      "severity": "HIGH",
+      "type": "대형 모듈",
+      "detail": "LOC 860 (>=500). 책임 분리 필요.",
+      "req": "모듈 분해/책임 경계 명세"
+    },
+    {
+      "module": "OrderService",
+      "severity": "HIGH",
+      "type": "높은 결합도",
+      "detail": "의존성 4개. 변경 파급 위험.",
+      "req": "인터페이스/포트 분리"
+    },
+    {
+      "module": "OrderService",
+      "severity": "MED",
+      "type": "코드스멜",
+      "detail": "high_coupling",
+      "req": "리팩터링 요구사항화"
+    },
+    {
+      "module": "OrderService",
+      "severity": "MED",
+      "type": "코드스멜",
+      "detail": "long_method_hint",
+      "req": "리팩터링 요구사항화"
+    },
+    {
+      "module": "OrderRepository,BatchJob",
+      "severity": "MED",
+      "type": "공유 테이블 결합",
+      "detail": "테이블 ORDERS 공동 접근(OrderRepository, BatchJob)",
+      "req": "소유권/접근 경계 명세"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "AR-01",
+      "area": "계층 구조",
+      "statement": "프레젠테이션/애플리케이션/데이터/연동 계층 의존 방향을 단방향으로 강제한다.",
+      "rationale": "현행 레이어: application, batch, crosscutting, data, integration, presentation",
+      "priority": "HIGH"
+    },
+    {
+      "id": "AR-02",
+      "area": "외부 연동",
+      "statement": "외부 시스템 호출은 integration 어댑터로 격리하고 타임아웃/재시도/서킷브레이커를 명세한다.",
+      "rationale": "외부 연동 결합 및 장애 전파 방지",
+      "priority": "HIGH"
+    },
+    {
+      "id": "AR-03",
+      "area": "데이터 소유권",
+      "statement": "테이블 소유 모듈을 단일화하고 타 모듈은 API/도메인 서비스로만 접근한다.",
+      "rationale": "공유 테이블 결합 제거",
+      "priority": "HIGH"
+    },
+    {
+      "id": "AR-04",
+      "area": "의존성 관리",
+      "statement": "OrderService의 외부 의존을 포트/인터페이스로 추상화하고 의존성 개수를 제한한다.",
+      "rationale": "고결합 모듈 발견",
+      "priority": "HIGH"
+    },
+    {
+      "id": "AR-05",
+      "area": "모듈 분해",
+      "statement": "500 LOC 이상 모듈을 유스케이스 단위로 분해하고 단일 책임을 명세한다.",
+      "rationale": "대형 모듈 발견",
+      "priority": "MED"
+    },
+    {
+      "id": "AR-06",
+      "area": "테스트 용이성",
+      "statement": "핵심 유스케이스에 대해 계약 테스트/단위 테스트 기준(커버리지·경계조건)을 명세한다.",
+      "rationale": "회귀 방지",
+      "priority": "MED"
+    },
+    {
+      "id": "AR-07",
+      "area": "관측성",
+      "statement": "서비스 간 호출에 상관관계 ID, 구조화 로그, 핵심 지표(지연/에러율)를 표준화한다.",
+      "rationale": "통합/운영 가시성",
+      "priority": "MED"
+    }
+  ],
+  "desired_quality": [
+    "낮은 결합도",
+    "계층 분리",
+    "외부연동 격리",
+    "테스트 용이성"
+  ],
+  "summary_ko": "레거시 주문 플랫폼(As-Is) As-Is 분석: 모듈 8개, 의존 18건, 이슈 6건(HIGH 2), 도출 요구사항 7건 (위험 HIGH)."
+}

@@ -1,0 +1,314 @@
+{
+  "system": "주문/결제 마이크로서비스 통합 시스템",
+  "test_id": "SIT-2027-001",
+  "baseline_runs": 10,
+  "zscore_threshold": 3.0,
+  "services": [
+    {
+      "name": "api-gateway",
+      "endpoint": "/checkout",
+      "runs": [
+        {
+          "ts": "10:00",
+          "latency_ms": 120,
+          "error_rate_pct": 0.2,
+          "throughput_rps": 210,
+          "cpu_pct": 35,
+          "mem_pct": 48
+        },
+        {
+          "ts": "10:01",
+          "latency_ms": 125,
+          "error_rate_pct": 0.1,
+          "throughput_rps": 215,
+          "cpu_pct": 36,
+          "mem_pct": 49
+        },
+        {
+          "ts": "10:02",
+          "latency_ms": 118,
+          "error_rate_pct": 0.2,
+          "throughput_rps": 208,
+          "cpu_pct": 34,
+          "mem_pct": 49
+        },
+        {
+          "ts": "10:03",
+          "latency_ms": 130,
+          "error_rate_pct": 0.3,
+          "throughput_rps": 205,
+          "cpu_pct": 37,
+          "mem_pct": 50
+        },
+        {
+          "ts": "10:04",
+          "latency_ms": 122,
+          "error_rate_pct": 0.2,
+          "throughput_rps": 212,
+          "cpu_pct": 35,
+          "mem_pct": 50
+        },
+        {
+          "ts": "10:05",
+          "latency_ms": 128,
+          "error_rate_pct": 0.2,
+          "throughput_rps": 209,
+          "cpu_pct": 36,
+          "mem_pct": 50
+        },
+        {
+          "ts": "10:06",
+          "latency_ms": 123,
+          "error_rate_pct": 0.1,
+          "throughput_rps": 211,
+          "cpu_pct": 35,
+          "mem_pct": 51
+        },
+        {
+          "ts": "10:07",
+          "latency_ms": 127,
+          "error_rate_pct": 0.2,
+          "throughput_rps": 207,
+          "cpu_pct": 36,
+          "mem_pct": 51
+        },
+        {
+          "ts": "10:08",
+          "latency_ms": 124,
+          "error_rate_pct": 0.2,
+          "throughput_rps": 213,
+          "cpu_pct": 35,
+          "mem_pct": 51
+        },
+        {
+          "ts": "10:09",
+          "latency_ms": 126,
+          "error_rate_pct": 0.2,
+          "throughput_rps": 210,
+          "cpu_pct": 36,
+          "mem_pct": 52
+        },
+        {
+          "ts": "10:10",
+          "latency_ms": 480,
+          "error_rate_pct": 0.4,
+          "throughput_rps": 198,
+          "cpu_pct": 55,
+          "mem_pct": 54
+        },
+        {
+          "ts": "10:11",
+          "latency_ms": 520,
+          "error_rate_pct": 0.6,
+          "throughput_rps": 190,
+          "cpu_pct": 60,
+          "mem_pct": 55
+        }
+      ]
+    },
+    {
+      "name": "order-service",
+      "endpoint": "/orders",
+      "runs": [
+        {
+          "ts": "10:00",
+          "latency_ms": 80,
+          "error_rate_pct": 0.0,
+          "throughput_rps": 180,
+          "cpu_pct": 30,
+          "mem_pct": 42
+        },
+        {
+          "ts": "10:01",
+          "latency_ms": 82,
+          "error_rate_pct": 0.1,
+          "throughput_rps": 182,
+          "cpu_pct": 31,
+          "mem_pct": 42
+        },
+        {
+          "ts": "10:02",
+          "latency_ms": 79,
+          "error_rate_pct": 0.0,
+          "throughput_rps": 181,
+          "cpu_pct": 30,
+          "mem_pct": 43
+        },
+        {
+          "ts": "10:03",
+          "latency_ms": 81,
+          "error_rate_pct": 0.0,
+          "throughput_rps": 179,
+          "cpu_pct": 30,
+          "mem_pct": 43
+        },
+        {
+          "ts": "10:04",
+          "latency_ms": 83,
+          "error_rate_pct": 0.1,
+          "throughput_rps": 180,
+          "cpu_pct": 31,
+          "mem_pct": 43
+        },
+        {
+          "ts": "10:05",
+          "latency_ms": 80,
+          "error_rate_pct": 0.0,
+          "throughput_rps": 183,
+          "cpu_pct": 30,
+          "mem_pct": 44
+        },
+        {
+          "ts": "10:06",
+          "latency_ms": 82,
+          "error_rate_pct": 0.0,
+          "throughput_rps": 181,
+          "cpu_pct": 31,
+          "mem_pct": 44
+        },
+        {
+          "ts": "10:07",
+          "latency_ms": 81,
+          "error_rate_pct": 0.1,
+          "throughput_rps": 180,
+          "cpu_pct": 30,
+          "mem_pct": 44
+        },
+        {
+          "ts": "10:08",
+          "latency_ms": 79,
+          "error_rate_pct": 0.0,
+          "throughput_rps": 182,
+          "cpu_pct": 30,
+          "mem_pct": 44
+        },
+        {
+          "ts": "10:09",
+          "latency_ms": 82,
+          "error_rate_pct": 0.0,
+          "throughput_rps": 181,
+          "cpu_pct": 31,
+          "mem_pct": 45
+        },
+        {
+          "ts": "10:10",
+          "latency_ms": 81,
+          "error_rate_pct": 0.0,
+          "throughput_rps": 181,
+          "cpu_pct": 31,
+          "mem_pct": 45
+        },
+        {
+          "ts": "10:11",
+          "latency_ms": 82,
+          "error_rate_pct": 0.1,
+          "throughput_rps": 180,
+          "cpu_pct": 30,
+          "mem_pct": 45
+        }
+      ]
+    },
+    {
+      "name": "payment-service",
+      "endpoint": "/pay",
+      "runs": [
+        {
+          "ts": "10:00",
+          "latency_ms": 200,
+          "error_rate_pct": 0.5,
+          "throughput_rps": 120,
+          "cpu_pct": 40,
+          "mem_pct": 55
+        },
+        {
+          "ts": "10:01",
+          "latency_ms": 210,
+          "error_rate_pct": 0.4,
+          "throughput_rps": 118,
+          "cpu_pct": 41,
+          "mem_pct": 55
+        },
+        {
+          "ts": "10:02",
+          "latency_ms": 195,
+          "error_rate_pct": 0.5,
+          "throughput_rps": 121,
+          "cpu_pct": 40,
+          "mem_pct": 56
+        },
+        {
+          "ts": "10:03",
+          "latency_ms": 205,
+          "error_rate_pct": 0.6,
+          "throughput_rps": 119,
+          "cpu_pct": 41,
+          "mem_pct": 56
+        },
+        {
+          "ts": "10:04",
+          "latency_ms": 198,
+          "error_rate_pct": 0.5,
+          "throughput_rps": 120,
+          "cpu_pct": 40,
+          "mem_pct": 56
+        },
+        {
+          "ts": "10:05",
+          "latency_ms": 208,
+          "error_rate_pct": 0.4,
+          "throughput_rps": 118,
+          "cpu_pct": 41,
+          "mem_pct": 57
+        },
+        {
+          "ts": "10:06",
+          "latency_ms": 202,
+          "error_rate_pct": 0.5,
+          "throughput_rps": 119,
+          "cpu_pct": 40,
+          "mem_pct": 57
+        },
+        {
+          "ts": "10:07",
+          "latency_ms": 206,
+          "error_rate_pct": 0.5,
+          "throughput_rps": 120,
+          "cpu_pct": 41,
+          "mem_pct": 57
+        },
+        {
+          "ts": "10:08",
+          "latency_ms": 199,
+          "error_rate_pct": 0.6,
+          "throughput_rps": 121,
+          "cpu_pct": 40,
+          "mem_pct": 58
+        },
+        {
+          "ts": "10:09",
+          "latency_ms": 204,
+          "error_rate_pct": 0.5,
+          "throughput_rps": 119,
+          "cpu_pct": 41,
+          "mem_pct": 58
+        },
+        {
+          "ts": "10:10",
+          "latency_ms": 260,
+          "error_rate_pct": 4.8,
+          "throughput_rps": 70,
+          "cpu_pct": 72,
+          "mem_pct": 81
+        },
+        {
+          "ts": "10:11",
+          "latency_ms": 310,
+          "error_rate_pct": 7.2,
+          "throughput_rps": 55,
+          "cpu_pct": 85,
+          "mem_pct": 88
+        }
+      ]
+    }
+  ]
+}

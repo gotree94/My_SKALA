@@ -1,0 +1,45 @@
+{
+  "system": "임베디드 애플리케이션 모듈",
+  "items": [
+    {
+      "id": "모듈-01",
+      "name": "모듈 #1",
+      "stack_budget": 16.0,
+      "no_dynamic": "Y",
+      "wdt_fed": "Y",
+      "build_ok": "Y"
+    },
+    {
+      "id": "모듈-02",
+      "name": "모듈 #2",
+      "stack_budget": 96.0,
+      "no_dynamic": "N",
+      "wdt_fed": "N",
+      "build_ok": "N"
+    },
+    {
+      "id": "모듈-03",
+      "name": "모듈 #3",
+      "stack_budget": 96.0,
+      "no_dynamic": "Y",
+      "wdt_fed": "Y",
+      "build_ok": "Y"
+    },
+    {
+      "id": "모듈-04",
+      "name": "모듈 #4",
+      "stack_budget": 16.0,
+      "no_dynamic": "Y",
+      "wdt_fed": "Y",
+      "build_ok": "Y"
+    },
+    {
+      "id": "모듈-05",
+      "name": "모듈 #5",
+      "stack_budget": 16.0,
+      "no_dynamic": "Y",
+      "wdt_fed": "Y",
+      "build_ok": "Y"
+    }
+  ]
+}

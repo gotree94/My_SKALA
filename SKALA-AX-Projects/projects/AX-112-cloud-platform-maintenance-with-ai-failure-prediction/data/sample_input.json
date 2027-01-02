@@ -1,0 +1,46 @@
+{
+  "system": "클라우드 플랫폼 장애예측",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "노드-01",
+      "name": "노드 #1",
+      "cpu_pct": 88.0,
+      "mem_pct": 88.0,
+      "disk_pct": 88.0,
+      "err_rate": 8.8
+    },
+    {
+      "id": "노드-02",
+      "name": "노드 #2",
+      "cpu_pct": 43.0,
+      "mem_pct": 51.0,
+      "disk_pct": 35.0,
+      "err_rate": 4.3
+    },
+    {
+      "id": "노드-03",
+      "name": "노드 #3",
+      "cpu_pct": 51.0,
+      "mem_pct": 35.0,
+      "disk_pct": 43.0,
+      "err_rate": 5.1
+    },
+    {
+      "id": "노드-04",
+      "name": "노드 #4",
+      "cpu_pct": 35.0,
+      "mem_pct": 43.0,
+      "disk_pct": 51.0,
+      "err_rate": 3.5
+    },
+    {
+      "id": "노드-05",
+      "name": "노드 #5",
+      "cpu_pct": 43.0,
+      "mem_pct": 51.0,
+      "disk_pct": 35.0,
+      "err_rate": 4.3
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "dialect": "SQLite",
+  "table_count": 4,
+  "query_count": 3,
+  "valid_count": 3,
+  "queries": [
+    {
+      "id": "Q1",
+      "type": "JOIN",
+      "intent": "고객별 주문 금액 합계(고객명, 등급 포함)",
+      "sql": "SELECT customers.id, customers.name, customers.grade, SUM(orders.amount) AS total_amount\nFROM customers\nJOIN orders ON orders.customer_id = customers.id\nGROUP BY customers.id, customers.name, customers.grade;",
+      "join_conditions": [
+        "orders.customer_id = customers.id"
+      ],
+      "errors": [],
+      "checks": {
+        "join_condition_present": true,
+        "no_select_star": true,
+        "valid_columns": true,
+        "view_has_name": true,
+        "all_tables_connected": true
+      },
+      "valid": true
+    },
+    {
+      "id": "Q2",
+      "type": "VIEW",
+      "intent": "주문상세(주문ID,고객명,상품명,수량,금액)",
+      "sql": "CREATE VIEW v_order_detail AS\nSELECT orders.id, customers.name, products.name, order_items.qty, order_items.price\nFROM customers\nJOIN orders ON orders.customer_id = customers.id\nJOIN order_items ON order_items.order_id = orders.id\nJOIN products ON order_items.product_id = products.id;",
+      "join_conditions": [
+        "orders.customer_id = customers.id",
+        "order_items.order_id = orders.id",
+        "order_items.product_id = products.id"
+      ],
+      "errors": [],
+      "checks": {
+        "join_condition_present": true,
+        "no_select_star": true,
+        "valid_columns": true,
+        "view_has_name": true,
+        "all_tables_connected": true
+      },
+      "valid": true
+    },
+    {
+      "id": "Q3",
+      "type": "JOIN",
+      "intent": "지역별 완료 주문 건수",
+      "sql": "SELECT customers.region, COUNT(orders.id) AS done_cnt\nFROM customers\nJOIN orders ON orders.customer_id = customers.id\nWHERE orders.status = 'DONE'\nGROUP BY customers.region;",
+      "join_conditions": [
+        "orders.customer_id = customers.id"
+      ],
+      "errors": [],
+      "checks": {
+        "join_condition_present": true,
+        "no_select_star": true,
+        "valid_columns": true,
+        "view_has_name": true,
+        "all_tables_connected": true
+      },
+      "valid": true
+    }
+  ],
+  "summary_ko": "SQLite 조인/뷰 SQL 생성: 3건 중 3건 정적검증 통과 (테이블 4개)."
+}

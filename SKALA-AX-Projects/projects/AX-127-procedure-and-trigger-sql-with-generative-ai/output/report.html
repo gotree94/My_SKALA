@@ -1,0 +1,21 @@
+<!doctype html><html lang=ko><head><meta charset=utf-8><title>AX-127 프로시저/트리거 SQL</title>
+<style>body{font-family:'Malgun Gothic',sans-serif;margin:24px}pre{background:#f4f7fa;padding:12px;border:1px solid #d9e2ec;overflow:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid #d9e2ec;padding:6px}th{background:#f0f4f8}.PASS{color:#2e7d32;font-weight:700}.FAIL{color:#c62828;font-weight:700}</style></head>
+<body><h1>AX-127 생성형 AI 프로시저/트리거 SQL 생성</h1><p>MySQL 프로시저/트리거 SQL 생성: 2건 중 2건 정적검증, 동작시험 3/3 통과 -> PASS.</p><h3>P1 PROCEDURE sp_cancel_order <span class="PASS">PASS</span></h3><p>주문이 CREATED 상태일 때만 CANCELLED로 변경</p><pre>DELIMITER $$
+CREATE PROCEDURE sp_cancel_order(p_order_id INT)
+BEGIN
+    UPDATE orders
+    SET status = 'CANCELLED'
+    WHERE id = p_order_id
+      AND status = 'CREATED';
+END$$
+DELIMITER ;</pre><h3>T1 TRIGGER trg_orders_status_audit <span class="PASS">PASS</span></h3><p>주문 상태 변경 시 감사 로그 기록</p><pre>DELIMITER $$
+CREATE TRIGGER trg_orders_status_audit
+AFTER UPDATE ON orders
+FOR EACH ROW
+BEGIN
+    INSERT INTO order_audit (order_id, old_status, new_status, changed_at)
+    VALUES (NEW.id, OLD.status, NEW.status, NOW());
+END$$
+DELIMITER ;</pre>
+<h2>동작 시험</h2><table><thead><tr><th>정의</th><th>기대</th><th>실제</th><th>결과</th></tr></thead><tbody><tr><td>P1</td><td>UPDATED</td><td>UPDATED</td><td class="PASS">PASS</td></tr><tr><td>P1</td><td>SKIPPED</td><td>SKIPPED</td><td class="PASS">PASS</td></tr><tr><td>T1</td><td>AUDIT_WRITTEN</td><td>AUDIT_WRITTEN</td><td class="PASS">PASS</td></tr></tbody></table>
+</body></html>

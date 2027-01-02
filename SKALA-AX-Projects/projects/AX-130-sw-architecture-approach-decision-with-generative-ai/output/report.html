@@ -1,0 +1,10 @@
+<!doctype html><html lang=ko><head><meta charset=utf-8><title>AX-130 아키텍처 접근법 결정</title>
+<style>body{font-family:'Malgun Gothic',sans-serif;margin:24px}table{border-collapse:collapse;width:100%;margin:8px 0 18px}th,td{border:1px solid #d9e2ec;padding:7px;font-size:13px;vertical-align:top}th{background:#f0f4f8}.selected{color:#2e7d32;font-weight:700;background:#e8f5e9}</style></head>
+<body><h1>AX-130 생성형 AI 활용 SW아키텍처 접근법 결정 (ADR)</h1>
+<p><b>대상:</b> 사내 주문·정산 플랫폼 현대화</p>
+<p><b>결정:</b> 모듈러 모놀리식 (3.7) / <b>차선:</b> 모놀리식(단일 배포) (3.65)</p>
+<p>사내 주문·정산 플랫폼 현대화 아키텍처 접근법 결정: 모듈러 모놀리식(3.7점) 채택, 차선 모놀리식(단일 배포)(3.65점), 후보 5개 평가. 사유: moderate 팀·도메인 경계를 먼저 잡고 단일 배포로 운영 단순성 유지.</p>
+<h2>제약 기반 힌트</h2><ul><li>팀 규모 8인: 운영/분산 복잡度为 낮은 접근법 우선</li><li>강한 일관성 요구: 단일 트랜잭션 경계 유지 유리</li><li>빠른 출시: 개발 생산성·운영 단순성 우선</li></ul>
+<h2>후보 평가</h2><table><thead><tr><th>순위</th><th>접근법</th><th>기본</th><th>제약보정</th><th>최종</th><th>적합</th><th>리스크</th></tr></thead><tbody><tr><td>1</td><td>모듈러 모놀리식</td><td>3.7</td><td>0.0</td><td class="selected">3.7</td><td>moderate 팀·도메인 경계를 먼저 잡고 단일 배포로 운영 단순성 유지</td><td>모듈 간 경계가 무너지면 모놀리식으로 퇴행</td></tr><tr><td>2</td><td>모놀리식(단일 배포)</td><td>3.65</td><td>0.0</td><td class="">3.65</td><td>소규모 팀·초기 검증·강한 트랜잭션 일관성에 적합</td><td>규모 확대 시 변경 충돌 및 배포 병목</td></tr><tr><td>3</td><td>서버리스</td><td>4.0</td><td>-0.4</td><td class="">3.6</td><td>간헐적/스파이크 트래픽·소규모 팀·운영 부담 최소화</td><td>콜드스타트, 벤더 종속, 장시간 트랜잭션 제약</td></tr><tr><td>4</td><td>이벤트 기반(Events-Driven)</td><td>3.15</td><td>-0.8</td><td class="">2.35</td><td>비동기 통합·서비스 결합도 완화·최종 일관성 허용 도메인</td><td>이벤트 순서/중복 처리, 최종 일관성 디버깅 난이도</td></tr><tr><td>5</td><td>마이크로서비스</td><td>2.85</td><td>-0.8</td><td class="">2.05</td><td>대규모 트래픽·다수 독립 팀·서비스별 탄력 확장 필요 시</td><td>분산 트랜잭션·운영 복잡도·관측성 인프라 부담</td></tr></tbody></table>
+<h2>채택 구성</h2><ul><li>도메인 모듈 분리</li><li>단일 RDB</li><li>모듈 내 계약 테스트</li></ul>
+</body></html>

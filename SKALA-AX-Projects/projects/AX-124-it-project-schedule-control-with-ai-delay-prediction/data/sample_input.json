@@ -1,0 +1,54 @@
+{
+  "project": "통합 데이터플랫폼 구축",
+  "tasks": [
+    {
+      "id": "T1",
+      "name": "요구사항 확정",
+      "predecessors": [],
+      "baseline_d": 5,
+      "actual_d": 5,
+      "risks": 0
+    },
+    {
+      "id": "T2",
+      "name": "데이터모델링",
+      "predecessors": [
+        "T1"
+      ],
+      "baseline_d": 8,
+      "actual_d": 11,
+      "risks": 2
+    },
+    {
+      "id": "T3",
+      "name": "ETL 구현",
+      "predecessors": [
+        "T2"
+      ],
+      "baseline_d": 10,
+      "actual_d": 0,
+      "risks": 3
+    },
+    {
+      "id": "T4",
+      "name": "대시보드 구현",
+      "predecessors": [
+        "T2"
+      ],
+      "baseline_d": 7,
+      "actual_d": 0,
+      "risks": 1
+    },
+    {
+      "id": "T5",
+      "name": "통합시험",
+      "predecessors": [
+        "T3",
+        "T4"
+      ],
+      "baseline_d": 6,
+      "actual_d": 0,
+      "risks": 2
+    }
+  ]
+}

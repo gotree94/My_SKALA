@@ -1,0 +1,290 @@
+{
+  "system": "주문/결제 마이크로서비스 통합 시스템",
+  "test_id": "SIT-2027-001",
+  "zscore_threshold": 3.0,
+  "baseline_runs": 10,
+  "service_count": 3,
+  "total_anomalies": 4,
+  "failed_services": [
+    "api-gateway",
+    "payment-service"
+  ],
+  "warned_services": [],
+  "overall_verdict": "FAIL",
+  "services": [
+    {
+      "service": "api-gateway",
+      "endpoint": "/checkout",
+      "baseline_runs": 10,
+      "test_runs": 2,
+      "anomaly_count": 2,
+      "high_severity_count": 2,
+      "verdict": "FAIL",
+      "action": "배포 차단/롤백 검토. 원인 로그·트레이스 추적 및 부하/의존성 점검 필요.",
+      "anomalies": [
+        {
+          "ts": "10:10",
+          "type": "서비스 장애 징후",
+          "severity": "높음",
+          "max_zscore": 101.79,
+          "metrics": [
+            {
+              "metric": "지연시간(ms)",
+              "key": "latency_ms",
+              "value": 480,
+              "baseline_mean": 124.3,
+              "zscore": 101.79
+            },
+            {
+              "metric": "에러율(%)",
+              "key": "error_rate_pct",
+              "value": 0.4,
+              "baseline_mean": 0.19,
+              "zscore": 3.9
+            },
+            {
+              "metric": "처리량(rps)",
+              "key": "throughput_rps",
+              "value": 198,
+              "baseline_mean": 210.0,
+              "zscore": 4.3
+            },
+            {
+              "metric": "CPU(%)",
+              "key": "cpu_pct",
+              "value": 55,
+              "baseline_mean": 35.5,
+              "zscore": 24.19
+            },
+            {
+              "metric": "메모리(%)",
+              "key": "mem_pct",
+              "value": 54,
+              "baseline_mean": 50.1,
+              "zscore": 3.43
+            }
+          ]
+        },
+        {
+          "ts": "10:11",
+          "type": "서비스 장애 징후",
+          "severity": "높음",
+          "max_zscore": 113.24,
+          "metrics": [
+            {
+              "metric": "지연시간(ms)",
+              "key": "latency_ms",
+              "value": 520,
+              "baseline_mean": 124.3,
+              "zscore": 113.24
+            },
+            {
+              "metric": "에러율(%)",
+              "key": "error_rate_pct",
+              "value": 0.6,
+              "baseline_mean": 0.19,
+              "zscore": 7.61
+            },
+            {
+              "metric": "처리량(rps)",
+              "key": "throughput_rps",
+              "value": 190,
+              "baseline_mean": 210.0,
+              "zscore": 7.16
+            },
+            {
+              "metric": "CPU(%)",
+              "key": "cpu_pct",
+              "value": 60,
+              "baseline_mean": 35.5,
+              "zscore": 30.39
+            },
+            {
+              "metric": "메모리(%)",
+              "key": "mem_pct",
+              "value": 55,
+              "baseline_mean": 50.1,
+              "zscore": 4.31
+            }
+          ]
+        }
+      ],
+      "stats": {
+        "latency_ms": {
+          "mean": 124.3,
+          "std": 3.494
+        },
+        "error_rate_pct": {
+          "mean": 0.19,
+          "std": 0.054
+        },
+        "throughput_rps": {
+          "mean": 210.0,
+          "std": 2.793
+        },
+        "cpu_pct": {
+          "mean": 35.5,
+          "std": 0.806
+        },
+        "mem_pct": {
+          "mean": 50.1,
+          "std": 1.136
+        }
+      }
+    },
+    {
+      "service": "order-service",
+      "endpoint": "/orders",
+      "baseline_runs": 10,
+      "test_runs": 2,
+      "anomaly_count": 0,
+      "high_severity_count": 0,
+      "verdict": "PASS",
+      "action": "정상 범위 내. 현행 기준선 유지.",
+      "anomalies": [],
+      "stats": {
+        "latency_ms": {
+          "mean": 80.9,
+          "std": 1.3
+        },
+        "error_rate_pct": {
+          "mean": 0.03,
+          "std": 0.046
+        },
+        "throughput_rps": {
+          "mean": 180.9,
+          "std": 1.136
+        },
+        "cpu_pct": {
+          "mean": 30.4,
+          "std": 0.49
+        },
+        "mem_pct": {
+          "mean": 43.4,
+          "std": 0.917
+        }
+      }
+    },
+    {
+      "service": "payment-service",
+      "endpoint": "/pay",
+      "baseline_runs": 10,
+      "test_runs": 2,
+      "anomaly_count": 2,
+      "high_severity_count": 2,
+      "verdict": "FAIL",
+      "action": "배포 차단/롤백 검토. 원인 로그·트레이스 추적 및 부하/의존성 점검 필요.",
+      "anomalies": [
+        {
+          "ts": "10:10",
+          "type": "서비스 장애 징후",
+          "severity": "높음",
+          "max_zscore": 67.99,
+          "metrics": [
+            {
+              "metric": "지연시간(ms)",
+              "key": "latency_ms",
+              "value": 260,
+              "baseline_mean": 202.7,
+              "zscore": 12.75
+            },
+            {
+              "metric": "에러율(%)",
+              "key": "error_rate_pct",
+              "value": 4.8,
+              "baseline_mean": 0.5,
+              "zscore": 67.99
+            },
+            {
+              "metric": "처리량(rps)",
+              "key": "throughput_rps",
+              "value": 70,
+              "baseline_mean": 119.5,
+              "zscore": 48.31
+            },
+            {
+              "metric": "CPU(%)",
+              "key": "cpu_pct",
+              "value": 72,
+              "baseline_mean": 40.5,
+              "zscore": 63.0
+            },
+            {
+              "metric": "메모리(%)",
+              "key": "mem_pct",
+              "value": 81,
+              "baseline_mean": 56.5,
+              "zscore": 23.91
+            }
+          ]
+        },
+        {
+          "ts": "10:11",
+          "type": "서비스 장애 징후",
+          "severity": "높음",
+          "max_zscore": 105.94,
+          "metrics": [
+            {
+              "metric": "지연시간(ms)",
+              "key": "latency_ms",
+              "value": 310,
+              "baseline_mean": 202.7,
+              "zscore": 23.87
+            },
+            {
+              "metric": "에러율(%)",
+              "key": "error_rate_pct",
+              "value": 7.2,
+              "baseline_mean": 0.5,
+              "zscore": 105.94
+            },
+            {
+              "metric": "처리량(rps)",
+              "key": "throughput_rps",
+              "value": 55,
+              "baseline_mean": 119.5,
+              "zscore": 62.95
+            },
+            {
+              "metric": "CPU(%)",
+              "key": "cpu_pct",
+              "value": 85,
+              "baseline_mean": 40.5,
+              "zscore": 89.0
+            },
+            {
+              "metric": "메모리(%)",
+              "key": "mem_pct",
+              "value": 88,
+              "baseline_mean": 56.5,
+              "zscore": 30.74
+            }
+          ]
+        }
+      ],
+      "stats": {
+        "latency_ms": {
+          "mean": 202.7,
+          "std": 4.496
+        },
+        "error_rate_pct": {
+          "mean": 0.5,
+          "std": 0.063
+        },
+        "throughput_rps": {
+          "mean": 119.5,
+          "std": 1.025
+        },
+        "cpu_pct": {
+          "mean": 40.5,
+          "std": 0.5
+        },
+        "mem_pct": {
+          "mean": 56.5,
+          "std": 1.025
+        }
+      }
+    }
+  ],
+  "summary_ko": "주문/결제 마이크로서비스 통합 시스템 통합/시스템 테스트(SIT-2027-001): 3개 서비스 중 FAIL 2건, WARN 0건, 총 이상 4건 -> FAIL."
+}

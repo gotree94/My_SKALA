@@ -1,0 +1,72 @@
+{
+  "dialect": "MySQL",
+  "tables": {
+    "orders": [
+      "id",
+      "customer_id",
+      "status",
+      "amount",
+      "updated_at"
+    ],
+    "order_audit": [
+      "id",
+      "order_id",
+      "old_status",
+      "new_status",
+      "changed_at"
+    ]
+  },
+  "definitions": [
+    {
+      "id": "P1",
+      "type": "PROCEDURE",
+      "name": "sp_cancel_order",
+      "params": [
+        "p_order_id INT"
+      ],
+      "intent": "주문이 CREATED 상태일 때만 CANCELLED로 변경",
+      "logic": {
+        "table": "orders",
+        "key": "id",
+        "key_param": "p_order_id",
+        "guard_col": "status",
+        "guard_value": "CREATED",
+        "set_col": "status",
+        "set_value": "CANCELLED"
+      }
+    },
+    {
+      "id": "T1",
+      "type": "TRIGGER",
+      "name": "trg_orders_status_audit",
+      "timing": "AFTER",
+      "event": "UPDATE",
+      "table": "orders",
+      "intent": "주문 상태 변경 시 감사 로그 기록",
+      "audit": {
+        "table": "order_audit",
+        "order_col": "order_id",
+        "old_col": "old_status",
+        "new_col": "new_status",
+        "time_col": "changed_at"
+      }
+    }
+  ],
+  "test_events": [
+    {
+      "def": "P1",
+      "status": "CREATED",
+      "expect": "UPDATED"
+    },
+    {
+      "def": "P1",
+      "status": "PAID",
+      "expect": "SKIPPED"
+    },
+    {
+      "def": "T1",
+      "changed": true,
+      "expect": "AUDIT_WRITTEN"
+    }
+  ]
+}

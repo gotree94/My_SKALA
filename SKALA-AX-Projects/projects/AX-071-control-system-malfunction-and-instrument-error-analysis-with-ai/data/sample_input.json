@@ -1,0 +1,46 @@
+{
+  "system": "제어시스템 오동작·계기오차 원인추정",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "루프-01",
+      "name": "루프 #1",
+      "sensor_drift": 8.8,
+      "ctrl_dev": 13.2,
+      "comm_err": 26.4,
+      "tuning_gap": 22.0
+    },
+    {
+      "id": "루프-02",
+      "name": "루프 #2",
+      "sensor_drift": 4.3,
+      "ctrl_dev": 7.65,
+      "comm_err": 10.5,
+      "tuning_gap": 10.75
+    },
+    {
+      "id": "루프-03",
+      "name": "루프 #3",
+      "sensor_drift": 5.1,
+      "ctrl_dev": 5.25,
+      "comm_err": 12.9,
+      "tuning_gap": 12.75
+    },
+    {
+      "id": "루프-04",
+      "name": "루프 #4",
+      "sensor_drift": 3.5,
+      "ctrl_dev": 6.45,
+      "comm_err": 15.3,
+      "tuning_gap": 8.75
+    },
+    {
+      "id": "루프-05",
+      "name": "루프 #5",
+      "sensor_drift": 4.3,
+      "ctrl_dev": 7.65,
+      "comm_err": 10.5,
+      "tuning_gap": 10.75
+    }
+  ]
+}

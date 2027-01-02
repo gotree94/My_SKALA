@@ -1,0 +1,87 @@
+{
+  "project": "통합 데이터플랫폼 구축",
+  "task_count": 5,
+  "total_delay_d": 3,
+  "high_risk_count": 1,
+  "tasks": [
+    {
+      "id": "T2",
+      "name": "데이터모델링",
+      "baseline_d": 8,
+      "actual_d": 11,
+      "delay_d": 3,
+      "risk_score": 0.69,
+      "level": "높음",
+      "depends_on": [
+        "T1"
+      ],
+      "impacts": [
+        "T3",
+        "T4"
+      ],
+      "action": "즉시 자원 보강/범위 조정 및 후속 태스크 일정 재산정"
+    },
+    {
+      "id": "T3",
+      "name": "ETL 구현",
+      "baseline_d": 10,
+      "actual_d": 0,
+      "delay_d": 0,
+      "risk_score": 0.36,
+      "level": "중간",
+      "depends_on": [
+        "T2"
+      ],
+      "impacts": [
+        "T5"
+      ],
+      "action": "버퍼 점검 및 선행 완료 조건 재확인"
+    },
+    {
+      "id": "T5",
+      "name": "통합시험",
+      "baseline_d": 6,
+      "actual_d": 0,
+      "delay_d": 0,
+      "risk_score": 0.24,
+      "level": "낮음",
+      "depends_on": [
+        "T3",
+        "T4"
+      ],
+      "impacts": [],
+      "action": "현행 일정 유지"
+    },
+    {
+      "id": "T4",
+      "name": "대시보드 구현",
+      "baseline_d": 7,
+      "actual_d": 0,
+      "delay_d": 0,
+      "risk_score": 0.12,
+      "level": "낮음",
+      "depends_on": [
+        "T2"
+      ],
+      "impacts": [
+        "T5"
+      ],
+      "action": "현행 일정 유지"
+    },
+    {
+      "id": "T1",
+      "name": "요구사항 확정",
+      "baseline_d": 5,
+      "actual_d": 5,
+      "delay_d": 0,
+      "risk_score": 0.0,
+      "level": "낮음",
+      "depends_on": [],
+      "impacts": [
+        "T2"
+      ],
+      "action": "현행 일정 유지"
+    }
+  ],
+  "summary_ko": "통합 데이터플랫폼 구축 일정 통제/지연예측: 5개 태스크, 누적 지연 3일, 고위험 1건(최고 데이터모델링, 0.69)."
+}

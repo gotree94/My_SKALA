@@ -1,0 +1,46 @@
+{
+  "system": "정보보호 통제방안 위험분석",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "자산-01",
+      "name": "자산 #1",
+      "confidentiality": 8.8,
+      "integrity": 8.8,
+      "availability": 8.8,
+      "threat_level": 8.8
+    },
+    {
+      "id": "자산-02",
+      "name": "자산 #2",
+      "confidentiality": 4.3,
+      "integrity": 5.1,
+      "availability": 3.5,
+      "threat_level": 4.3
+    },
+    {
+      "id": "자산-03",
+      "name": "자산 #3",
+      "confidentiality": 5.1,
+      "integrity": 3.5,
+      "availability": 4.3,
+      "threat_level": 5.1
+    },
+    {
+      "id": "자산-04",
+      "name": "자산 #4",
+      "confidentiality": 3.5,
+      "integrity": 4.3,
+      "availability": 5.1,
+      "threat_level": 3.5
+    },
+    {
+      "id": "자산-05",
+      "name": "자산 #5",
+      "confidentiality": 4.3,
+      "integrity": 5.1,
+      "availability": 3.5,
+      "threat_level": 4.3
+    }
+  ]
+}
