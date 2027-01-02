@@ -1,0 +1,12 @@
+﻿{
+  "project": "OO 변전설비 신설 시운전",
+  "date": "2027-01-02",
+  "tests": [
+    {"id":"T-01","equipment":"TR-1 주변압기","item":"권선저항","unit":"mΩ","reference":12.5,"measured":12.7,"tol_pct":5},
+    {"id":"T-02","equipment":"TR-1 주변압기","item":"절연저항","unit":"MΩ","reference":1000,"measured":980,"tol_pct":10},
+    {"id":"T-03","equipment":"VCB-1 차단기","item":"개방시간","unit":"ms","reference":40,"measured":42,"tol_pct":5},
+    {"id":"T-04","equipment":"VCB-1 차단기","item":"접촉저항","unit":"μΩ","reference":50,"measured":72,"tol_pct":10},
+    {"id":"T-05","equipment":"OC-1 계전기","item":"동작전류","unit":"A","reference":5.0,"measured":5.02,"tol_pct":5},
+    {"id":"T-06","equipment":"PT-1 계기용변압기","item":"변압비","unit":"-","reference":100,"measured":100.3,"tol_pct":1}
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "center": "OO시 교통정보센터",
+  "timestamp": "2027-01-02 08:15",
+  "segment_count": 4,
+  "urgent_count": 1,
+  "warning_count": 0,
+  "segments": [
+    {
+      "segment_id": "SG-02",
+      "road": "해안도로-터널입구",
+      "avg_speed_kmh": 14.0,
+      "speed_ratio": 0.175,
+      "occupancy_pct": 48.0,
+      "stopped_vehicles": 5,
+      "volume_vph": 1900,
+      "score": 100.0,
+      "event": "사고 의심",
+      "level": "긴급",
+      "reasons": [
+        "속도 급감(14.0km/h, 자유류 대비 18%)",
+        "정지차량 다수(5대)",
+        "점유율 높음(48.0%)",
+        "과포화 교통류"
+      ],
+      "action": "현장 확인·구조/경찰 출동 요청, 차선 통제 및 우회 안내",
+      "rank": 1
+    },
+    {
+      "segment_id": "SG-03",
+      "road": "산업로-공단사거리",
+      "avg_speed_kmh": 38.0,
+      "speed_ratio": 0.543,
+      "occupancy_pct": 30.0,
+      "stopped_vehicles": 1,
+      "volume_vph": 1400,
+      "score": 15.0,
+      "event": "원활",
+      "level": "정상",
+      "reasons": [
+        "정지차량(1대)"
+      ],
+      "action": "상시 관제 유지",
+      "rank": 2
+    },
+    {
+      "segment_id": "SG-01",
+      "road": "중앙대로-시청앞",
+      "avg_speed_kmh": 58.0,
+      "speed_ratio": 0.725,
+      "occupancy_pct": 12.0,
+      "stopped_vehicles": 0,
+      "volume_vph": 900,
+      "score": 0.0,
+      "event": "원활",
+      "level": "정상",
+      "reasons": [],
+      "action": "상시 관제 유지",
+      "rank": 3
+    },
+    {
+      "segment_id": "SG-04",
+      "road": "외곽순환-북측",
+      "avg_speed_kmh": 72.0,
+      "speed_ratio": 0.9,
+      "occupancy_pct": 8.0,
+      "stopped_vehicles": 0,
+      "volume_vph": 600,
+      "score": 0.0,
+      "event": "원활",
+      "level": "정상",
+      "reasons": [],
+      "action": "상시 관제 유지",
+      "rank": 4
+    }
+  ],
+  "summary_ko": "OO시 교통정보센터 교통관제: 4개 구간 중 긴급 1건, 주의 0건. 최우선: 해안도로-터널입구(사고 의심, 100.0점, 현장 확인·구조/경찰 출동 요청, 차선 통제 및 우회 안내)."
+}
