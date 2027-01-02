@@ -1,0 +1,45 @@
+{
+  "system": "서버·배치 프로그램 구현",
+  "items": [
+    {
+      "id": "프로그램-01",
+      "name": "프로그램 #1",
+      "idempotent": "Y",
+      "retry_policy": "Y",
+      "logging": "Y",
+      "schedule_ok": "Y"
+    },
+    {
+      "id": "프로그램-02",
+      "name": "프로그램 #2",
+      "idempotent": "N",
+      "retry_policy": "N",
+      "logging": "N",
+      "schedule_ok": "N"
+    },
+    {
+      "id": "프로그램-03",
+      "name": "프로그램 #3",
+      "idempotent": "N",
+      "retry_policy": "Y",
+      "logging": "Y",
+      "schedule_ok": "Y"
+    },
+    {
+      "id": "프로그램-04",
+      "name": "프로그램 #4",
+      "idempotent": "Y",
+      "retry_policy": "Y",
+      "logging": "Y",
+      "schedule_ok": "Y"
+    },
+    {
+      "id": "프로그램-05",
+      "name": "프로그램 #5",
+      "idempotent": "Y",
+      "retry_policy": "Y",
+      "logging": "Y",
+      "schedule_ok": "Y"
+    }
+  ]
+}

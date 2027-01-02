@@ -1,0 +1,45 @@
+{
+  "system": "요구사항 분석·SRS 작성",
+  "items": [
+    {
+      "id": "요구사항-01",
+      "name": "요구사항 #1",
+      "unique_id": "Y",
+      "testable": "Y",
+      "priority": "Y",
+      "traceable": "Y"
+    },
+    {
+      "id": "요구사항-02",
+      "name": "요구사항 #2",
+      "unique_id": "N",
+      "testable": "N",
+      "priority": "N",
+      "traceable": "N"
+    },
+    {
+      "id": "요구사항-03",
+      "name": "요구사항 #3",
+      "unique_id": "N",
+      "testable": "Y",
+      "priority": "Y",
+      "traceable": "Y"
+    },
+    {
+      "id": "요구사항-04",
+      "name": "요구사항 #4",
+      "unique_id": "Y",
+      "testable": "Y",
+      "priority": "Y",
+      "traceable": "Y"
+    },
+    {
+      "id": "요구사항-05",
+      "name": "요구사항 #5",
+      "unique_id": "Y",
+      "testable": "Y",
+      "priority": "Y",
+      "traceable": "Y"
+    }
+  ]
+}

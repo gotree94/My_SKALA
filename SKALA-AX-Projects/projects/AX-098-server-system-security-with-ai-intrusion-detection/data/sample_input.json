@@ -1,0 +1,45 @@
+{
+  "system": "서버 시스템 침해탐지 구현",
+  "items": [
+    {
+      "id": "호스트-01",
+      "name": "호스트 #1",
+      "ids_enabled": "Y",
+      "log_retention": 90.0,
+      "patch_current": "Y",
+      "baseline_hash": "Y"
+    },
+    {
+      "id": "호스트-02",
+      "name": "호스트 #2",
+      "ids_enabled": "N",
+      "log_retention": 2.0,
+      "patch_current": "N",
+      "baseline_hash": "N"
+    },
+    {
+      "id": "호스트-03",
+      "name": "호스트 #3",
+      "ids_enabled": "N",
+      "log_retention": 90.0,
+      "patch_current": "Y",
+      "baseline_hash": "Y"
+    },
+    {
+      "id": "호스트-04",
+      "name": "호스트 #4",
+      "ids_enabled": "Y",
+      "log_retention": 90.0,
+      "patch_current": "Y",
+      "baseline_hash": "Y"
+    },
+    {
+      "id": "호스트-05",
+      "name": "호스트 #5",
+      "ids_enabled": "Y",
+      "log_retention": 90.0,
+      "patch_current": "Y",
+      "baseline_hash": "Y"
+    }
+  ]
+}

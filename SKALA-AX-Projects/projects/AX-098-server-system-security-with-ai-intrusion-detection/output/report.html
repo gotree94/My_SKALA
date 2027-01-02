@@ -1,0 +1,17 @@
+<!doctype html><html lang=ko><head><meta charset=utf-8><title>서버 시스템 침해탐지 구현 AI 규칙점검</title><style>body{font-family:'Malgun Gothic',sans-serif;margin:24px}table{border-collapse:collapse;width:100%;margin:8px 0 18px}th,td{border:1px solid #d9e2ec;padding:7px;font-size:13px;vertical-align:top}th{background:#f0f4f8}.FAIL,.고위험{color:#c62828;font-weight:700}.WARN,.주의{color:#ef6c00;font-weight:700}.PASS,.정상{color:#2e7d32;font-weight:700}</style></head><body>
+<h1>서버 시스템 침해탐지 구현 AI 규칙점검</h1><p><b>대상:</b> 서버 시스템 침해탐지 구현 / <b>종합:</b> <span class='FAIL'>FAIL</span></p><p>서버 시스템 침해탐지 구현: 점검 5건, 미준수 2건, 발견 5건.</p>
+<h2>점검 결과</h2><table><thead><tr><th>ID</th><th>대상</th><th>미준수</th><th>판정</th><th>항목</th></tr></thead><tbody>
+<tr><td>호스트-01</td><td>호스트 #1</td><td>0</td><td>PASS</td><td>-</td></tr>
+<tr><td>호스트-02</td><td>호스트 #2</td><td>4</td><td>FAIL</td><td>IDS 활성, 로그보관(일), 패치최신, 기준해시</td></tr>
+<tr><td>호스트-03</td><td>호스트 #3</td><td>1</td><td>FAIL</td><td>IDS 활성</td></tr>
+<tr><td>호스트-04</td><td>호스트 #4</td><td>0</td><td>PASS</td><td>-</td></tr>
+<tr><td>호스트-05</td><td>호스트 #5</td><td>0</td><td>PASS</td><td>-</td></tr>
+</tbody></table>
+<h2>발견 및 조치 권고</h2><table><thead><tr><th>ID</th><th>대상</th><th>항목</th><th>실제값</th><th>조치</th></tr></thead><tbody>
+<tr><td>호스트-02</td><td>호스트 #2</td><td>IDS 활성</td><td>N</td><td>침해탐지 에이전트 활성화</td></tr>
+<tr><td>호스트-02</td><td>호스트 #2</td><td>로그보관(일)</td><td>2.0</td><td>로그 보관 기간 90일 이상</td></tr>
+<tr><td>호스트-02</td><td>호스트 #2</td><td>패치최신</td><td>N</td><td>보안 패치 적용</td></tr>
+<tr><td>호스트-02</td><td>호스트 #2</td><td>기준해시</td><td>N</td><td>핵심 파일 무결성 기준 등록</td></tr>
+<tr><td>호스트-03</td><td>호스트 #3</td><td>IDS 활성</td><td>N</td><td>침해탐지 에이전트 활성화</td></tr>
+</tbody></table>
+</body></html>

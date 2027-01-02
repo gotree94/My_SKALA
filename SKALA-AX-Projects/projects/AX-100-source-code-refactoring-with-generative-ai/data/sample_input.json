@@ -1,0 +1,46 @@
+{
+  "system": "소스 코드 리팩토링",
+  "threshold": 0.65,
+  "items": [
+    {
+      "id": "모듈-01",
+      "name": "모듈 #1",
+      "loc": 8.8,
+      "cyclomatic": 26.4,
+      "dup_pct": 35.2,
+      "smell_cnt": 17.6
+    },
+    {
+      "id": "모듈-02",
+      "name": "모듈 #2",
+      "loc": 4.3,
+      "cyclomatic": 15.3,
+      "dup_pct": 14.0,
+      "smell_cnt": 8.6
+    },
+    {
+      "id": "모듈-03",
+      "name": "모듈 #3",
+      "loc": 5.1,
+      "cyclomatic": 10.5,
+      "dup_pct": 17.2,
+      "smell_cnt": 10.2
+    },
+    {
+      "id": "모듈-04",
+      "name": "모듈 #4",
+      "loc": 3.5,
+      "cyclomatic": 12.9,
+      "dup_pct": 20.4,
+      "smell_cnt": 7.0
+    },
+    {
+      "id": "모듈-05",
+      "name": "모듈 #5",
+      "loc": 4.3,
+      "cyclomatic": 15.3,
+      "dup_pct": 14.0,
+      "smell_cnt": 8.6
+    }
+  ]
+}
